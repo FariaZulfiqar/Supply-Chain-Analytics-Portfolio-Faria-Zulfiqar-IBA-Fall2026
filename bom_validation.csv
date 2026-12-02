@@ -1,0 +1,9 @@
+check,result
+No negative quantities,True
+All parents exist as components or FG,True
+No circular BOM (levels strictly increase),True
+Net >= gross for every line,True
+Tablet mass check: sum of core mg/tablet,988.2
+Cost roll-up materials PKR/pack,102.81
+Standard cost used (materials + conversion),130.0
+"1,000-pack explosion rows",10

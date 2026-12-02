@@ -1,0 +1,12 @@
+product_family,component_id,component_name,material_class,uom,usage_rate_per_pack,criticality,supplier_id,storage_location,fg_sku,pack_conversion,bom_version
+Surbex-Z 30s (SBZ30),M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",Imported API/premix,kg,0.0053175625,High,S01,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M02,"Ascorbic acid, coated (Vitamin C)",Imported API/premix,kg,0.0154639175257731,High,S02,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M03,Vitamin E acetate powder 50% (30 IU/tablet),Imported API/premix,kg,0.0018556701030927,Medium,S03,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M04,Zinc sulfate monohydrate,Local excipient/mineral,kg,0.0030612244897959,Medium,S04,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M05,Microcrystalline cellulose (filler/binder),Local excipient/mineral,kg,0.0045918367346938,Low,S05,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M06,Magnesium stearate (lubricant),Local excipient/mineral,kg,0.0002448979591836,Low,S05,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M07,Film-coating premix,Imported API/premix,kg,0.0009782608695652,Medium,S06,PLANT-RM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M08,"HDPE bottle, 30-tablet",Packaging,each,1.015228426395939,High,S07,PLANT-PM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M09,Cap with induction seal liner,Packaging,each,1.015228426395939,High,S07,PLANT-PM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M10,Printed carton + leaflet,Packaging,each,1.0101010101010102,High,S08,PLANT-PM,SBZ30,1 pack = 30 tablets,1.0
+Surbex-Z 30s (SBZ30),M11,Tablet press punch & die set (MRO),MRO spare (intermittent),each,0.0,High,S09,PLANT-MRO,SBZ30,1 pack = 30 tablets,1.0

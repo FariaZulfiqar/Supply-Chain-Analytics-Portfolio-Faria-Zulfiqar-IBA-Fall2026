@@ -1,0 +1,317 @@
+date,sku,location,exception_type,quantity,value_PKR,note
+2023-12-11,SBZ30,DC-PEW,stockout,215.0,33970.0,Stockout spell 1 day(s)
+2023-12-13,SBZ30,DC-LHE,stockout,1244.0,196552.0,Stockout spell 2 day(s)
+2023-12-14,SBZ30,DC-ISB,stockout,187.0,29546.0,Stockout spell 1 day(s)
+2023-12-18,SBZ30,DC-PEW,stockout,138.0,21804.0,Stockout spell 1 day(s)
+2023-12-20,M08,PLANT-PM,cycle_count_variance,-446.0,6244.0,Cycle-count adjustment
+2023-12-28,SBZ30,DC-ISB,stockout,44.0,6952.0,Stockout spell 1 day(s)
+2024-01-03,SBZ30,DC-KHI,stockout,22.0,3476.0,Stockout spell 1 day(s)
+2024-01-05,SBZ30,DC-LHE,stockout,616.0,97328.0,Stockout spell 1 day(s)
+2024-01-07,M04,PLANT-RM,cycle_count_variance,-1.91,1814.0,Cycle-count adjustment
+2024-01-07,M07,PLANT-RM,cycle_count_variance,-0.78,3042.0,Cycle-count adjustment
+2024-01-12,M05,PLANT-RM,cycle_count_variance,-3.23,2326.0,Cycle-count adjustment
+2024-01-15,SBZ30,DC-KHI,stockout,145.0,22910.0,Stockout spell 1 day(s)
+2024-01-15,SBZ30,DC-PEW,stockout,52.0,8216.0,Stockout spell 1 day(s)
+2024-01-20,M09,PLANT-PM,damage,-501.0,3256.0,Handling/storage damage
+2024-01-21,SBZ30,DC-PEW,damage,-0.0,0.0,Handling/storage damage
+2024-01-21,SBZ30,DC-PEW,stockout,556.0,87848.0,Stockout spell 4 day(s)
+2024-01-23,M04,PLANT-RM,cycle_count_variance,-0.79,750.0,Cycle-count adjustment
+2024-01-27,M10,PLANT-PM,cycle_count_variance,-138.0,1518.0,Cycle-count adjustment
+2024-02-01,SBZ30,DC-KHI,cycle_count_variance,-47.0,6110.0,Cycle-count adjustment
+2024-02-01,SBZ30,DC-ISB,stockout,2330.0,368140.0,Stockout spell 7 day(s)
+2024-02-05,M07,PLANT-RM,stockout,4860.0,18954000.0,Stockout spell 3 day(s)
+2024-02-07,SBZ30,DC-KHI,stockout,1358.0,214564.0,Stockout spell 2 day(s)
+2024-02-08,M02,PLANT-RM,stockout,1038.0,1401300.0,Stockout spell 1 day(s)
+2024-02-13,SBZ30,DC-PEW,stockout,500.0,79000.0,Stockout spell 3 day(s)
+2024-02-14,M05,PLANT-RM,stockout,1367.0,984240.0,Stockout spell 1 day(s)
+2024-02-16,M05,PLANT-RM,stockout,3600.0,2592000.0,Stockout spell 1 day(s)
+2024-02-17,SBZ30,DC-PEW,stockout,49.0,7742.0,Stockout spell 1 day(s)
+2024-02-18,M06,PLANT-RM,cycle_count_variance,-0.16,184.0,Cycle-count adjustment
+2024-02-22,M02,PLANT-RM,cycle_count_variance,-4.37,5900.0,Cycle-count adjustment
+2024-02-22,SBZ30,DC-PEW,stockout,45.0,7110.0,Stockout spell 1 day(s)
+2024-02-25,M03,PLANT-RM,damage,-1.84,7728.0,Handling/storage damage
+2024-02-27,SBZ30,DC-ISB,stockout,310.0,48980.0,Stockout spell 2 day(s)
+2024-02-29,SBZ30,DC-KHI,cycle_count_variance,-48.0,6240.0,Cycle-count adjustment
+2024-02-29,SBZ30,DC-PEW,stockout,265.0,41870.0,Stockout spell 2 day(s)
+2024-03-01,SBZ30,DC-KHI,cycle_count_variance,-52.0,6760.0,Cycle-count adjustment
+2024-03-05,M01,PLANT-RM,cycle_count_variance,-4.3,25800.0,Cycle-count adjustment
+2024-03-07,SBZ30,DC-PEW,stockout,217.0,34286.0,Stockout spell 2 day(s)
+2024-03-14,SBZ30,DC-PEW,stockout,508.0,80264.0,Stockout spell 2 day(s)
+2024-03-20,M03,PLANT-RM,stockout,3246.0,13633200.0,Stockout spell 2 day(s)
+2024-03-21,SBZ30,DC-PEW,stockout,674.0,106492.0,Stockout spell 5 day(s)
+2024-03-22,SBZ30,DC-ISB,stockout,1150.0,181700.0,Stockout spell 5 day(s)
+2024-03-27,SBZ30,DC-LHE,stockout,1448.0,228784.0,Stockout spell 3 day(s)
+2024-03-30,SBZ30,DC-PEW,stockout,283.0,44714.0,Stockout spell 3 day(s)
+2024-04-04,SBZ30,DC-LHE,cycle_count_variance,-69.0,8970.0,Cycle-count adjustment
+2024-04-06,SBZ30,DC-PEW,stockout,321.0,50718.0,Stockout spell 3 day(s)
+2024-04-07,M01,PLANT-RM,cycle_count_variance,-0.44,2640.0,Cycle-count adjustment
+2024-04-10,SBZ30,DC-LHE,stockout,316.0,49928.0,Stockout spell 1 day(s)
+2024-04-11,M03,PLANT-RM,damage,-3.98,16716.0,Handling/storage damage
+2024-04-12,SBZ30,DC-LHE,stockout,1101.0,173958.0,Stockout spell 2 day(s)
+2024-04-13,SBZ30,DC-KHI,damage,-17.0,2210.0,Handling/storage damage
+2024-04-16,SBZ30,DC-PEW,stockout,45.0,7110.0,Stockout spell 1 day(s)
+2024-04-17,SBZ30,DC-ISB,stockout,496.0,78368.0,Stockout spell 2 day(s)
+2024-04-19,M02,PLANT-RM,cycle_count_variance,-4.93,6656.0,Cycle-count adjustment
+2024-04-20,SBZ30,DC-LHE,stockout,261.0,41238.0,Stockout spell 1 day(s)
+2024-04-22,SBZ30,DC-LHE,cycle_count_variance,-27.0,3510.0,Cycle-count adjustment
+2024-05-01,M06,PLANT-RM,cycle_count_variance,-0.25,288.0,Cycle-count adjustment
+2024-05-02,SBZ30,DC-PEW,stockout,619.0,97802.0,Stockout spell 6 day(s)
+2024-05-03,SBZ30,DC-LHE,stockout,288.0,45504.0,Stockout spell 1 day(s)
+2024-05-05,SBZ30,DC-ISB,stockout,164.0,25912.0,Stockout spell 2 day(s)
+2024-05-23,M03,PLANT-RM,cycle_count_variance,-1.8,7560.0,Cycle-count adjustment
+2024-05-26,SBZ30,DC-PEW,cycle_count_variance,-13.0,1690.0,Cycle-count adjustment
+2024-05-30,SBZ30,DC-PEW,stockout,157.0,24806.0,Stockout spell 2 day(s)
+2024-06-03,SBZ30,DC-PEW,cycle_count_variance,-10.0,1300.0,Cycle-count adjustment
+2024-06-19,SBZ30,DC-PEW,stockout,85.0,13430.0,Stockout spell 1 day(s)
+2024-07-04,SBZ30,DC-LHE,stockout,247.0,39026.0,Stockout spell 1 day(s)
+2024-07-09,SBZ30,DC-ISB,stockout,71.0,11218.0,Stockout spell 1 day(s)
+2024-07-21,M10,PLANT-PM,cycle_count_variance,-290.0,3190.0,Cycle-count adjustment
+2024-07-24,M04,PLANT-RM,cycle_count_variance,-0.98,931.0,Cycle-count adjustment
+2024-08-01,SBZ30,DC-PEW,stockout,304.0,48032.0,Stockout spell 3 day(s)
+2024-08-08,SBZ30,DC-LHE,stockout,895.0,141410.0,Stockout spell 2 day(s)
+2024-08-09,SBZ30,DC-PEW,stockout,623.0,98434.0,Stockout spell 4 day(s)
+2024-08-12,SBZ30,DC-KHI,cycle_count_variance,-19.0,2470.0,Cycle-count adjustment
+2024-08-15,M09,PLANT-PM,cycle_count_variance,-786.0,5109.0,Cycle-count adjustment
+2024-08-21,SBZ30,DC-ISB,cycle_count_variance,-24.0,3120.0,Cycle-count adjustment
+2024-08-21,SBZ30,DC-LHE,stockout,687.0,108546.0,Stockout spell 2 day(s)
+2024-08-30,SBZ30,DC-ISB,stockout,233.0,36814.0,Stockout spell 2 day(s)
+2024-09-05,M10,PLANT-PM,emergency_purchase,15000.0,165000.0,Production blocked by M10
+2024-09-05,M10,PLANT-PM,stockout,783.0,8613.0,Stockout spell 3 day(s)
+2024-09-14,M10,PLANT-PM,damage,-894.0,9834.0,Handling/storage damage
+2024-09-17,M01,PLANT-RM,stockout,3570.0,21420000.0,Stockout spell 1 day(s)
+2024-09-17,SBZ30,DC-ISB,stockout,345.0,54510.0,Stockout spell 1 day(s)
+2024-09-23,SBZ30,DC-LHE,cycle_count_variance,-50.0,6500.0,Cycle-count adjustment
+2024-09-23,SBZ30,DC-ISB,stockout,821.0,129718.0,Stockout spell 4 day(s)
+2024-09-27,M01,PLANT-RM,cycle_count_variance,-2.41,14460.0,Cycle-count adjustment
+2024-10-13,M03,PLANT-RM,cycle_count_variance,-2.59,10878.0,Cycle-count adjustment
+2024-10-15,M07,PLANT-RM,emergency_purchase,25.0,97500.0,Production blocked by M07
+2024-10-15,M07,PLANT-RM,stockout,16821.0,65601900.0,Stockout spell 5 day(s)
+2024-10-17,M09,PLANT-PM,cycle_count_variance,-652.0,4238.0,Cycle-count adjustment
+2024-10-17,SBZ30,DC-ISB,stockout,899.0,142042.0,Stockout spell 4 day(s)
+2024-10-23,SBZ30,DC-LHE,stockout,961.0,151838.0,Stockout spell 3 day(s)
+2024-10-24,SBZ30,DC-PEW,stockout,855.0,135090.0,Stockout spell 6 day(s)
+2024-10-26,SBZ30,DC-ISB,stockout,89.0,14062.0,Stockout spell 1 day(s)
+2024-11-08,M10,PLANT-PM,cycle_count_variance,-960.0,10560.0,Cycle-count adjustment
+2024-11-09,SBZ30,DC-ISB,cycle_count_variance,-5.0,650.0,Cycle-count adjustment
+2024-11-11,SBZ30,DC-ISB,stockout,307.0,48506.0,Stockout spell 2 day(s)
+2024-11-14,SBZ30,DC-LHE,stockout,314.0,49612.0,Stockout spell 1 day(s)
+2024-11-14,SBZ30,DC-PEW,stockout,183.0,28914.0,Stockout spell 1 day(s)
+2024-11-20,SBZ30,DC-LHE,stockout,169.0,26702.0,Stockout spell 1 day(s)
+2024-11-22,SBZ30,DC-PEW,stockout,136.0,21488.0,Stockout spell 2 day(s)
+2024-11-27,M06,PLANT-RM,cycle_count_variance,-0.11,126.0,Cycle-count adjustment
+2024-12-03,SBZ30,DC-ISB,stockout,29.0,4582.0,Stockout spell 1 day(s)
+2024-12-12,SBZ30,DC-LHE,stockout,302.0,47716.0,Stockout spell 1 day(s)
+2024-12-14,SBZ30,DC-PEW,stockout,58.0,9164.0,Stockout spell 2 day(s)
+2024-12-15,M01,PLANT-RM,cycle_count_variance,-4.51,27060.0,Cycle-count adjustment
+2024-12-20,SBZ30,DC-PEW,damage,-7.0,910.0,Handling/storage damage
+2024-12-21,SBZ30,DC-KHI,stockout,717.0,113286.0,Stockout spell 2 day(s)
+2024-12-23,SBZ30,DC-PEW,stockout,336.0,53088.0,Stockout spell 2 day(s)
+2024-12-26,M04,PLANT-RM,damage,-2.09,1985.0,Handling/storage damage
+2024-12-27,SBZ30,DC-LHE,stockout,82.0,12956.0,Stockout spell 1 day(s)
+2025-01-02,M02,PLANT-RM,cycle_count_variance,-1.32,1782.0,Cycle-count adjustment
+2025-01-02,M08,PLANT-PM,cycle_count_variance,-308.0,4312.0,Cycle-count adjustment
+2025-01-08,M02,PLANT-RM,emergency_purchase,225.0,303750.0,Production blocked by M02
+2025-01-08,M02,PLANT-RM,stockout,11492.0,15514200.0,Stockout spell 4 day(s)
+2025-01-08,SBZ30,DC-PEW,stockout,8.0,1264.0,Stockout spell 1 day(s)
+2025-01-12,SBZ30,DC-LHE,stockout,194.0,30652.0,Stockout spell 1 day(s)
+2025-01-13,M02,PLANT-RM,stockout,5746.0,7757100.0,Stockout spell 2 day(s)
+2025-01-15,SBZ30,DC-LHE,stockout,3732.0,589656.0,Stockout spell 8 day(s)
+2025-01-16,SBZ30,DC-PEW,stockout,1252.0,197816.0,Stockout spell 7 day(s)
+2025-01-19,SBZ30,DC-ISB,stockout,1146.0,181068.0,Stockout spell 4 day(s)
+2025-01-20,SBZ30,DC-LHE,damage,-0.0,0.0,Handling/storage damage
+2025-01-22,SBZ30,DC-KHI,stockout,386.0,60988.0,Stockout spell 1 day(s)
+2025-01-24,M08,PLANT-PM,cycle_count_variance,-663.0,9282.0,Cycle-count adjustment
+2025-02-01,M02,PLANT-RM,damage,-34.7,46845.0,Handling/storage damage
+2025-02-04,SBZ30,DC-ISB,stockout,530.0,83740.0,Stockout spell 3 day(s)
+2025-02-04,SBZ30,DC-PEW,stockout,149.0,23542.0,Stockout spell 2 day(s)
+2025-02-06,M01,PLANT-RM,cycle_count_variance,-4.63,27780.0,Cycle-count adjustment
+2025-02-11,SBZ30,DC-PEW,stockout,278.0,43924.0,Stockout spell 3 day(s)
+2025-02-12,M03,PLANT-RM,emergency_purchase,25.0,105000.0,Production blocked by M03
+2025-02-12,M03,PLANT-RM,stockout,976.0,4099200.0,Stockout spell 4 day(s)
+2025-02-13,M06,PLANT-RM,cycle_count_variance,-0.37,426.0,Cycle-count adjustment
+2025-02-17,M03,PLANT-RM,stockout,976.0,4099200.0,Stockout spell 4 day(s)
+2025-02-19,SBZ30,DC-PEW,stockout,94.0,14852.0,Stockout spell 1 day(s)
+2025-02-20,SBZ30,DC-KHI,stockout,2644.0,417752.0,Stockout spell 6 day(s)
+2025-02-21,SBZ30,DC-ISB,stockout,1422.0,224676.0,Stockout spell 6 day(s)
+2025-02-24,SBZ30,DC-LHE,stockout,5501.0,869158.0,Stockout spell 7 day(s)
+2025-02-24,SBZ30,DC-PEW,stockout,2768.0,437344.0,Stockout spell 13 day(s)
+2025-02-25,M03,PLANT-RM,stockout,11728.0,49257600.0,Stockout spell 4 day(s)
+2025-02-27,SBZ30,DC-KHI,stockout,663.0,104754.0,Stockout spell 1 day(s)
+2025-03-01,SBZ30,DC-ISB,stockout,181.0,28598.0,Stockout spell 1 day(s)
+2025-03-04,SBZ30,DC-KHI,stockout,195.0,30810.0,Stockout spell 1 day(s)
+2025-03-04,SBZ30,DC-ISB,stockout,1892.0,298936.0,Stockout spell 6 day(s)
+2025-03-06,SBZ30,DC-LHE,stockout,1090.0,172220.0,Stockout spell 3 day(s)
+2025-03-07,M10,PLANT-PM,cycle_count_variance,-701.0,7711.0,Cycle-count adjustment
+2025-03-10,SBZ30,DC-LHE,stockout,1031.0,162898.0,Stockout spell 2 day(s)
+2025-03-12,SBZ30,DC-ISB,stockout,418.0,66044.0,Stockout spell 2 day(s)
+2025-03-16,M04,PLANT-RM,damage,-0.79,750.0,Handling/storage damage
+2025-03-18,SBZ30,DC-PEW,stockout,447.0,70626.0,Stockout spell 3 day(s)
+2025-03-22,M05,PLANT-RM,damage,-3.33,2398.0,Handling/storage damage
+2025-03-25,SBZ30,DC-LHE,cycle_count_variance,-48.0,6240.0,Cycle-count adjustment
+2025-03-26,SBZ30,DC-PEW,stockout,109.0,17222.0,Stockout spell 1 day(s)
+2025-04-03,SBZ30,DC-KHI,stockout,357.0,56406.0,Stockout spell 1 day(s)
+2025-04-06,SBZ30,DC-LHE,stockout,462.0,72996.0,Stockout spell 2 day(s)
+2025-04-07,M06,PLANT-RM,cycle_count_variance,-0.37,426.0,Cycle-count adjustment
+2025-04-14,M04,PLANT-RM,damage,-3.88,3686.0,Handling/storage damage
+2025-04-20,SBZ30,DC-PEW,stockout,33.0,5214.0,Stockout spell 1 day(s)
+2025-05-03,M03,PLANT-RM,stockout,3425.0,14385000.0,Stockout spell 1 day(s)
+2025-05-05,M03,PLANT-RM,stockout,20550.0,86310000.0,Stockout spell 6 day(s)
+2025-05-05,M05,PLANT-RM,damage,-5.44,3917.0,Handling/storage damage
+2025-05-05,SBZ30,DC-PEW,stockout,244.0,38552.0,Stockout spell 2 day(s)
+2025-05-08,SBZ30,DC-LHE,stockout,456.0,72048.0,Stockout spell 1 day(s)
+2025-05-11,M04,PLANT-RM,cycle_count_variance,-2.29,2176.0,Cycle-count adjustment
+2025-05-12,SBZ30,DC-LHE,stockout,2406.0,380148.0,Stockout spell 5 day(s)
+2025-05-13,SBZ30,DC-ISB,stockout,994.0,157052.0,Stockout spell 5 day(s)
+2025-05-13,SBZ30,DC-PEW,stockout,793.0,125294.0,Stockout spell 6 day(s)
+2025-05-15,SBZ30,DC-KHI,stockout,728.0,115024.0,Stockout spell 3 day(s)
+2025-05-20,M02,PLANT-RM,emergency_purchase,225.0,303750.0,Production blocked by M02
+2025-05-20,M02,PLANT-RM,stockout,4155.0,5609250.0,Stockout spell 5 day(s)
+2025-05-21,SBZ30,DC-LHE,stockout,189.0,29862.0,Stockout spell 1 day(s)
+2025-05-23,M09,PLANT-PM,cycle_count_variance,-897.0,5830.0,Cycle-count adjustment
+2025-05-24,M06,PLANT-RM,cycle_count_variance,-0.07,81.0,Cycle-count adjustment
+2025-05-24,SBZ30,DC-PEW,cycle_count_variance,-22.0,2860.0,Cycle-count adjustment
+2025-05-24,SBZ30,DC-KHI,stockout,468.0,73944.0,Stockout spell 2 day(s)
+2025-05-26,M02,PLANT-RM,stockout,831.0,1121850.0,Stockout spell 1 day(s)
+2025-05-29,SBZ30,DC-LHE,stockout,1830.0,289140.0,Stockout spell 4 day(s)
+2025-05-31,M02,PLANT-RM,stockout,1081.0,1459350.0,Stockout spell 1 day(s)
+2025-05-31,SBZ30,DC-ISB,stockout,119.0,18802.0,Stockout spell 2 day(s)
+2025-06-01,M10,PLANT-PM,obsolescence,-12334.0,135674.0,Carton artwork/label change; old stock obsolete
+2025-06-02,M02,PLANT-RM,stockout,6486.0,8756100.0,Stockout spell 6 day(s)
+2025-06-02,SBZ30,DC-PEW,stockout,2531.0,399898.0,Stockout spell 15 day(s)
+2025-06-04,SBZ30,DC-ISB,stockout,149.0,23542.0,Stockout spell 1 day(s)
+2025-06-08,SBZ30,DC-LHE,stockout,3287.0,519346.0,Stockout spell 7 day(s)
+2025-06-09,M02,PLANT-RM,stockout,1081.0,1459350.0,Stockout spell 1 day(s)
+2025-06-09,SBZ30,DC-ISB,stockout,1547.0,244426.0,Stockout spell 8 day(s)
+2025-06-10,SBZ30,DC-KHI,stockout,2180.0,344440.0,Stockout spell 6 day(s)
+2025-06-17,SBZ30,DC-KHI,stockout,776.0,122608.0,Stockout spell 2 day(s)
+2025-06-19,M10,PLANT-PM,cycle_count_variance,-672.0,7392.0,Cycle-count adjustment
+2025-06-19,SBZ30,DC-PEW,stockout,349.0,55142.0,Stockout spell 5 day(s)
+2025-06-21,SBZ30,DC-LHE,stockout,1038.0,164004.0,Stockout spell 3 day(s)
+2025-06-26,M04,PLANT-RM,cycle_count_variance,-1.83,1738.0,Cycle-count adjustment
+2025-06-29,M10,PLANT-PM,cycle_count_variance,-563.0,6193.0,Cycle-count adjustment
+2025-07-02,M06,PLANT-RM,cycle_count_variance,-0.23,264.0,Cycle-count adjustment
+2025-07-08,M05,PLANT-RM,cycle_count_variance,-1.92,1382.0,Cycle-count adjustment
+2025-07-13,M03,PLANT-RM,damage,-4.07,17094.0,Handling/storage damage
+2025-07-29,M05,PLANT-RM,cycle_count_variance,-2.91,2095.0,Cycle-count adjustment
+2025-07-29,SBZ30,DC-LHE,cycle_count_variance,-87.0,11310.0,Cycle-count adjustment
+2025-08-06,M06,PLANT-RM,cycle_count_variance,-0.31,356.0,Cycle-count adjustment
+2025-08-20,M03,PLANT-RM,cycle_count_variance,-0.45,1890.0,Cycle-count adjustment
+2025-09-03,M07,PLANT-RM,cycle_count_variance,-0.86,3354.0,Cycle-count adjustment
+2025-09-05,SBZ30,DC-PEW,stockout,45.0,7110.0,Stockout spell 1 day(s)
+2025-09-11,SBZ30,DC-ISB,stockout,91.0,14378.0,Stockout spell 1 day(s)
+2025-09-19,SBZ30,DC-LHE,stockout,297.0,46926.0,Stockout spell 1 day(s)
+2025-09-28,SBZ30,DC-KHI,damage,-58.0,7540.0,Handling/storage damage
+2025-09-28,SBZ30,DC-LHE,stockout,133.0,21014.0,Stockout spell 1 day(s)
+2025-10-04,SBZ30,DC-ISB,stockout,230.0,36340.0,Stockout spell 2 day(s)
+2025-10-07,M07,PLANT-RM,stockout,2035.0,7936500.0,Stockout spell 1 day(s)
+2025-10-17,M10,PLANT-PM,cycle_count_variance,-1013.0,11143.0,Cycle-count adjustment
+2025-10-17,SBZ30,DC-LHE,damage,-28.0,3640.0,Handling/storage damage
+2025-10-18,M10,PLANT-PM,cycle_count_variance,-614.0,6754.0,Cycle-count adjustment
+2025-10-20,SBZ30,DC-ISB,stockout,81.0,12798.0,Stockout spell 1 day(s)
+2025-10-21,SBZ30,DC-LHE,stockout,465.0,73470.0,Stockout spell 1 day(s)
+2025-10-22,SBZ30,DC-ISB,cycle_count_variance,-17.0,2210.0,Cycle-count adjustment
+2025-10-25,SBZ30,DC-PEW,stockout,95.0,15010.0,Stockout spell 1 day(s)
+2025-10-28,M01,PLANT-RM,emergency_purchase,75.0,450000.0,Production blocked by M01
+2025-10-28,M01,PLANT-RM,stockout,6215.0,37290000.0,Stockout spell 5 day(s)
+2025-11-03,M01,PLANT-RM,stockout,1243.0,7458000.0,Stockout spell 1 day(s)
+2025-11-04,SBZ30,DC-ISB,stockout,1758.0,277764.0,Stockout spell 7 day(s)
+2025-11-06,SBZ30,DC-KHI,stockout,1836.0,290088.0,Stockout spell 3 day(s)
+2025-11-06,SBZ30,DC-LHE,stockout,1550.0,244900.0,Stockout spell 3 day(s)
+2025-11-07,M01,PLANT-RM,stockout,2233.0,13398000.0,Stockout spell 2 day(s)
+2025-11-09,SBZ30,DC-PEW,stockout,413.0,65254.0,Stockout spell 3 day(s)
+2025-11-10,M01,PLANT-RM,stockout,9690.0,58140000.0,Stockout spell 5 day(s)
+2025-11-10,SBZ30,DC-KHI,stockout,605.0,95590.0,Stockout spell 2 day(s)
+2025-11-11,SBZ30,DC-LHE,stockout,424.0,66992.0,Stockout spell 1 day(s)
+2025-11-14,SBZ30,DC-LHE,stockout,2693.0,425494.0,Stockout spell 8 day(s)
+2025-11-17,M04,PLANT-RM,damage,-2.86,2717.0,Handling/storage damage
+2025-11-17,SBZ30,DC-KHI,stockout,995.0,157210.0,Stockout spell 2 day(s)
+2025-11-17,SBZ30,DC-PEW,stockout,2083.0,329114.0,Stockout spell 10 day(s)
+2025-11-18,SBZ30,DC-ISB,stockout,398.0,62884.0,Stockout spell 2 day(s)
+2025-11-21,SBZ30,DC-KHI,stockout,1058.0,167164.0,Stockout spell 2 day(s)
+2025-11-26,SBZ30,DC-ISB,stockout,791.0,124978.0,Stockout spell 3 day(s)
+2025-11-28,SBZ30,DC-KHI,stockout,339.0,53562.0,Stockout spell 1 day(s)
+2025-12-02,SBZ30,DC-KHI,stockout,318.0,50244.0,Stockout spell 1 day(s)
+2025-12-10,SBZ30,DC-PEW,stockout,349.0,55142.0,Stockout spell 2 day(s)
+2025-12-17,SBZ30,DC-PEW,stockout,289.0,45662.0,Stockout spell 2 day(s)
+2025-12-22,SBZ30,DC-KHI,cycle_count_variance,-45.0,5850.0,Cycle-count adjustment
+2025-12-29,SBZ30,DC-ISB,stockout,709.0,112022.0,Stockout spell 3 day(s)
+2025-12-30,M07,PLANT-RM,cycle_count_variance,-0.24,936.0,Cycle-count adjustment
+2026-01-01,SBZ30,DC-PEW,stockout,121.0,19118.0,Stockout spell 2 day(s)
+2026-01-05,M01,PLANT-RM,stockout,19030.0,114180000.0,Stockout spell 6 day(s)
+2026-01-12,M01,PLANT-RM,stockout,17525.0,105150000.0,Stockout spell 5 day(s)
+2026-01-14,SBZ30,DC-KHI,stockout,5737.0,906446.0,Stockout spell 8 day(s)
+2026-01-14,SBZ30,DC-ISB,stockout,2625.0,414750.0,Stockout spell 10 day(s)
+2026-01-18,SBZ30,DC-PEW,stockout,1730.0,273340.0,Stockout spell 11 day(s)
+2026-01-19,SBZ30,DC-LHE,stockout,3043.0,480794.0,Stockout spell 6 day(s)
+2026-01-23,SBZ30,DC-KHI,stockout,826.0,130508.0,Stockout spell 3 day(s)
+2026-01-24,SBZ30,DC-ISB,damage,-11.0,1430.0,Handling/storage damage
+2026-01-27,M10,PLANT-PM,cycle_count_variance,-636.0,6996.0,Cycle-count adjustment
+2026-01-27,SBZ30,DC-ISB,stockout,631.0,99698.0,Stockout spell 3 day(s)
+2026-01-29,M07,PLANT-RM,cycle_count_variance,-0.25,975.0,Cycle-count adjustment
+2026-01-30,SBZ30,DC-LHE,cycle_count_variance,-12.0,1560.0,Cycle-count adjustment
+2026-02-01,M08,PLANT-PM,cycle_count_variance,-467.0,6538.0,Cycle-count adjustment
+2026-02-12,M04,PLANT-RM,cycle_count_variance,-1.09,1036.0,Cycle-count adjustment
+2026-02-17,SBZ30,DC-KHI,stockout,649.0,102542.0,Stockout spell 2 day(s)
+2026-02-20,SBZ30,DC-LHE,stockout,808.0,127664.0,Stockout spell 1 day(s)
+2026-02-21,SBZ30,DC-PEW,stockout,315.0,49770.0,Stockout spell 4 day(s)
+2026-02-24,SBZ30,DC-LHE,stockout,219.0,34602.0,Stockout spell 1 day(s)
+2026-02-25,SBZ30,DC-KHI,stockout,15.0,2370.0,Stockout spell 1 day(s)
+2026-02-27,SBZ30,DC-LHE,stockout,913.0,144254.0,Stockout spell 1 day(s)
+2026-03-01,SBZ30,DC-ISB,stockout,1837.0,290246.0,Stockout spell 6 day(s)
+2026-03-02,SBZ30,DC-LHE,stockout,2500.0,395000.0,Stockout spell 5 day(s)
+2026-03-05,M01,PLANT-RM,stockout,813.0,4878000.0,Stockout spell 3 day(s)
+2026-03-07,SBZ30,DC-PEW,cycle_count_variance,-4.0,520.0,Cycle-count adjustment
+2026-03-09,M01,PLANT-RM,stockout,1626.0,9756000.0,Stockout spell 6 day(s)
+2026-03-09,SBZ30,DC-PEW,stockout,4334.0,684772.0,Stockout spell 20 day(s)
+2026-03-10,SBZ30,DC-LHE,stockout,274.0,43292.0,Stockout spell 1 day(s)
+2026-03-13,SBZ30,DC-KHI,stockout,11759.0,1857922.0,Stockout spell 17 day(s)
+2026-03-13,SBZ30,DC-LHE,stockout,10786.0,1704188.0,Stockout spell 18 day(s)
+2026-03-14,M06,PLANT-RM,cycle_count_variance,-0.07,81.0,Cycle-count adjustment
+2026-03-16,M01,PLANT-RM,stockout,1084.0,6504000.0,Stockout spell 4 day(s)
+2026-03-18,SBZ30,DC-ISB,stockout,3840.0,606720.0,Stockout spell 14 day(s)
+2026-03-27,SBZ30,DC-LHE,damage,-0.0,0.0,Handling/storage damage
+2026-03-30,M07,PLANT-RM,emergency_purchase,25.0,97500.0,Production blocked by M07
+2026-03-30,M07,PLANT-RM,stockout,1158.0,4516200.0,Stockout spell 1 day(s)
+2026-04-01,M07,PLANT-RM,stockout,8916.0,34772400.0,Stockout spell 4 day(s)
+2026-04-06,SBZ30,DC-ISB,stockout,1077.0,170166.0,Stockout spell 7 day(s)
+2026-04-08,SBZ30,DC-KHI,stockout,1869.0,295302.0,Stockout spell 5 day(s)
+2026-04-08,SBZ30,DC-PEW,stockout,778.0,122924.0,Stockout spell 6 day(s)
+2026-04-13,SBZ30,DC-LHE,stockout,1624.0,256592.0,Stockout spell 4 day(s)
+2026-05-14,SBZ30,DC-KHI,cycle_count_variance,-57.0,7410.0,Cycle-count adjustment
+2026-05-16,M04,PLANT-RM,cycle_count_variance,-2.18,2071.0,Cycle-count adjustment
+2026-05-28,SBZ30,DC-PEW,damage,-13.0,1690.0,Handling/storage damage
+2026-06-01,M07,PLANT-RM,cycle_count_variance,-0.55,2145.0,Cycle-count adjustment
+2026-06-20,M10,PLANT-PM,cycle_count_variance,-414.0,4554.0,Cycle-count adjustment
+2026-06-21,M02,PLANT-RM,cycle_count_variance,-8.6,11610.0,Cycle-count adjustment
+2026-06-22,SBZ30,DC-LHE,cycle_count_variance,-23.0,2990.0,Cycle-count adjustment
+2026-06-23,SBZ30,DC-ISB,stockout,299.0,47242.0,Stockout spell 2 day(s)
+2026-07-11,M02,PLANT-RM,cycle_count_variance,-4.88,6588.0,Cycle-count adjustment
+2026-07-23,SBZ30,DC-ISB,stockout,140.0,22120.0,Stockout spell 1 day(s)
+2026-07-24,M01,PLANT-RM,stockout,2204.0,13224000.0,Stockout spell 1 day(s)
+2026-07-28,M05,PLANT-RM,damage,-1.87,1346.0,Handling/storage damage
+2026-08-08,SBZ30,DC-ISB,cycle_count_variance,-30.0,3900.0,Cycle-count adjustment
+2026-08-14,SBZ30,DC-KHI,cycle_count_variance,-75.0,9750.0,Cycle-count adjustment
+2026-08-25,M07,PLANT-RM,stockout,4072.0,15880800.0,Stockout spell 2 day(s)
+2026-08-27,M04,PLANT-RM,cycle_count_variance,-1.52,1444.0,Cycle-count adjustment
+2026-08-31,M03,PLANT-RM,cycle_count_variance,-0.99,4158.0,Cycle-count adjustment
+2026-09-08,SBZ30,DC-PEW,stockout,4.0,632.0,Stockout spell 1 day(s)
+2026-09-12,SBZ30,DC-KHI,stockout,1174.0,185492.0,Stockout spell 4 day(s)
+2026-09-15,SBZ30,DC-LHE,stockout,1013.0,160054.0,Stockout spell 2 day(s)
+2026-09-17,SBZ30,DC-PEW,stockout,370.0,58460.0,Stockout spell 2 day(s)
+2026-09-30,SBZ30,DC-ISB,stockout,420.0,66360.0,Stockout spell 3 day(s)
+2026-09-30,SBZ30,DC-PEW,stockout,257.0,40606.0,Stockout spell 2 day(s)
+2026-10-14,SBZ30,DC-PEW,cycle_count_variance,-9.0,1170.0,Cycle-count adjustment
+2026-10-20,M07,PLANT-RM,cycle_count_variance,-0.51,1989.0,Cycle-count adjustment
+2026-10-24,SBZ30,DC-ISB,cycle_count_variance,-6.0,780.0,Cycle-count adjustment
+2026-10-26,SBZ30,DC-ISB,stockout,166.0,26228.0,Stockout spell 1 day(s)
+2026-11-02,SBZ30,DC-PEW,stockout,61.0,9638.0,Stockout spell 1 day(s)
+2026-11-06,SBZ30,DC-LHE,stockout,104.0,16432.0,Stockout spell 1 day(s)
+2026-11-07,SBZ30,DC-PEW,stockout,159.0,25122.0,Stockout spell 2 day(s)
+2026-11-13,SBZ30,DC-PEW,stockout,208.0,32864.0,Stockout spell 2 day(s)
+2026-11-18,SBZ30,DC-PEW,cycle_count_variance,-15.0,1950.0,Cycle-count adjustment
+2026-11-24,M01,PLANT-RM,stockout,840.0,5040000.0,Stockout spell 1 day(s)
+2026-11-24,SBZ30,DC-PEW,stockout,140.0,22120.0,Stockout spell 1 day(s)
+2026-11-25,M09,PLANT-PM,cycle_count_variance,-695.0,4518.0,Cycle-count adjustment
+2026-11-30,M03,PLANT-RM,emergency_purchase,25.0,105000.0,Production blocked by M03
+2026-11-30,M03,PLANT-RM,stockout,2335.0,9807000.0,Stockout spell 1 day(s)
+2026-11-30,SBZ30,DC-PEW,stockout,105.0,16590.0,Stockout spell 1 day(s)

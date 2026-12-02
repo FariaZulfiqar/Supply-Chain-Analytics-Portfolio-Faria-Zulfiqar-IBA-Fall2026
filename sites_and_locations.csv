@@ -1,0 +1,8 @@
+location_id,site,type,region,bin,storage_type,capacity,capacity_uom
+PLANT-RM,"Korangi, Karachi (REAL plant site; layout ASSUMED)",Plant raw-material warehouse,Sindh,RM-BIN-01,Controlled 15-25C,120000,kg-equivalent
+PLANT-PM,"Korangi, Karachi",Plant packaging warehouse,Sindh,PM-BIN-01,Ambient dry,400000,packaging units (bottles)
+PLANT-MRO,"Korangi, Karachi",Plant MRO store,Sindh,MRO-BIN-01,Ambient,20,sets
+DC-KHI,Karachi DC,Distribution centre (finished goods),Sindh,DC-KHI-BIN-01,Ambient <30C,60000,packs
+DC-LHE,Lahore DC,Distribution centre (finished goods),Punjab,DC-LHE-BIN-01,Ambient <30C,60000,packs
+DC-ISB,Islamabad DC,Distribution centre (finished goods),Punjab/ICT,DC-ISB-BIN-01,Ambient <30C,60000,packs
+DC-PEW,Peshawar DC,Distribution centre (finished goods),KP,DC-PEW-BIN-01,Ambient <30C,60000,packs

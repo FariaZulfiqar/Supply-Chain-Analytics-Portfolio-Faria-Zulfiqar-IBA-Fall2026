@@ -1,0 +1,12 @@
+component_id,component_name,material_class,uom,unit_cost_PKR,supplier_id,origin,promised_lead_time_days,MOQ,lot_multiple,criticality,shelf_life_days,order_cost_PKR,storage_location,gross_usage_per_pack,net_requirement_per_pack,provenance_tag
+M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",Imported API/premix,kg,6000.0,S01,Import (EU/China),45,25,25,High,365,12000,PLANT-RM,0.00510486,0.0053175625,"ASSUMED (price, MOQ, LT)"
+M02,"Ascorbic acid, coated (Vitamin C)",Imported API/premix,kg,1350.0,S02,Import (China),40,500,25,High,730,12000,PLANT-RM,0.015,0.015463917525773196,"ASSUMED (price, MOQ, LT)"
+M03,Vitamin E acetate powder 50% (30 IU/tablet),Imported API/premix,kg,4200.0,S03,Import (EU),45,50,25,Medium,730,12000,PLANT-RM,0.0018,0.0018556701030927835,"ASSUMED (price, MOQ, LT)"
+M04,Zinc sulfate monohydrate,Local excipient/mineral,kg,950.0,S04,Local distributor,14,100,25,Medium,1095,3500,PLANT-RM,0.003,0.0030612244897959186,"ASSUMED (price, MOQ, LT)"
+M05,Microcrystalline cellulose (filler/binder),Local excipient/mineral,kg,720.0,S05,Local distributor,21,200,25,Low,1095,3500,PLANT-RM,0.0045,0.004591836734693877,"ASSUMED (price, MOQ, LT)"
+M06,Magnesium stearate (lubricant),Local excipient/mineral,kg,1150.0,S05,Local distributor,21,25,25,Low,1095,3500,PLANT-RM,0.00023999999999999998,0.00024489795918367346,"ASSUMED (price, MOQ, LT)"
+M07,Film-coating premix,Imported API/premix,kg,3900.0,S06,Import (EU/India),35,50,25,Medium,730,12000,PLANT-RM,0.0009,0.0009782608695652173,"ASSUMED (price, MOQ, LT)"
+M08,"HDPE bottle, 30-tablet",Packaging,each,14.0,S07,Local converter,10,20000,5000,High,1825,3500,PLANT-PM,1.0,1.015228426395939,"ASSUMED (price, MOQ, LT)"
+M09,Cap with induction seal liner,Packaging,each,6.5,S07,Local converter,10,20000,5000,High,1825,3500,PLANT-PM,1.0,1.015228426395939,"ASSUMED (price, MOQ, LT)"
+M10,Printed carton + leaflet,Packaging,each,11.0,S08,Local printer,12,10000,2500,High,1095,3500,PLANT-PM,1.0,1.0101010101010102,"ASSUMED (price, MOQ, LT)"
+M11,Tablet press punch & die set (MRO),MRO spare (intermittent),each,480000.0,S09,OEM import,60,1,1,High,3650,25000,PLANT-MRO,0.0,0.0,"ASSUMED (price, MOQ, LT)"

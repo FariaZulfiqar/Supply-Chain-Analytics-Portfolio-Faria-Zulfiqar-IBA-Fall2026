@@ -1,0 +1,19 @@
+assumption,value,provenance_tag,range
+Pack format,30-tablet HDPE bottle in carton,"REAL pack size 30s (marham.pk, derma.pk); bottle/carton ASSUMED",blister pack
+Tablet composition,Vit C 500 mg; niacinamide 100; Ca-pantothenate 20; B1 15; B2 15; B6 20; B12 12 mcg; folic 150 mcg; Vit E 30 IU; zinc 22.5 mg (100 mg ZnSO4),"REAL (public product listings, see evidence pack)",label versions differ
+"Excipients: MCC 150 mg, Mg stearate 8 mg, coating 30 mg",per tablet,ASSUMED,100-250 / 5-12 / 20-40 mg
+Retail price PKR 400 / trade price PKR 288,per 30s pack,REAL retail (oladoc.com); trade = 72% ASSUMED,60-80% of retail
+Standard cost PKR 130/pack,materials roll-up 102.8 + conversion ~27,DERIVED+ASSUMED,110-150
+Demand 700/650/300/200 packs/day at Karachi/Lahore/Islamabad/Peshawar DCs,"~1,850/day national",ASSUMED,+-40%
+Demand noise,Negative binomial k=10 (CV ~32% at 700/day); Sundays 35% of weekday; winter +12%; Ramadan +10%; 4 promos/yr/DC uplift 1.2-1.4,SYNTHETIC,k 6-20
+Supplier lead times,"Imports 35-60 d promised, actual ratio 1.10-1.15 with CV 12-25%; 5 disruption windows",ASSUMED / SYNTHETIC,+-30%
+Holding rate 22%/yr,cost of capital + storage + insurance + obsolescence,ASSUMED,16%-28%
+Order cost,"PKR 12,000 imports; 3,500 local; 18,000 FG transfer/campaign; 25,000 OEM tooling",ASSUMED,+-50%
+Shortage cost,FG lost margin PKR 158/pack; delayed output PKR 60/pack,DERIVED/ASSUMED,50%-150%
+Line capacity,"3,600 packs per working day (Mon-Sat), 3% random downtime days",ASSUMED,"2,500-6,000"
+Unmet FG demand,"60% lost, 40% backordered; backorders cancel at 12%/day",ASSUMED,40-80% lost
+QA release hold,3 calendar days (+0-2) after production; transit 1-3 d,ASSUMED,2-5 d
+Tooling (M11),"punch & die life ~7.0M tablets (CV 12%), 60-day OEM lead time, PKR 480,000/set",ASSUMED,5-9M tablets
+Carton artwork change on 2025-06-01,stock above 15 days written off,SYNTHETIC event,-
+Service targets,High 98% / Medium 95% / Low 90%,Management policy choice,90/95/98 scenarios
+Policy calibration,first 12 months only; evaluation on last 24 months,Method (no look-ahead),-

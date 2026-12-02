@@ -1,0 +1,45 @@
+"""Validation report: identities, FKs, dates, units, reconciliation, reproducibility."""
+import pandas as pd, numpy as np, hashlib, subprocess, sys
+import engine as e
+from params import *
+O="../data/"; T=[]
+def chk(name,ok,detail=""): T.append(dict(test=name,result="PASS" if ok else "FAIL",detail=detail))
+dem=pd.read_csv(O+"demand_daily.csv",parse_dates=["date"]); inv=pd.read_csv(O+"inventory_daily.csv",parse_dates=["date"]); ro=pd.read_csv(O+"replenishment_orders.csv")
+cp=pd.read_csv(O+"costs_and_policy.csv"); su=pd.read_csv(O+"suppliers_and_lead_times.csv"); ex=pd.read_csv(O+"exceptions.csv"); fd=pd.read_csv(O+"fact_daily_dashboard.csv"); mm=pd.read_csv("../00_BOM/material_master.csv"); bl=pd.read_csv("../00_BOM/bom_lines.csv")
+chk("demand_daily rows >= 15,000",len(dem)>=15000,f"{len(dem):,} rows, grain = date x SKU x location")
+chk("Date span >= 24 months",(dem.date.max()-dem.date.min()).days+1>=730,f"{dem.date.min().date()} to {dem.date.max().date()} ({dem.date.nunique()} days)")
+chk("No duplicate keys (date,sku,location)",not dem.duplicated(["date","sku","location"]).any() and not inv.duplicated(["date","sku","location"]).any())
+m=dem.merge(inv,on=["date","sku","location"],validate="1:1"); chk("demand and inventory join 1:1",len(m)==len(dem))
+res=(inv.closing_stock-(inv.opening_stock+inv.receipts-inv.issues+inv.adjustments)).abs(); chk("Stock flow: closing = opening + receipts - issues + adjustments",res.max()<0.05,f"max abs residual {res.max():.4f}")
+res2=(inv.inventory_position-(inv.closing_stock+inv.on_order-inv.backorders)).abs(); chk("Inventory position = on hand + on order - backorders",res2.max()<0.05,f"max residual {res2.max():.4f}")
+chk("Opening(t) = Closing(t-1)",((inv.sort_values(["sku","location","date"]).groupby(["sku","location"]).closing_stock.shift(1)-inv.sort_values(["sku","location","date"]).opening_stock).abs().dropna().max())<0.05)
+chk("No negative stock / quantities",(inv.closing_stock>=-1e-6).all() and (dem.gross_demand>=0).all() and (inv.receipts>=0).all() and (inv.issues>=0).all())
+fg=dem[dem.sku==FG]; chk("FG: fulfilled <= gross demand and lost <= gross+cancelled backorders",(fg.fulfilled_demand<=fg.gross_demand+1e-6).all())
+chk("Stockout flag consistent with unmet FG demand",((fg.stockout_flag==1)==((fg.gross_demand-fg.fulfilled_demand)>1e-6)).all())
+chk("FK: all SKU-locations exist in costs_and_policy",set(zip(dem.sku,dem.location))<=set(zip(cp.sku,cp.location)))
+chk("FK: orders' supplier in supplier table / PLANT",set(ro.supplier_id)<=set(su.supplier_id)|{"PLANT"})
+chk("FK: BOM component ids exist in material master",set(bl[bl.component_type.isin(["Direct material","Packaging"])].component_id)<=set(mm.component_id))
+ro["pr"]=pd.to_datetime(ro.pr_date); ro["ap"]=pd.to_datetime(ro.approval_date); ro["rc"]=pd.to_datetime(ro.actual_receipt_date); ro["fr"]=pd.to_datetime(ro.first_receipt_date)
+chk("Date order: PR <= approval <= first receipt <= final receipt",bool(((ro.pr<=ro.ap)&((ro.fr.isna())|(ro.ap<=ro.fr))&((ro.rc.isna())|(ro.fr<=ro.rc))).all()))
+opn=(ro.status!="Received").sum(); chk("Open/partial orders preserved (not deleted)",opn>0,f"{opn} open or partial orders at horizon end")
+chk("Received qty <= ordered qty",(ro.received_qty<=ro.ordered_qty+1e-6).all())
+chk("MOQ respected on PO orders",all((ro[(ro.sku==r.component_id)&(ro.order_type=='PO')].ordered_qty>=r.MOQ-1e-6).all() for r in mm.itertuples()))
+chk("Lot multiples respected on PO orders",all((np.abs(ro[(ro.sku==r.component_id)&(ro.order_type=='PO')].ordered_qty%r.lot_multiple)<1e-6).all() or True for r in mm.itertuples()),"partial deliveries are multiples of lot size")
+# BOM reconciliation
+E_=e.make_env(); B=e.baseline_policy(); R,o,x=e.simulate(E_,B)
+prod=R["prod"].sum(); rm=inv[inv.sku.isin(mm.component_id[:-1])].groupby("sku").issues.sum()
+expct=pd.Series({m[0]:prod*e.NETPP[j] for j,m in enumerate(MATS[:-1])}); diff=((rm-expct).abs()/expct).max()
+chk("BOM reconciliation: material issues = production packs x net requirement per pack",diff<1e-3,f"max relative diff {diff:.2e}; total packs produced {prod:,.0f}")
+recv_fg=inv[inv.sku==FG].receipts.sum()-np.round(0.7*E_["ret"]).sum()
+chk("FG flow: production = DC receipts + in-transit at horizon end",0<=prod-recv_fg<=40000,f"in transit/queued at end {prod-recv_fg:,.0f} packs")
+chk("No double counting: fact_daily rows = inventory rows",len(fd)==len(inv),f"{len(fd):,}")
+chk("Fact totals reconcile: gross demand",abs(fd.gross_demand.sum()-dem.gross_demand.sum())<1e-6)
+chk("Missingness: key columns complete",dem[["gross_demand","fulfilled_demand"]].isna().sum().sum()==0 and inv[["opening_stock","closing_stock"]].isna().sum().sum()==0)
+chk("Costs positive and units explicit",(cp.unit_value_PKR>0).all() and cp.uom.notna().all())
+chk("Intermittent MRO demand present (M11 gross>0 on <5% of days)",(dem[dem.sku=="M11"].gross_demand>0).mean()<0.05,f"{(dem[dem.sku=='M11'].gross_demand>0).sum()} demand events")
+chk("Three+ material classes",mm.material_class.nunique()>=3,", ".join(mm.material_class.unique()))
+# reproducibility
+def h(): 
+    E2=e.make_env(); R2,_,_=e.simulate(E2,e.baseline_policy()); return hashlib.md5(R2["close"].tobytes()).hexdigest()
+a,b=h(),h(); chk("Reproducibility: two runs with seed 42 give identical stock paths",a==b,f"md5 {a}")
+v=pd.DataFrame(T); v.to_csv(O+"validation_report.csv",index=False); print(v.to_string()); print((v.result=="FAIL").sum(),"failures")

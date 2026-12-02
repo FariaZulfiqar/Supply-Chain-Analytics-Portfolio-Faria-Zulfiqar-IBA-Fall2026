@@ -1,0 +1,3 @@
+driver,breakeven,base,reading
+Shortage cost multiplier (x base margin/penalty),0.00016066766289330305,1.0,Improved policy is cheaper while the true shortage cost stays above this multiple of the assumed value
+Holding-cost multiplier (x 22% annual rate),13.852074704377683,1.0,Improved policy is cheaper while the holding rate stays below this multiple of 22%
