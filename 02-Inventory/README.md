@@ -2,7 +2,7 @@
 
 **Illustrative model built from public information and synthetic data. Not company internal data.**
 
-GitHub repository: https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026
+GitHub repository: https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026/tree/main/02-Inventory
 
 ## Folder guide
 | Folder | Contents |
