@@ -1,0 +1,81 @@
+// Power Query M. Replace <PATH> with the folder containing the CSVs. Paste each block into a blank query (Data > Get Data > From Other Sources > Blank Query > Advanced Editor).
+
+// ---- demand_daily
+let
+  Source = Csv.Document(File.Contents("<PATH>\demand_daily.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{{"date",type date},{"gross_demand",type number},{"fulfilled_demand",type number},{"lost_sales",type number},{"returns",type number},{"promotion_uplift",type number},{"seasonality_index",type number},{"stockout_flag",Int64.Type},{"unfilled_requirement",type number}},"en-US")
+in
+  Typed
+
+// ---- inventory_daily
+let
+  Source = Csv.Document(File.Contents("<PATH>\inventory_daily.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{{"date",type date},{"opening_stock",type number},{"receipts",type number},{"issues",type number},{"adjustments",type number},{"closing_stock",type number},{"inventory_position",type number},{"allocated_stock",type number},{"on_order",type number},{"backorders",type number},{"aged_gt_90d",type number},{"closing_value_PKR",type number}},"en-US")
+in
+  Typed
+
+// ---- replenishment_orders
+let
+  Source = Csv.Document(File.Contents("<PATH>\replenishment_orders.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{{"pr_date",type date},{"approval_date",type date},{"expected_date",type date},{"first_receipt_date",type date},{"actual_receipt_date",type date},{"ordered_qty",type number},{"received_qty",type number},{"lead_time_days_actual",Int64.Type},{"partial_delivery",Int64.Type}},"en-US")
+in
+  Typed
+
+// ---- costs_and_policy
+let
+  Source = Csv.Document(File.Contents("<PATH>\costs_and_policy.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- suppliers_and_lead_times
+let
+  Source = Csv.Document(File.Contents("<PATH>\suppliers_and_lead_times.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- exceptions
+let
+  Source = Csv.Document(File.Contents("<PATH>\exceptions.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- sites_and_locations
+let
+  Source = Csv.Document(File.Contents("<PATH>\sites_and_locations.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- product_and_bom
+let
+  Source = Csv.Document(File.Contents("<PATH>\product_and_bom.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- fact_weekly_both_policies
+let
+  Source = Csv.Document(File.Contents("<PATH>\fact_weekly_both_policies.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),
+  Hdr = Table.PromoteHeaders(Source,[PromoteAllScalars=true]),
+  Typed = Table.TransformColumnTypes(Hdr,{},"en-US")
+in
+  Typed
+
+// ---- fact_inventory (merge demand + inventory 1:1 on date+sku+location; DO NOT merge orders at daily grain - one-to-many)
+let
+  D = demand_daily, I = inventory_daily,
+  J = Table.NestedJoin(D,{"date","sku","location"},I,{"date","sku","location"},"inv",JoinKind.Inner),
+  X = Table.ExpandTableColumn(J,"inv",{"opening_stock","receipts","issues","adjustments","closing_stock","inventory_position","on_order","backorders","aged_gt_90d","closing_value_PKR"})
+in
+  X

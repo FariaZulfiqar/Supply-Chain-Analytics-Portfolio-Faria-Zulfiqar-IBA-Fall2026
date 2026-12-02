@@ -1,0 +1,11 @@
+component_id,component_name,component_uom,gross_per_1000,scrap_yield_percent,net_per_1000,unit_cost_PKR,cost_per_1000_PKR
+M08,HDPE bottle 30-tablet,each,1000.0,1.5,1015.228426395939,14.0,14213.197969543146
+M09,Cap with induction seal,each,1000.0,1.5,1015.228426395939,6.5,6598.984771573603
+M10,Printed carton + leaflet,each,1000.0,1.0,1010.1010101010102,11.0,11111.111111111111
+M07,Film-coating premix,kg,0.9,8.0,0.9782608695652173,3900,3815.2173913043475
+M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",kg,5.1048599999999995,4.0,5.317562499999999,6000,31905.374999999996
+M02,"Ascorbic acid, coated (Vitamin C)",kg,15.0,3.0,15.463917525773196,1350,20876.288659793816
+M03,Vitamin E acetate powder 50% (30 IU/tablet),kg,1.8,3.0,1.8556701030927834,4200,7793.81443298969
+M04,Zinc sulfate monohydrate,kg,2.9999999999999996,2.0,3.061224489795918,950,2908.1632653061224
+M05,Microcrystalline cellulose (filler/binder),kg,4.5,2.0,4.591836734693877,720,3306.1224489795914
+M06,Magnesium stearate (lubricant),kg,0.24,2.0,0.24489795918367346,1150,281.63265306122446

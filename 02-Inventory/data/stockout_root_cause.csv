@@ -1,0 +1,536 @@
+d,node,root_cause,date,location
+33,0,Promotion demand spike,2024-01-03,DC-KHI
+45,0,Promotion demand spike,2024-01-15,DC-KHI
+68,0,Material shortage: Film-coating premix,2024-02-07,DC-KHI
+69,0,Material shortage: Film-coating premix,2024-02-08,DC-KHI
+386,0,Policy: ROP below lead-time demand,2024-12-21,DC-KHI
+387,0,Policy: ROP below lead-time demand,2024-12-22,DC-KHI
+418,0,"Material shortage: Ascorbic acid, coated",2025-01-22,DC-KHI
+447,0,Material shortage: Vitamin E acetate powder 50%,2025-02-20,DC-KHI
+448,0,Material shortage: Vitamin E acetate powder 50%,2025-02-21,DC-KHI
+449,0,Material shortage: Vitamin E acetate powder 50%,2025-02-22,DC-KHI
+450,0,Material shortage: Vitamin E acetate powder 50%,2025-02-23,DC-KHI
+451,0,Material shortage: Vitamin E acetate powder 50%,2025-02-24,DC-KHI
+452,0,Material shortage: Vitamin E acetate powder 50%,2025-02-25,DC-KHI
+454,0,Material shortage: Vitamin E acetate powder 50%,2025-02-27,DC-KHI
+459,0,Material shortage: Vitamin E acetate powder 50%,2025-03-04,DC-KHI
+489,0,Policy: ROP below lead-time demand,2025-04-03,DC-KHI
+531,0,Material shortage: Vitamin E acetate powder 50%,2025-05-15,DC-KHI
+532,0,Material shortage: Vitamin E acetate powder 50%,2025-05-16,DC-KHI
+533,0,Material shortage: Vitamin E acetate powder 50%,2025-05-17,DC-KHI
+540,0,"Material shortage: Ascorbic acid, coated",2025-05-24,DC-KHI
+541,0,"Material shortage: Ascorbic acid, coated",2025-05-25,DC-KHI
+557,0,"Material shortage: Ascorbic acid, coated",2025-06-10,DC-KHI
+558,0,"Material shortage: Ascorbic acid, coated",2025-06-11,DC-KHI
+559,0,"Material shortage: Ascorbic acid, coated",2025-06-12,DC-KHI
+560,0,"Material shortage: Ascorbic acid, coated",2025-06-13,DC-KHI
+561,0,"Material shortage: Ascorbic acid, coated",2025-06-14,DC-KHI
+562,0,"Material shortage: Ascorbic acid, coated",2025-06-15,DC-KHI
+564,0,"Material shortage: Ascorbic acid, coated",2025-06-17,DC-KHI
+565,0,"Material shortage: Ascorbic acid, coated",2025-06-18,DC-KHI
+706,0,Material shortage: B-vitamin blend,2025-11-06,DC-KHI
+707,0,Material shortage: B-vitamin blend,2025-11-07,DC-KHI
+708,0,Material shortage: B-vitamin blend,2025-11-08,DC-KHI
+710,0,Material shortage: B-vitamin blend,2025-11-10,DC-KHI
+711,0,Material shortage: B-vitamin blend,2025-11-11,DC-KHI
+717,0,Material shortage: B-vitamin blend,2025-11-17,DC-KHI
+718,0,Material shortage: B-vitamin blend,2025-11-18,DC-KHI
+721,0,Material shortage: B-vitamin blend,2025-11-21,DC-KHI
+722,0,Material shortage: B-vitamin blend,2025-11-22,DC-KHI
+728,0,Material shortage: B-vitamin blend,2025-11-28,DC-KHI
+732,0,Policy: ROP below lead-time demand,2025-12-02,DC-KHI
+775,0,Material shortage: B-vitamin blend,2026-01-14,DC-KHI
+776,0,Material shortage: B-vitamin blend,2026-01-15,DC-KHI
+777,0,Material shortage: B-vitamin blend,2026-01-16,DC-KHI
+778,0,Material shortage: B-vitamin blend,2026-01-17,DC-KHI
+779,0,Material shortage: B-vitamin blend,2026-01-18,DC-KHI
+780,0,Material shortage: B-vitamin blend,2026-01-19,DC-KHI
+781,0,Material shortage: B-vitamin blend,2026-01-20,DC-KHI
+782,0,Material shortage: B-vitamin blend,2026-01-21,DC-KHI
+784,0,Material shortage: B-vitamin blend,2026-01-23,DC-KHI
+785,0,Material shortage: B-vitamin blend,2026-01-24,DC-KHI
+786,0,Material shortage: B-vitamin blend,2026-01-25,DC-KHI
+809,0,Promotion demand spike,2026-02-17,DC-KHI
+810,0,Promotion demand spike,2026-02-18,DC-KHI
+817,0,Promotion demand spike,2026-02-25,DC-KHI
+833,0,Material shortage: B-vitamin blend,2026-03-13,DC-KHI
+834,0,Material shortage: B-vitamin blend,2026-03-14,DC-KHI
+835,0,Material shortage: B-vitamin blend,2026-03-15,DC-KHI
+836,0,Material shortage: B-vitamin blend,2026-03-16,DC-KHI
+837,0,Material shortage: B-vitamin blend,2026-03-17,DC-KHI
+838,0,Material shortage: B-vitamin blend,2026-03-18,DC-KHI
+839,0,Material shortage: B-vitamin blend,2026-03-19,DC-KHI
+840,0,Material shortage: B-vitamin blend,2026-03-20,DC-KHI
+841,0,Material shortage: B-vitamin blend,2026-03-21,DC-KHI
+842,0,Material shortage: B-vitamin blend,2026-03-22,DC-KHI
+843,0,Material shortage: B-vitamin blend,2026-03-23,DC-KHI
+844,0,Material shortage: B-vitamin blend,2026-03-24,DC-KHI
+845,0,Material shortage: B-vitamin blend,2026-03-25,DC-KHI
+846,0,Material shortage: B-vitamin blend,2026-03-26,DC-KHI
+847,0,Material shortage: B-vitamin blend,2026-03-27,DC-KHI
+848,0,Material shortage: B-vitamin blend,2026-03-28,DC-KHI
+849,0,Material shortage: B-vitamin blend,2026-03-29,DC-KHI
+859,0,Material shortage: Film-coating premix,2026-04-08,DC-KHI
+860,0,Material shortage: Film-coating premix,2026-04-09,DC-KHI
+861,0,Material shortage: Film-coating premix,2026-04-10,DC-KHI
+862,0,Material shortage: Film-coating premix,2026-04-11,DC-KHI
+863,0,Material shortage: Film-coating premix,2026-04-12,DC-KHI
+1016,0,Promotion demand spike,2026-09-12,DC-KHI
+1017,0,Promotion demand spike,2026-09-13,DC-KHI
+1018,0,Promotion demand spike,2026-09-14,DC-KHI
+1019,0,Promotion demand spike,2026-09-15,DC-KHI
+12,1,Policy: ROP below lead-time demand,2023-12-13,DC-LHE
+13,1,Policy: ROP below lead-time demand,2023-12-14,DC-LHE
+35,1,Policy: ROP below lead-time demand,2024-01-05,DC-LHE
+117,1,Material shortage: Vitamin E acetate powder 50%,2024-03-27,DC-LHE
+118,1,Material shortage: Vitamin E acetate powder 50%,2024-03-28,DC-LHE
+119,1,Material shortage: Vitamin E acetate powder 50%,2024-03-29,DC-LHE
+131,1,Policy: ROP below lead-time demand,2024-04-10,DC-LHE
+133,1,Policy: ROP below lead-time demand,2024-04-12,DC-LHE
+134,1,Policy: ROP below lead-time demand,2024-04-13,DC-LHE
+141,1,Policy: ROP below lead-time demand,2024-04-20,DC-LHE
+154,1,Policy: ROP below lead-time demand,2024-05-03,DC-LHE
+216,1,Promotion demand spike,2024-07-04,DC-LHE
+251,1,Promotion demand spike,2024-08-08,DC-LHE
+252,1,Promotion demand spike,2024-08-09,DC-LHE
+264,1,Promotion demand spike,2024-08-21,DC-LHE
+265,1,Promotion demand spike,2024-08-22,DC-LHE
+327,1,Material shortage: Film-coating premix,2024-10-23,DC-LHE
+328,1,Material shortage: Film-coating premix,2024-10-24,DC-LHE
+329,1,Material shortage: Film-coating premix,2024-10-25,DC-LHE
+349,1,Promotion demand spike,2024-11-14,DC-LHE
+355,1,Promotion demand spike,2024-11-20,DC-LHE
+377,1,Promotion demand spike,2024-12-12,DC-LHE
+392,1,Promotion demand spike,2024-12-27,DC-LHE
+408,1,"Material shortage: Ascorbic acid, coated",2025-01-12,DC-LHE
+411,1,"Material shortage: Ascorbic acid, coated",2025-01-15,DC-LHE
+412,1,"Material shortage: Ascorbic acid, coated",2025-01-16,DC-LHE
+413,1,"Material shortage: Ascorbic acid, coated",2025-01-17,DC-LHE
+414,1,"Material shortage: Ascorbic acid, coated",2025-01-18,DC-LHE
+415,1,"Material shortage: Ascorbic acid, coated",2025-01-19,DC-LHE
+416,1,"Material shortage: Ascorbic acid, coated",2025-01-20,DC-LHE
+417,1,"Material shortage: Ascorbic acid, coated",2025-01-21,DC-LHE
+418,1,"Material shortage: Ascorbic acid, coated",2025-01-22,DC-LHE
+451,1,Material shortage: Vitamin E acetate powder 50%,2025-02-24,DC-LHE
+452,1,Material shortage: Vitamin E acetate powder 50%,2025-02-25,DC-LHE
+453,1,Material shortage: Vitamin E acetate powder 50%,2025-02-26,DC-LHE
+454,1,Material shortage: Vitamin E acetate powder 50%,2025-02-27,DC-LHE
+455,1,Material shortage: Vitamin E acetate powder 50%,2025-02-28,DC-LHE
+456,1,Material shortage: Vitamin E acetate powder 50%,2025-03-01,DC-LHE
+457,1,Material shortage: Vitamin E acetate powder 50%,2025-03-02,DC-LHE
+461,1,Material shortage: Vitamin E acetate powder 50%,2025-03-06,DC-LHE
+462,1,Material shortage: Vitamin E acetate powder 50%,2025-03-07,DC-LHE
+463,1,Material shortage: Vitamin E acetate powder 50%,2025-03-08,DC-LHE
+465,1,Material shortage: Vitamin E acetate powder 50%,2025-03-10,DC-LHE
+466,1,Material shortage: Vitamin E acetate powder 50%,2025-03-11,DC-LHE
+492,1,Policy: ROP below lead-time demand,2025-04-06,DC-LHE
+493,1,Policy: ROP below lead-time demand,2025-04-07,DC-LHE
+524,1,Material shortage: Vitamin E acetate powder 50%,2025-05-08,DC-LHE
+528,1,Material shortage: Vitamin E acetate powder 50%,2025-05-12,DC-LHE
+529,1,Material shortage: Vitamin E acetate powder 50%,2025-05-13,DC-LHE
+530,1,Material shortage: Vitamin E acetate powder 50%,2025-05-14,DC-LHE
+531,1,Material shortage: Vitamin E acetate powder 50%,2025-05-15,DC-LHE
+532,1,Material shortage: Vitamin E acetate powder 50%,2025-05-16,DC-LHE
+537,1,Material shortage: Vitamin E acetate powder 50%,2025-05-21,DC-LHE
+545,1,"Material shortage: Ascorbic acid, coated",2025-05-29,DC-LHE
+546,1,"Material shortage: Ascorbic acid, coated",2025-05-30,DC-LHE
+547,1,"Material shortage: Ascorbic acid, coated",2025-05-31,DC-LHE
+548,1,"Material shortage: Ascorbic acid, coated",2025-06-01,DC-LHE
+555,1,"Material shortage: Ascorbic acid, coated",2025-06-08,DC-LHE
+556,1,"Material shortage: Ascorbic acid, coated",2025-06-09,DC-LHE
+557,1,"Material shortage: Ascorbic acid, coated",2025-06-10,DC-LHE
+558,1,"Material shortage: Ascorbic acid, coated",2025-06-11,DC-LHE
+559,1,"Material shortage: Ascorbic acid, coated",2025-06-12,DC-LHE
+560,1,"Material shortage: Ascorbic acid, coated",2025-06-13,DC-LHE
+561,1,"Material shortage: Ascorbic acid, coated",2025-06-14,DC-LHE
+568,1,"Material shortage: Ascorbic acid, coated",2025-06-21,DC-LHE
+569,1,"Material shortage: Ascorbic acid, coated",2025-06-22,DC-LHE
+570,1,"Material shortage: Ascorbic acid, coated",2025-06-23,DC-LHE
+658,1,Policy: ROP below lead-time demand,2025-09-19,DC-LHE
+667,1,Policy: ROP below lead-time demand,2025-09-28,DC-LHE
+690,1,Material shortage: Film-coating premix,2025-10-21,DC-LHE
+706,1,Material shortage: B-vitamin blend,2025-11-06,DC-LHE
+707,1,Material shortage: B-vitamin blend,2025-11-07,DC-LHE
+708,1,Material shortage: B-vitamin blend,2025-11-08,DC-LHE
+711,1,Material shortage: B-vitamin blend,2025-11-11,DC-LHE
+714,1,Material shortage: B-vitamin blend,2025-11-14,DC-LHE
+715,1,Material shortage: B-vitamin blend,2025-11-15,DC-LHE
+716,1,Material shortage: B-vitamin blend,2025-11-16,DC-LHE
+717,1,Material shortage: B-vitamin blend,2025-11-17,DC-LHE
+718,1,Material shortage: B-vitamin blend,2025-11-18,DC-LHE
+719,1,Material shortage: B-vitamin blend,2025-11-19,DC-LHE
+720,1,Material shortage: B-vitamin blend,2025-11-20,DC-LHE
+721,1,Material shortage: B-vitamin blend,2025-11-21,DC-LHE
+780,1,Material shortage: B-vitamin blend,2026-01-19,DC-LHE
+781,1,Material shortage: B-vitamin blend,2026-01-20,DC-LHE
+782,1,Material shortage: B-vitamin blend,2026-01-21,DC-LHE
+783,1,Material shortage: B-vitamin blend,2026-01-22,DC-LHE
+784,1,Material shortage: B-vitamin blend,2026-01-23,DC-LHE
+785,1,Material shortage: B-vitamin blend,2026-01-24,DC-LHE
+812,1,Promotion demand spike,2026-02-20,DC-LHE
+816,1,Promotion demand spike,2026-02-24,DC-LHE
+819,1,Promotion demand spike,2026-02-27,DC-LHE
+822,1,Promotion demand spike,2026-03-02,DC-LHE
+823,1,Promotion demand spike,2026-03-03,DC-LHE
+824,1,Promotion demand spike,2026-03-04,DC-LHE
+825,1,Material shortage: B-vitamin blend,2026-03-05,DC-LHE
+826,1,Material shortage: B-vitamin blend,2026-03-06,DC-LHE
+830,1,Material shortage: B-vitamin blend,2026-03-10,DC-LHE
+833,1,Material shortage: B-vitamin blend,2026-03-13,DC-LHE
+834,1,Material shortage: B-vitamin blend,2026-03-14,DC-LHE
+835,1,Material shortage: B-vitamin blend,2026-03-15,DC-LHE
+836,1,Material shortage: B-vitamin blend,2026-03-16,DC-LHE
+837,1,Material shortage: B-vitamin blend,2026-03-17,DC-LHE
+838,1,Material shortage: B-vitamin blend,2026-03-18,DC-LHE
+839,1,Material shortage: B-vitamin blend,2026-03-19,DC-LHE
+840,1,Material shortage: B-vitamin blend,2026-03-20,DC-LHE
+841,1,Material shortage: B-vitamin blend,2026-03-21,DC-LHE
+842,1,Material shortage: B-vitamin blend,2026-03-22,DC-LHE
+843,1,Material shortage: B-vitamin blend,2026-03-23,DC-LHE
+844,1,Material shortage: B-vitamin blend,2026-03-24,DC-LHE
+845,1,Material shortage: B-vitamin blend,2026-03-25,DC-LHE
+846,1,Material shortage: B-vitamin blend,2026-03-26,DC-LHE
+847,1,Material shortage: B-vitamin blend,2026-03-27,DC-LHE
+848,1,Material shortage: B-vitamin blend,2026-03-28,DC-LHE
+849,1,Material shortage: B-vitamin blend,2026-03-29,DC-LHE
+850,1,Material shortage: B-vitamin blend,2026-03-30,DC-LHE
+864,1,Material shortage: Film-coating premix,2026-04-13,DC-LHE
+865,1,Material shortage: Film-coating premix,2026-04-14,DC-LHE
+866,1,Material shortage: Film-coating premix,2026-04-15,DC-LHE
+867,1,Material shortage: Film-coating premix,2026-04-16,DC-LHE
+1019,1,Promotion demand spike,2026-09-15,DC-LHE
+1020,1,Promotion demand spike,2026-09-16,DC-LHE
+1071,1,Policy: ROP below lead-time demand,2026-11-06,DC-LHE
+13,2,Policy: ROP below lead-time demand,2023-12-14,DC-ISB
+27,2,Policy: ROP below lead-time demand,2023-12-28,DC-ISB
+62,2,Promotion demand spike,2024-02-01,DC-ISB
+63,2,Promotion demand spike,2024-02-02,DC-ISB
+64,2,Promotion demand spike,2024-02-03,DC-ISB
+65,2,Promotion demand spike,2024-02-04,DC-ISB
+66,2,Material shortage: Film-coating premix,2024-02-05,DC-ISB
+67,2,Material shortage: Film-coating premix,2024-02-06,DC-ISB
+68,2,Material shortage: Film-coating premix,2024-02-07,DC-ISB
+88,2,Material shortage: Microcrystalline cellulose,2024-02-27,DC-ISB
+89,2,Material shortage: Microcrystalline cellulose,2024-02-28,DC-ISB
+112,2,Material shortage: Vitamin E acetate powder 50%,2024-03-22,DC-ISB
+113,2,Material shortage: Vitamin E acetate powder 50%,2024-03-23,DC-ISB
+114,2,Material shortage: Vitamin E acetate powder 50%,2024-03-24,DC-ISB
+115,2,Material shortage: Vitamin E acetate powder 50%,2024-03-25,DC-ISB
+116,2,Material shortage: Vitamin E acetate powder 50%,2024-03-26,DC-ISB
+138,2,Policy: ROP below lead-time demand,2024-04-17,DC-ISB
+139,2,Policy: ROP below lead-time demand,2024-04-18,DC-ISB
+156,2,Policy: ROP below lead-time demand,2024-05-05,DC-ISB
+157,2,Policy: ROP below lead-time demand,2024-05-06,DC-ISB
+221,2,Policy: ROP below lead-time demand,2024-07-09,DC-ISB
+273,2,Policy: ROP below lead-time demand,2024-08-30,DC-ISB
+274,2,Policy: ROP below lead-time demand,2024-08-31,DC-ISB
+291,2,Material shortage: Printed carton + leaflet,2024-09-17,DC-ISB
+297,2,Material shortage: B-vitamin blend,2024-09-23,DC-ISB
+298,2,Material shortage: B-vitamin blend,2024-09-24,DC-ISB
+299,2,Material shortage: B-vitamin blend,2024-09-25,DC-ISB
+300,2,Material shortage: B-vitamin blend,2024-09-26,DC-ISB
+321,2,Material shortage: Film-coating premix,2024-10-17,DC-ISB
+322,2,Material shortage: Film-coating premix,2024-10-18,DC-ISB
+323,2,Material shortage: Film-coating premix,2024-10-19,DC-ISB
+324,2,Material shortage: Film-coating premix,2024-10-20,DC-ISB
+330,2,Material shortage: Film-coating premix,2024-10-26,DC-ISB
+346,2,Policy: ROP below lead-time demand,2024-11-11,DC-ISB
+347,2,Policy: ROP below lead-time demand,2024-11-12,DC-ISB
+368,2,Policy: ROP below lead-time demand,2024-12-03,DC-ISB
+415,2,"Material shortage: Ascorbic acid, coated",2025-01-19,DC-ISB
+416,2,"Material shortage: Ascorbic acid, coated",2025-01-20,DC-ISB
+417,2,"Material shortage: Ascorbic acid, coated",2025-01-21,DC-ISB
+418,2,"Material shortage: Ascorbic acid, coated",2025-01-22,DC-ISB
+431,2,Policy: ROP below lead-time demand,2025-02-04,DC-ISB
+432,2,Policy: ROP below lead-time demand,2025-02-05,DC-ISB
+433,2,Policy: ROP below lead-time demand,2025-02-06,DC-ISB
+448,2,Material shortage: Vitamin E acetate powder 50%,2025-02-21,DC-ISB
+449,2,Material shortage: Vitamin E acetate powder 50%,2025-02-22,DC-ISB
+450,2,Material shortage: Vitamin E acetate powder 50%,2025-02-23,DC-ISB
+451,2,Material shortage: Vitamin E acetate powder 50%,2025-02-24,DC-ISB
+452,2,Material shortage: Vitamin E acetate powder 50%,2025-02-25,DC-ISB
+453,2,Material shortage: Vitamin E acetate powder 50%,2025-02-26,DC-ISB
+456,2,Material shortage: Vitamin E acetate powder 50%,2025-03-01,DC-ISB
+459,2,Material shortage: Vitamin E acetate powder 50%,2025-03-04,DC-ISB
+460,2,Material shortage: Vitamin E acetate powder 50%,2025-03-05,DC-ISB
+461,2,Material shortage: Vitamin E acetate powder 50%,2025-03-06,DC-ISB
+462,2,Material shortage: Vitamin E acetate powder 50%,2025-03-07,DC-ISB
+463,2,Material shortage: Vitamin E acetate powder 50%,2025-03-08,DC-ISB
+464,2,Material shortage: Vitamin E acetate powder 50%,2025-03-09,DC-ISB
+467,2,Material shortage: Vitamin E acetate powder 50%,2025-03-12,DC-ISB
+468,2,Material shortage: Vitamin E acetate powder 50%,2025-03-13,DC-ISB
+529,2,Material shortage: Vitamin E acetate powder 50%,2025-05-13,DC-ISB
+530,2,Material shortage: Vitamin E acetate powder 50%,2025-05-14,DC-ISB
+531,2,Material shortage: Vitamin E acetate powder 50%,2025-05-15,DC-ISB
+532,2,Material shortage: Vitamin E acetate powder 50%,2025-05-16,DC-ISB
+533,2,Material shortage: Vitamin E acetate powder 50%,2025-05-17,DC-ISB
+547,2,"Material shortage: Ascorbic acid, coated",2025-05-31,DC-ISB
+548,2,"Material shortage: Ascorbic acid, coated",2025-06-01,DC-ISB
+551,2,"Material shortage: Ascorbic acid, coated",2025-06-04,DC-ISB
+556,2,"Material shortage: Ascorbic acid, coated",2025-06-09,DC-ISB
+557,2,"Material shortage: Ascorbic acid, coated",2025-06-10,DC-ISB
+558,2,"Material shortage: Ascorbic acid, coated",2025-06-11,DC-ISB
+559,2,"Material shortage: Ascorbic acid, coated",2025-06-12,DC-ISB
+560,2,"Material shortage: Ascorbic acid, coated",2025-06-13,DC-ISB
+561,2,"Material shortage: Ascorbic acid, coated",2025-06-14,DC-ISB
+562,2,"Material shortage: Ascorbic acid, coated",2025-06-15,DC-ISB
+563,2,"Material shortage: Ascorbic acid, coated",2025-06-16,DC-ISB
+650,2,Promotion demand spike,2025-09-11,DC-ISB
+673,2,Promotion demand spike,2025-10-04,DC-ISB
+674,2,Promotion demand spike,2025-10-05,DC-ISB
+689,2,Material shortage: Film-coating premix,2025-10-20,DC-ISB
+704,2,Material shortage: B-vitamin blend,2025-11-04,DC-ISB
+705,2,Material shortage: B-vitamin blend,2025-11-05,DC-ISB
+706,2,Material shortage: B-vitamin blend,2025-11-06,DC-ISB
+707,2,Material shortage: B-vitamin blend,2025-11-07,DC-ISB
+708,2,Material shortage: B-vitamin blend,2025-11-08,DC-ISB
+709,2,Material shortage: B-vitamin blend,2025-11-09,DC-ISB
+710,2,Material shortage: B-vitamin blend,2025-11-10,DC-ISB
+718,2,Material shortage: B-vitamin blend,2025-11-18,DC-ISB
+719,2,Material shortage: B-vitamin blend,2025-11-19,DC-ISB
+726,2,Material shortage: B-vitamin blend,2025-11-26,DC-ISB
+727,2,Material shortage: B-vitamin blend,2025-11-27,DC-ISB
+728,2,Material shortage: B-vitamin blend,2025-11-28,DC-ISB
+759,2,Policy: ROP below lead-time demand,2025-12-29,DC-ISB
+760,2,Policy: ROP below lead-time demand,2025-12-30,DC-ISB
+761,2,Policy: ROP below lead-time demand,2025-12-31,DC-ISB
+775,2,Material shortage: B-vitamin blend,2026-01-14,DC-ISB
+776,2,Material shortage: B-vitamin blend,2026-01-15,DC-ISB
+777,2,Material shortage: B-vitamin blend,2026-01-16,DC-ISB
+778,2,Material shortage: B-vitamin blend,2026-01-17,DC-ISB
+779,2,Material shortage: B-vitamin blend,2026-01-18,DC-ISB
+780,2,Material shortage: B-vitamin blend,2026-01-19,DC-ISB
+781,2,Material shortage: B-vitamin blend,2026-01-20,DC-ISB
+782,2,Material shortage: B-vitamin blend,2026-01-21,DC-ISB
+783,2,Material shortage: B-vitamin blend,2026-01-22,DC-ISB
+784,2,Material shortage: B-vitamin blend,2026-01-23,DC-ISB
+788,2,Material shortage: B-vitamin blend,2026-01-27,DC-ISB
+789,2,Material shortage: B-vitamin blend,2026-01-28,DC-ISB
+790,2,Material shortage: B-vitamin blend,2026-01-29,DC-ISB
+821,2,Promotion demand spike,2026-03-01,DC-ISB
+822,2,Promotion demand spike,2026-03-02,DC-ISB
+823,2,Promotion demand spike,2026-03-03,DC-ISB
+824,2,Promotion demand spike,2026-03-04,DC-ISB
+825,2,Material shortage: B-vitamin blend,2026-03-05,DC-ISB
+826,2,Material shortage: B-vitamin blend,2026-03-06,DC-ISB
+838,2,Material shortage: B-vitamin blend,2026-03-18,DC-ISB
+839,2,Material shortage: B-vitamin blend,2026-03-19,DC-ISB
+840,2,Material shortage: B-vitamin blend,2026-03-20,DC-ISB
+841,2,Material shortage: B-vitamin blend,2026-03-21,DC-ISB
+842,2,Material shortage: B-vitamin blend,2026-03-22,DC-ISB
+843,2,Material shortage: B-vitamin blend,2026-03-23,DC-ISB
+844,2,Material shortage: B-vitamin blend,2026-03-24,DC-ISB
+845,2,Material shortage: B-vitamin blend,2026-03-25,DC-ISB
+846,2,Material shortage: B-vitamin blend,2026-03-26,DC-ISB
+847,2,Material shortage: B-vitamin blend,2026-03-27,DC-ISB
+848,2,Material shortage: B-vitamin blend,2026-03-28,DC-ISB
+849,2,Material shortage: B-vitamin blend,2026-03-29,DC-ISB
+850,2,Material shortage: B-vitamin blend,2026-03-30,DC-ISB
+851,2,Material shortage: B-vitamin blend,2026-03-31,DC-ISB
+857,2,Material shortage: Film-coating premix,2026-04-06,DC-ISB
+858,2,Material shortage: Film-coating premix,2026-04-07,DC-ISB
+859,2,Material shortage: Film-coating premix,2026-04-08,DC-ISB
+860,2,Material shortage: Film-coating premix,2026-04-09,DC-ISB
+861,2,Material shortage: Film-coating premix,2026-04-10,DC-ISB
+862,2,Material shortage: Film-coating premix,2026-04-11,DC-ISB
+863,2,Material shortage: Film-coating premix,2026-04-12,DC-ISB
+935,2,Promotion demand spike,2026-06-23,DC-ISB
+936,2,Promotion demand spike,2026-06-24,DC-ISB
+965,2,Policy: ROP below lead-time demand,2026-07-23,DC-ISB
+1034,2,Policy: ROP below lead-time demand,2026-09-30,DC-ISB
+1035,2,Line downtime / capacity,2026-10-01,DC-ISB
+1036,2,Line downtime / capacity,2026-10-02,DC-ISB
+1060,2,Policy: ROP below lead-time demand,2026-10-26,DC-ISB
+10,3,Promotion demand spike,2023-12-11,DC-PEW
+17,3,Promotion demand spike,2023-12-18,DC-PEW
+45,3,Policy: ROP below lead-time demand,2024-01-15,DC-PEW
+51,3,Policy: ROP below lead-time demand,2024-01-21,DC-PEW
+52,3,Policy: ROP below lead-time demand,2024-01-22,DC-PEW
+53,3,Policy: ROP below lead-time demand,2024-01-23,DC-PEW
+54,3,Policy: ROP below lead-time demand,2024-01-24,DC-PEW
+74,3,Material shortage: Film-coating premix,2024-02-13,DC-PEW
+75,3,Material shortage: Film-coating premix,2024-02-14,DC-PEW
+76,3,Material shortage: Film-coating premix,2024-02-15,DC-PEW
+78,3,Material shortage: Film-coating premix,2024-02-17,DC-PEW
+83,3,Material shortage: Microcrystalline cellulose,2024-02-22,DC-PEW
+90,3,Material shortage: Microcrystalline cellulose,2024-02-29,DC-PEW
+91,3,Material shortage: Microcrystalline cellulose,2024-03-01,DC-PEW
+97,3,Promotion demand spike,2024-03-07,DC-PEW
+98,3,Promotion demand spike,2024-03-08,DC-PEW
+104,3,Promotion demand spike,2024-03-14,DC-PEW
+105,3,Promotion demand spike,2024-03-15,DC-PEW
+111,3,Material shortage: Vitamin E acetate powder 50%,2024-03-21,DC-PEW
+112,3,Material shortage: Vitamin E acetate powder 50%,2024-03-22,DC-PEW
+113,3,Material shortage: Vitamin E acetate powder 50%,2024-03-23,DC-PEW
+114,3,Material shortage: Vitamin E acetate powder 50%,2024-03-24,DC-PEW
+115,3,Material shortage: Vitamin E acetate powder 50%,2024-03-25,DC-PEW
+120,3,Material shortage: Vitamin E acetate powder 50%,2024-03-30,DC-PEW
+121,3,Material shortage: Vitamin E acetate powder 50%,2024-03-31,DC-PEW
+122,3,Material shortage: Vitamin E acetate powder 50%,2024-04-01,DC-PEW
+127,3,Policy: ROP below lead-time demand,2024-04-06,DC-PEW
+128,3,Policy: ROP below lead-time demand,2024-04-07,DC-PEW
+129,3,Policy: ROP below lead-time demand,2024-04-08,DC-PEW
+137,3,Policy: ROP below lead-time demand,2024-04-16,DC-PEW
+153,3,Policy: ROP below lead-time demand,2024-05-02,DC-PEW
+154,3,Policy: ROP below lead-time demand,2024-05-03,DC-PEW
+155,3,Policy: ROP below lead-time demand,2024-05-04,DC-PEW
+156,3,Policy: ROP below lead-time demand,2024-05-05,DC-PEW
+157,3,Policy: ROP below lead-time demand,2024-05-06,DC-PEW
+158,3,Policy: ROP below lead-time demand,2024-05-07,DC-PEW
+181,3,Policy: ROP below lead-time demand,2024-05-30,DC-PEW
+182,3,Policy: ROP below lead-time demand,2024-05-31,DC-PEW
+201,3,Policy: ROP below lead-time demand,2024-06-19,DC-PEW
+244,3,Promotion demand spike,2024-08-01,DC-PEW
+245,3,Promotion demand spike,2024-08-02,DC-PEW
+246,3,Promotion demand spike,2024-08-03,DC-PEW
+252,3,Promotion demand spike,2024-08-09,DC-PEW
+253,3,Promotion demand spike,2024-08-10,DC-PEW
+254,3,Promotion demand spike,2024-08-11,DC-PEW
+255,3,Promotion demand spike,2024-08-12,DC-PEW
+328,3,Material shortage: Film-coating premix,2024-10-24,DC-PEW
+329,3,Material shortage: Film-coating premix,2024-10-25,DC-PEW
+330,3,Material shortage: Film-coating premix,2024-10-26,DC-PEW
+331,3,Material shortage: Film-coating premix,2024-10-27,DC-PEW
+332,3,Material shortage: Film-coating premix,2024-10-28,DC-PEW
+333,3,Material shortage: Film-coating premix,2024-10-29,DC-PEW
+349,3,Policy: ROP below lead-time demand,2024-11-14,DC-PEW
+357,3,Policy: ROP below lead-time demand,2024-11-22,DC-PEW
+358,3,Policy: ROP below lead-time demand,2024-11-23,DC-PEW
+379,3,Policy: ROP below lead-time demand,2024-12-14,DC-PEW
+380,3,Policy: ROP below lead-time demand,2024-12-15,DC-PEW
+388,3,Policy: ROP below lead-time demand,2024-12-23,DC-PEW
+389,3,Policy: ROP below lead-time demand,2024-12-24,DC-PEW
+404,3,"Material shortage: Ascorbic acid, coated",2025-01-08,DC-PEW
+412,3,"Material shortage: Ascorbic acid, coated",2025-01-16,DC-PEW
+413,3,"Material shortage: Ascorbic acid, coated",2025-01-17,DC-PEW
+414,3,"Material shortage: Ascorbic acid, coated",2025-01-18,DC-PEW
+415,3,"Material shortage: Ascorbic acid, coated",2025-01-19,DC-PEW
+416,3,"Material shortage: Ascorbic acid, coated",2025-01-20,DC-PEW
+417,3,"Material shortage: Ascorbic acid, coated",2025-01-21,DC-PEW
+418,3,"Material shortage: Ascorbic acid, coated",2025-01-22,DC-PEW
+431,3,Policy: ROP below lead-time demand,2025-02-04,DC-PEW
+432,3,Policy: ROP below lead-time demand,2025-02-05,DC-PEW
+438,3,Policy: ROP below lead-time demand,2025-02-11,DC-PEW
+439,3,Material shortage: Vitamin E acetate powder 50%,2025-02-12,DC-PEW
+440,3,Material shortage: Vitamin E acetate powder 50%,2025-02-13,DC-PEW
+446,3,Material shortage: Vitamin E acetate powder 50%,2025-02-19,DC-PEW
+451,3,Material shortage: Vitamin E acetate powder 50%,2025-02-24,DC-PEW
+452,3,Material shortage: Vitamin E acetate powder 50%,2025-02-25,DC-PEW
+453,3,Material shortage: Vitamin E acetate powder 50%,2025-02-26,DC-PEW
+454,3,Material shortage: Vitamin E acetate powder 50%,2025-02-27,DC-PEW
+455,3,Material shortage: Vitamin E acetate powder 50%,2025-02-28,DC-PEW
+456,3,Material shortage: Vitamin E acetate powder 50%,2025-03-01,DC-PEW
+457,3,Material shortage: Vitamin E acetate powder 50%,2025-03-02,DC-PEW
+458,3,Material shortage: Vitamin E acetate powder 50%,2025-03-03,DC-PEW
+459,3,Material shortage: Vitamin E acetate powder 50%,2025-03-04,DC-PEW
+460,3,Material shortage: Vitamin E acetate powder 50%,2025-03-05,DC-PEW
+461,3,Material shortage: Vitamin E acetate powder 50%,2025-03-06,DC-PEW
+462,3,Material shortage: Vitamin E acetate powder 50%,2025-03-07,DC-PEW
+463,3,Material shortage: Vitamin E acetate powder 50%,2025-03-08,DC-PEW
+473,3,Policy: ROP below lead-time demand,2025-03-18,DC-PEW
+474,3,Policy: ROP below lead-time demand,2025-03-19,DC-PEW
+475,3,Policy: ROP below lead-time demand,2025-03-20,DC-PEW
+481,3,Policy: ROP below lead-time demand,2025-03-26,DC-PEW
+506,3,Policy: ROP below lead-time demand,2025-04-20,DC-PEW
+521,3,Material shortage: Vitamin E acetate powder 50%,2025-05-05,DC-PEW
+522,3,Material shortage: Vitamin E acetate powder 50%,2025-05-06,DC-PEW
+529,3,Material shortage: Vitamin E acetate powder 50%,2025-05-13,DC-PEW
+530,3,Material shortage: Vitamin E acetate powder 50%,2025-05-14,DC-PEW
+531,3,Material shortage: Vitamin E acetate powder 50%,2025-05-15,DC-PEW
+532,3,Material shortage: Vitamin E acetate powder 50%,2025-05-16,DC-PEW
+533,3,Material shortage: Vitamin E acetate powder 50%,2025-05-17,DC-PEW
+534,3,Material shortage: Vitamin E acetate powder 50%,2025-05-18,DC-PEW
+549,3,"Material shortage: Ascorbic acid, coated",2025-06-02,DC-PEW
+550,3,"Material shortage: Ascorbic acid, coated",2025-06-03,DC-PEW
+551,3,"Material shortage: Ascorbic acid, coated",2025-06-04,DC-PEW
+552,3,"Material shortage: Ascorbic acid, coated",2025-06-05,DC-PEW
+553,3,"Material shortage: Ascorbic acid, coated",2025-06-06,DC-PEW
+554,3,"Material shortage: Ascorbic acid, coated",2025-06-07,DC-PEW
+555,3,"Material shortage: Ascorbic acid, coated",2025-06-08,DC-PEW
+556,3,"Material shortage: Ascorbic acid, coated",2025-06-09,DC-PEW
+557,3,"Material shortage: Ascorbic acid, coated",2025-06-10,DC-PEW
+558,3,"Material shortage: Ascorbic acid, coated",2025-06-11,DC-PEW
+559,3,"Material shortage: Ascorbic acid, coated",2025-06-12,DC-PEW
+560,3,"Material shortage: Ascorbic acid, coated",2025-06-13,DC-PEW
+561,3,"Material shortage: Ascorbic acid, coated",2025-06-14,DC-PEW
+562,3,"Material shortage: Ascorbic acid, coated",2025-06-15,DC-PEW
+563,3,"Material shortage: Ascorbic acid, coated",2025-06-16,DC-PEW
+566,3,"Material shortage: Ascorbic acid, coated",2025-06-19,DC-PEW
+567,3,"Material shortage: Ascorbic acid, coated",2025-06-20,DC-PEW
+568,3,"Material shortage: Ascorbic acid, coated",2025-06-21,DC-PEW
+569,3,"Material shortage: Ascorbic acid, coated",2025-06-22,DC-PEW
+570,3,"Material shortage: Ascorbic acid, coated",2025-06-23,DC-PEW
+644,3,Policy: ROP below lead-time demand,2025-09-05,DC-PEW
+694,3,Policy: ROP below lead-time demand,2025-10-25,DC-PEW
+709,3,Material shortage: B-vitamin blend,2025-11-09,DC-PEW
+710,3,Material shortage: B-vitamin blend,2025-11-10,DC-PEW
+711,3,Material shortage: B-vitamin blend,2025-11-11,DC-PEW
+717,3,Material shortage: B-vitamin blend,2025-11-17,DC-PEW
+718,3,Material shortage: B-vitamin blend,2025-11-18,DC-PEW
+719,3,Material shortage: B-vitamin blend,2025-11-19,DC-PEW
+720,3,Material shortage: B-vitamin blend,2025-11-20,DC-PEW
+721,3,Material shortage: B-vitamin blend,2025-11-21,DC-PEW
+722,3,Material shortage: B-vitamin blend,2025-11-22,DC-PEW
+723,3,Material shortage: B-vitamin blend,2025-11-23,DC-PEW
+724,3,Material shortage: B-vitamin blend,2025-11-24,DC-PEW
+725,3,Material shortage: B-vitamin blend,2025-11-25,DC-PEW
+726,3,Material shortage: B-vitamin blend,2025-11-26,DC-PEW
+740,3,Policy: ROP below lead-time demand,2025-12-10,DC-PEW
+741,3,Policy: ROP below lead-time demand,2025-12-11,DC-PEW
+747,3,Policy: ROP below lead-time demand,2025-12-17,DC-PEW
+748,3,Policy: ROP below lead-time demand,2025-12-18,DC-PEW
+762,3,Policy: ROP below lead-time demand,2026-01-01,DC-PEW
+763,3,Policy: ROP below lead-time demand,2026-01-02,DC-PEW
+779,3,Material shortage: B-vitamin blend,2026-01-18,DC-PEW
+780,3,Material shortage: B-vitamin blend,2026-01-19,DC-PEW
+781,3,Material shortage: B-vitamin blend,2026-01-20,DC-PEW
+782,3,Material shortage: B-vitamin blend,2026-01-21,DC-PEW
+783,3,Material shortage: B-vitamin blend,2026-01-22,DC-PEW
+784,3,Material shortage: B-vitamin blend,2026-01-23,DC-PEW
+785,3,Material shortage: B-vitamin blend,2026-01-24,DC-PEW
+786,3,Material shortage: B-vitamin blend,2026-01-25,DC-PEW
+787,3,Material shortage: B-vitamin blend,2026-01-26,DC-PEW
+788,3,Material shortage: B-vitamin blend,2026-01-27,DC-PEW
+789,3,Material shortage: B-vitamin blend,2026-01-28,DC-PEW
+813,3,Promotion demand spike,2026-02-21,DC-PEW
+814,3,Promotion demand spike,2026-02-22,DC-PEW
+815,3,Promotion demand spike,2026-02-23,DC-PEW
+816,3,Promotion demand spike,2026-02-24,DC-PEW
+829,3,Material shortage: B-vitamin blend,2026-03-09,DC-PEW
+830,3,Material shortage: B-vitamin blend,2026-03-10,DC-PEW
+831,3,Material shortage: B-vitamin blend,2026-03-11,DC-PEW
+832,3,Material shortage: B-vitamin blend,2026-03-12,DC-PEW
+833,3,Material shortage: B-vitamin blend,2026-03-13,DC-PEW
+834,3,Material shortage: B-vitamin blend,2026-03-14,DC-PEW
+835,3,Material shortage: B-vitamin blend,2026-03-15,DC-PEW
+836,3,Material shortage: B-vitamin blend,2026-03-16,DC-PEW
+837,3,Material shortage: B-vitamin blend,2026-03-17,DC-PEW
+838,3,Material shortage: B-vitamin blend,2026-03-18,DC-PEW
+839,3,Material shortage: B-vitamin blend,2026-03-19,DC-PEW
+840,3,Material shortage: B-vitamin blend,2026-03-20,DC-PEW
+841,3,Material shortage: B-vitamin blend,2026-03-21,DC-PEW
+842,3,Material shortage: B-vitamin blend,2026-03-22,DC-PEW
+843,3,Material shortage: B-vitamin blend,2026-03-23,DC-PEW
+844,3,Material shortage: B-vitamin blend,2026-03-24,DC-PEW
+845,3,Material shortage: B-vitamin blend,2026-03-25,DC-PEW
+846,3,Material shortage: B-vitamin blend,2026-03-26,DC-PEW
+847,3,Material shortage: B-vitamin blend,2026-03-27,DC-PEW
+848,3,Material shortage: B-vitamin blend,2026-03-28,DC-PEW
+859,3,Material shortage: Film-coating premix,2026-04-08,DC-PEW
+860,3,Material shortage: Film-coating premix,2026-04-09,DC-PEW
+861,3,Material shortage: Film-coating premix,2026-04-10,DC-PEW
+862,3,Material shortage: Film-coating premix,2026-04-11,DC-PEW
+863,3,Material shortage: Film-coating premix,2026-04-12,DC-PEW
+864,3,Material shortage: Film-coating premix,2026-04-13,DC-PEW
+1012,3,Material shortage: Film-coating premix,2026-09-08,DC-PEW
+1021,3,Promotion demand spike,2026-09-17,DC-PEW
+1022,3,Promotion demand spike,2026-09-18,DC-PEW
+1034,3,Promotion demand spike,2026-09-30,DC-PEW
+1035,3,Line downtime / capacity,2026-10-01,DC-PEW
+1067,3,Promotion demand spike,2026-11-02,DC-PEW
+1072,3,Promotion demand spike,2026-11-07,DC-PEW
+1073,3,Promotion demand spike,2026-11-08,DC-PEW
+1078,3,Promotion demand spike,2026-11-13,DC-PEW
+1079,3,Promotion demand spike,2026-11-14,DC-PEW
+1089,3,Material shortage: B-vitamin blend,2026-11-24,DC-PEW
+1095,3,Material shortage: B-vitamin blend,2026-11-30,DC-PEW

@@ -1,0 +1,12 @@
+supplier_id,supplier_name,material,origin,promised_lead_time_days,historical_lead_time_mean_days,historical_lead_time_sd_days,min_days,max_days,on_time_in_full_rate,on_time_rate,partial_delivery_rate,n_pos,lead_time_cv,provenance
+S01,Vitamin Blend Supplier A (synthetic),M01,Import (EU/China),45,54.9,13.2,37,82,0.22,0.303,0.273,33,0.241,SYNTHETIC (seed 42)
+S02,Ascorbic Acid Supplier B (synthetic),M02,Import (China),40,46.4,10.9,28,77,0.248,0.273,0.091,33,0.235,SYNTHETIC (seed 42)
+S03,Vitamin E Supplier C (synthetic),M03,Import (EU),45,53.2,12.6,34,86,0.202,0.259,0.222,27,0.237,SYNTHETIC (seed 42)
+S04,Mineral Distributor D (synthetic),M04,Local distributor,14,16.5,4.7,11,33,0.301,0.353,0.147,34,0.285,SYNTHETIC (seed 42)
+S05,Excipient Distributor E (synthetic),M05,Local distributor,21,22.9,3.7,16,33,0.352,0.375,0.062,32,0.162,SYNTHETIC (seed 42)
+S05,Excipient Distributor E (synthetic),M06,Local distributor,21,22.8,3.9,15,29,0.421,0.421,0.0,19,0.172,SYNTHETIC (seed 42)
+S06,Coating Premix Supplier F (synthetic),M07,Import (EU/India),35,42.2,10.7,25,69,0.243,0.292,0.167,24,0.254,SYNTHETIC (seed 42)
+S07,Plastic Converter G (synthetic),M08,Local converter,10,12.0,4.0,8,24,0.373,0.424,0.121,33,0.333,SYNTHETIC (seed 42)
+S07,Plastic Converter G (synthetic),M09,Local converter,10,11.8,3.3,9,23,0.313,0.333,0.061,33,0.281,SYNTHETIC (seed 42)
+S08,Carton Printer H (synthetic),M10,Local printer,12,15.8,4.7,10,27,0.21,0.265,0.206,34,0.299,SYNTHETIC (seed 42)
+S09,Press Tooling OEM I (synthetic),M11,OEM import,60,77.0,20.2,57,107,0.286,0.286,0.0,7,0.263,SYNTHETIC (seed 42)

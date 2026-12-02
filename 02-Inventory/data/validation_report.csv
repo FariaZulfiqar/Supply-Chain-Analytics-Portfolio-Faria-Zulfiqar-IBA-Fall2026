@@ -1,0 +1,28 @@
+test,result,detail
+"demand_daily rows >= 15,000",PASS,"16,440 rows, grain = date x SKU x location"
+Date span >= 24 months,PASS,2023-12-01 to 2026-11-30 (1096 days)
+"No duplicate keys (date,sku,location)",PASS,
+demand and inventory join 1:1,PASS,
+Stock flow: closing = opening + receipts - issues + adjustments,PASS,max abs residual 0.0010
+Inventory position = on hand + on order - backorders,PASS,max residual 0.0010
+Opening(t) = Closing(t-1),PASS,
+No negative stock / quantities,PASS,
+FG: fulfilled <= gross demand and lost <= gross+cancelled backorders,PASS,
+Stockout flag consistent with unmet FG demand,PASS,
+FK: all SKU-locations exist in costs_and_policy,PASS,
+FK: orders' supplier in supplier table / PLANT,PASS,
+FK: BOM component ids exist in material master,PASS,
+Date order: PR <= approval <= first receipt <= final receipt,PASS,
+Open/partial orders preserved (not deleted),PASS,20 open or partial orders at horizon end
+Received qty <= ordered qty,PASS,
+MOQ respected on PO orders,PASS,
+Lot multiples respected on PO orders,PASS,partial deliveries are multiples of lot size
+BOM reconciliation: material issues = production packs x net requirement per pack,PASS,"max relative diff 4.02e-04; total packs produced 1,973,265"
+FG flow: production = DC receipts + in-transit at horizon end,PASS,"in transit/queued at end 8,105 packs"
+No double counting: fact_daily rows = inventory rows,PASS,"16,440"
+Fact totals reconcile: gross demand,PASS,
+Missingness: key columns complete,PASS,
+Costs positive and units explicit,PASS,
+Intermittent MRO demand present (M11 gross>0 on <5% of days),PASS,8 demand events
+Three+ material classes,PASS,"Imported API/premix, Local excipient/mineral, Packaging, MRO spare (intermittent)"
+Reproducibility: two runs with seed 42 give identical stock paths,PASS,md5 3432cbd87aa69ef146cc072e981e464f

@@ -1,0 +1,9 @@
+seq,operation,equipment,materials_consumed,note,duration_days_assumed
+1,Dispensing & weighing,Dispensing booth,M01-M07,Weigh to batch sheet; QC release of materials,1
+2,Sifting & blending,Blender / sifter,M01-M06,Dry blend; moisture-sensitive vitamins,1
+3,Compression,Tablet press (punch & die M11),blend,Direct compression/roller compaction ASSUMED,1
+4,Film coating,Coating pan,M07,Aqueous film coat,1
+5,Counting & bottling,Counter/filler,"M08,M09",30 tablets per bottle,1
+6,Induction sealing & capping,Induction sealer,M09,,1
+7,Labelling & cartoning,Cartoner/labeller,M10,,1
+8,QA batch release,QA lab,,~3 calendar-day hold ASSUMED,3

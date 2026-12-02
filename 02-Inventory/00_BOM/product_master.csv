@@ -1,0 +1,4 @@
+sku,description,type,uom,pack_conversion,trade_price_PKR,provenance_tag
+SBZ30,Surbex-Z 30-tablet bottle (finished pack),FG,pack,1 pack = 1 bottle + carton,288.0,REAL pack size 30s / ASSUMED bottle format
+SBZ-TAB-FC,Film-coated tablet (intermediate),SFG,tablet,30 per pack,,ASSUMED
+SBZ-CORE,Uncoated tablet core (compressed blend),SFG,tablet,1 per FC tablet,,ASSUMED

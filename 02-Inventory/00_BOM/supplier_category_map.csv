@@ -1,0 +1,10 @@
+supplier_id,supplier_name_synthetic,category,materials,origin
+S01,Vitamin Blend Supplier A (synthetic),Imported API/premix,M01,Import (EU/China)
+S02,Ascorbic Acid Supplier B (synthetic),Imported API/premix,M02,Import (China)
+S03,Vitamin E Supplier C (synthetic),Imported API/premix,M03,Import (EU)
+S04,Mineral Distributor D (synthetic),Local excipient/mineral,M04,Local distributor
+S05,Excipient Distributor E (synthetic),Local excipient/mineral,"M05,M06",Local distributor
+S06,Coating Premix Supplier F (synthetic),Imported API/premix,M07,Import (EU/India)
+S07,Plastic Converter G (synthetic),Packaging,"M08,M09",Local converter
+S08,Carton Printer H (synthetic),Packaging,M10,Local printer
+S09,Press Tooling OEM I (synthetic),MRO spare (intermittent),M11,OEM import

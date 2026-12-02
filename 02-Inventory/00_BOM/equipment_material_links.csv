@@ -1,0 +1,4 @@
+equipment_id,spare_id,spare_name,consumption_rule,note
+EQ03,M11,Punch & die set,MRO spare; issued when cumulative tablets pressed exceed ~7.0M (+/-12%),Not a finished-product ingredient
+EQ04,MRO-X1,Spray nozzle kit,"MRO - listed, not modelled in inventory",not modelled
+EQ06,MRO-X2,Induction sealer coil,"MRO - listed, not modelled in inventory",not modelled
