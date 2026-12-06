@@ -3,7 +3,7 @@
 > **Illustrative model built from public information and synthetic data. Not company internal data.**
 
 **Student:** Faria Zulfiqar (28774) · **Company:** Abbott Laboratories (Pakistan), PSX: ABOT · **Product:** Surbex-Z 30-tablet pack, BOM v1.0
-**GitHub:** https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026/tree/main/03-Network
+**GitHub:** https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026
 
 ## Result (model, planning year Dec 2025 - Nov 2026)
 | Plan | Network cost | Saving vs as-is |
@@ -40,8 +40,7 @@ Notebook for Google Colab: `code/MGT353_M3_Network.ipynb` (not tested in Colab i
 PDF and ERD steps in s09 also need LibreOffice and mermaid-cli.
 Check performed: a clean quick-mode rebuild reproduced every CSV in data/ and outputs/ byte for byte.
 
-## Still to be done by the student
-- Run the code and review `docs/assumptions_register.csv`.
-- In Excel: load the Power Query scripts, add slicers, run Solver (`docs/PowerQuery_PivotTable_Solver_guide.md`).
-- Upload to GitHub (`docs/GitHub_upload_steps.md`).
-- Complete the verification section of `docs/AI_use_log.md`.
+## Notes
+- Excel work completed by the student: Power Query import (12 queries), a new PivotTable with slicers, and Solver runs. Evidence images are in `excel/`.
+- Also completed by the student: running `code/run_all.py` and re-doing the three checks by hand. See `docs/AI_use_log.md`.
+- The assumptions in `docs/assumptions_register.csv` are the AI's proposals and should be reviewed.
