@@ -1,0 +1,10 @@
+measure,value,unit,basis
+Tablets per pack,30.0,tablets,BOM v1.0
+Core + coating mass per tablet,1018.2,mg,DERIVED from BOM v1.0
+Gross shipped mass per pack,0.0745,kg,DERIVED (tablets) + ASSUMED (packaging mass)
+Chargeable mass per pack,0.125,kg,"max(gross, volumetric 0.5 L x 250 kg/m3)"
+Packs per shipper carton,48.0,packs,ASSUMED
+Packs per tonne (gross),13414.536,packs,DERIVED
+Planning-year gross tonnage,53.4123,tonnes,DERIVED
+Planning-year chargeable tonnage,89.5626,tonnes,DERIVED
+Peak month shipper cartons,1543.4792,cartons,DERIVED

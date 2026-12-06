@@ -1,0 +1,74 @@
+plan,echelon,origin_id,destination_id,packs,freight_pkr,road_km,lead_time_days,within_window
+As-is,primary,PLT-KOR,DC-KHI,258128.4378,183916.5119,15.0,2,1
+As-is,primary,PLT-LAN,DC-KHI,13655.5622,9934.4215,17.0,2,1
+As-is,primary,PLT-KOR,DC-LHE,241699.5615,2331192.2703,1206.0,5,1
+As-is,primary,PLT-LAN,DC-LHE,12786.4385,122462.1151,1197.0,4,1
+As-is,primary,PLT-KOR,DC-ISB,107491.465,1163326.3802,1363.0,5,1
+As-is,primary,PLT-LAN,DC-ISB,5686.535,61243.9817,1356.0,5,1
+As-is,primary,PLT-KOR,DC-PEW,73181.5358,772797.0176,1328.0,5,1
+As-is,primary,PLT-LAN,DC-PEW,3871.4642,40737.4825,1323.0,5,1
+As-is,secondary,DC-KHI,Z-KHI,183683.0,233047.8062,15.0,2,1
+As-is,secondary,DC-KHI,Z-HYD,38385.0,115202.9812,169.0,2,1
+As-is,secondary,DC-KHI,Z-SUK,30513.0,181857.48,432.0,3,1
+As-is,secondary,DC-KHI,Z-QTA,19203.0,173859.1612,707.0,3,1
+As-is,secondary,DC-LHE,Z-LHE,103800.0,144541.5,26.0,2,1
+As-is,secondary,DC-LHE,Z-GUJ,44092.0,101576.945,107.0,2,1
+As-is,secondary,DC-LHE,Z-FSD,47273.0,118477.9562,125.0,2,1
+As-is,secondary,DC-LHE,Z-MUL,35785.0,180266.9375,350.0,2,1
+As-is,secondary,DC-LHE,Z-BWP,23536.0,129948.14,393.0,2,1
+As-is,secondary,DC-ISB,Z-RWP,85720.0,108757.25,15.0,2,1
+As-is,secondary,DC-ISB,Z-HAZ,27458.0,51209.17,68.0,2,1
+As-is,secondary,DC-PEW,Z-PEW,48272.0,61245.1,15.0,2,1
+As-is,secondary,DC-PEW,Z-MRD,28781.0,50114.9162,57.0,2,1
+LP: re-allocate (same 4 DCs),primary,PLT-KOR,DC-KHI,271784.0,193646.1,15.0,2,1
+LP: re-allocate (same 4 DCs),primary,PLT-KOR,DC-LHE,218486.0,2107297.47,1206.0,5,1
+LP: re-allocate (same 4 DCs),primary,PLT-KOR,DC-ISB,113178.0,1224868.905,1363.0,5,1
+LP: re-allocate (same 4 DCs),primary,PLT-KOR,DC-PEW,77053.0,813679.68,1328.0,5,1
+LP: re-allocate (same 4 DCs),primary,PLT-LAN,DC-LHE,36000.0,344790.0,1197.0,4,1
+LP: re-allocate (same 4 DCs),secondary,DC-KHI,Z-KHI,183683.0,233047.8062,15.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-KHI,Z-HYD,38385.0,115202.9812,169.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-KHI,Z-SUK,30513.0,181857.48,432.0,3,1
+LP: re-allocate (same 4 DCs),secondary,DC-KHI,Z-QTA,19203.0,173859.1612,707.0,3,1
+LP: re-allocate (same 4 DCs),secondary,DC-LHE,Z-LHE,103800.0,144541.5,26.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-LHE,Z-GUJ,44092.0,101576.945,107.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-LHE,Z-FSD,47273.0,118477.9562,125.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-LHE,Z-MUL,35785.0,180266.9375,350.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-LHE,Z-BWP,23536.0,129948.14,393.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-ISB,Z-RWP,85720.0,108757.25,15.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-ISB,Z-HAZ,27458.0,51209.17,68.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-PEW,Z-PEW,48272.0,61245.1,15.0,2,1
+LP: re-allocate (same 4 DCs),secondary,DC-PEW,Z-MRD,28781.0,50114.9162,57.0,2,1
+Recommended: Stage 1,primary,PLT-KOR,DC-KHI,271784.0,193646.1,15.0,2,1
+Recommended: Stage 1,primary,PLT-KOR,DC-LHE,218486.0,2107297.47,1206.0,5,1
+Recommended: Stage 1,primary,PLT-KOR,DC-ISB,190231.0,2058774.9975,1363.0,5,1
+Recommended: Stage 1,primary,PLT-LAN,DC-LHE,36000.0,344790.0,1197.0,4,1
+Recommended: Stage 1,secondary,DC-KHI,Z-KHI,183683.0,233047.8062,15.0,2,1
+Recommended: Stage 1,secondary,DC-KHI,Z-HYD,38385.0,115202.9812,169.0,2,1
+Recommended: Stage 1,secondary,DC-KHI,Z-SUK,30513.0,181857.48,432.0,3,1
+Recommended: Stage 1,secondary,DC-KHI,Z-QTA,19203.0,173859.1612,707.0,3,1
+Recommended: Stage 1,secondary,DC-LHE,Z-LHE,103800.0,144541.5,26.0,2,1
+Recommended: Stage 1,secondary,DC-LHE,Z-GUJ,44092.0,101576.945,107.0,2,1
+Recommended: Stage 1,secondary,DC-LHE,Z-FSD,47273.0,118477.9562,125.0,2,1
+Recommended: Stage 1,secondary,DC-LHE,Z-MUL,35785.0,180266.9375,350.0,2,1
+Recommended: Stage 1,secondary,DC-LHE,Z-BWP,23536.0,129948.14,393.0,2,1
+Recommended: Stage 1,secondary,DC-ISB,Z-RWP,85720.0,108757.25,15.0,2,1
+Recommended: Stage 1,secondary,DC-ISB,Z-HAZ,27458.0,51209.17,68.0,2,1
+Recommended: Stage 1,secondary,DC-ISB,Z-PEW,48272.0,144876.34,169.0,2,1
+Recommended: Stage 1,secondary,DC-ISB,Z-MRD,28781.0,74398.885,132.0,2,1
+MILP optimum,primary,PLT-KOR,DC-KHI,271784.0,193646.1,15.0,2,1
+MILP optimum,primary,PLT-KOR,DC-ISB,234323.0,2535960.6675,1363.0,5,1
+MILP optimum,primary,PLT-KOR,DC-MUL,174394.0,1258252.71,882.0,4,1
+MILP optimum,primary,PLT-LAN,DC-MUL,36000.0,257580.0,874.0,4,1
+MILP optimum,secondary,DC-KHI,Z-KHI,183683.0,233047.8062,15.0,2,1
+MILP optimum,secondary,DC-KHI,Z-HYD,38385.0,115202.9812,169.0,2,1
+MILP optimum,secondary,DC-KHI,Z-SUK,30513.0,181857.48,432.0,3,1
+MILP optimum,secondary,DC-KHI,Z-QTA,19203.0,173859.1612,707.0,3,1
+MILP optimum,secondary,DC-ISB,Z-GUJ,44092.0,165069.425,235.0,2,1
+MILP optimum,secondary,DC-ISB,Z-RWP,85720.0,108757.25,15.0,2,1
+MILP optimum,secondary,DC-ISB,Z-HAZ,27458.0,51209.17,68.0,2,1
+MILP optimum,secondary,DC-ISB,Z-PEW,48272.0,144876.34,169.0,2,1
+MILP optimum,secondary,DC-ISB,Z-MRD,28781.0,74398.885,132.0,2,1
+MILP optimum,secondary,DC-MUL,Z-LHE,103800.0,547415.25,371.0,2,1
+MILP optimum,secondary,DC-MUL,Z-FSD,47273.0,181764.685,244.0,2,1
+MILP optimum,secondary,DC-MUL,Z-MUL,35785.0,45402.2188,15.0,2,1
+MILP optimum,secondary,DC-MUL,Z-BWP,23536.0,53956.28,106.0,2,1

@@ -1,0 +1,25 @@
+parameter,direction,first_multiplier_that_changes_footprint,new_footprint,tested_to
+DC fixed cost (all sites),decrease,,no change in tested range,0.25
+DC fixed cost (all sites),increase,,no change in tested range,3.0
+Lahore DC fixed cost,decrease,0.7,DC-KHI | DC-LHE | DC-PEW,0.25
+Lahore DC fixed cost,increase,,no change in tested range,3.0
+Multan DC fixed cost,decrease,,no change in tested range,0.25
+Multan DC fixed cost,increase,1.5,DC-KHI | DC-LHE | DC-PEW,3.0
+Peshawar DC fixed cost,decrease,0.6,DC-KHI | DC-LHE | DC-PEW,0.25
+Peshawar DC fixed cost,increase,,no change in tested range,3.0
+Freight rate,decrease,,no change in tested range,0.25
+Freight rate,increase,,no change in tested range,3.0
+Handling cost,decrease,,no change in tested range,0.25
+Handling cost,increase,,no change in tested range,3.0
+Holding rate 16%-28%,decrease,,no change in tested range,0.25
+Holding rate 16%-28%,increase,,no change in tested range,3.0
+Road circuity 1.10-1.40,decrease,,no change in tested range,0.25
+Road circuity 1.10-1.40,increase,,no change in tested range,3.0
+Demand variability,decrease,,no change in tested range,0.25
+Demand variability,increase,,no change in tested range,3.0
+Fuel price,decrease,,no change in tested range,0.25
+Fuel price,increase,,no change in tested range,3.0
+Demand volume (capacity fixed),decrease,0.6,DC-KHI | DC-PEW | DC-MUL,0.25
+Demand volume (capacity fixed),increase,1.2,DC-KHI | DC-LHE | DC-PEW,1.2
+Business scale (demand and capacity together),decrease,0.5,infeasible,0.25
+Business scale (demand and capacity together),increase,7.0,DC-KHI | DC-LHE | DC-ISB | DC-MUL,10.0

@@ -1,0 +1,7 @@
+test,solver_status,open_dcs
+Base MILP (published windows),Optimal,DC-KHI | DC-ISB | DC-MUL
+"All zones within 2 days, all 6 DCs allowed",Optimal,DC-KHI | DC-ISB | DC-MUL | DC-SUK
+"All zones within 2 days, existing 4 DCs only",Infeasible,
+All zones next-day (1 day),Infeasible,
+Demand x2 with current capacities,Infeasible,
+Only Karachi DC,Infeasible,

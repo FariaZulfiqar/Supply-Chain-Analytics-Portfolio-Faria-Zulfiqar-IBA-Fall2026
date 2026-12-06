@@ -1,0 +1,8 @@
+step,pkr
+"Model secondary freight, as-is (unconstrained demand, base fuel)",1650105.34
+less: demand not shipped under Assignment-1 current policy,-187125.31
+plus: monthly fuel-index adjustment,10286.86
+plus: minimum-charge top-ups,1053862.43
+Bridge result,2527129.33
+"Shipment ledger secondary freight, planning year",2527141.31
+Unexplained difference,11.98

@@ -1,0 +1,5 @@
+plan,min_charge_topup_pkr,saving_vs_asis_incl_topup_pkr,weekly_consolidation_topup_pkr_asis
+As-is,1060110,0.0,96463.0
+LP: re-allocate (same 4 DCs),1060110,1328.0,
+Recommended: Stage 1,982977,1106337.0,
+MILP optimum,851493,1963467.0,

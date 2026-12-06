@@ -1,0 +1,28 @@
+{
+ "opt_set": [
+  "DC-KHI",
+  "DC-ISB",
+  "DC-MUL"
+ ],
+ "stage_set": [
+  "DC-KHI",
+  "DC-LHE",
+  "DC-ISB"
+ ],
+ "milp_set": [
+  "DC-KHI",
+  "DC-ISB",
+  "DC-MUL"
+ ],
+ "milp_matches_enumeration": true,
+ "peak_factor": 1.2408133415026636,
+ "peak_month": "2026-03",
+ "new_dc_setup": 1500000,
+ "exit_cost": 600000,
+ "plans": [
+  "As-is",
+  "LP: re-allocate (same 4 DCs)",
+  "Recommended: Stage 1",
+  "MILP optimum"
+ ]
+}

@@ -1,0 +1,21 @@
+design,lost_dc,response,economic_cost_pkr,network_cost_pkr,fill_rate,service_within_window,unmet_packs
+As-is rules,DC-KHI,Rules (revert to Karachi),120324771.2487,17158420.8535,0.9134,0.6164,62058.3569
+As-is rules,DC-KHI,Response: re-optimise + standby DC-SUK,110783315.9697,17422185.9697,1.0,0.7436,0.0
+As-is rules,DC-LHE,Rules (revert to Karachi),120364657.9509,12614217.5804,0.8729,0.5792,91071.5846
+As-is rules,DC-LHE,Response: re-optimise + standby DC-MUL,107481080.3078,14119950.3078,1.0,1.0,0.0
+As-is rules,DC-ISB,Rules (revert to Karachi),107222792.2847,13861662.2847,1.0,0.842,0.0
+As-is rules,DC-ISB,Response: re-optimise + standby DC-MUL,107576402.3655,14215272.3655,1.0,1.0,0.0
+As-is rules,DC-PEW,Rules (revert to Karachi),107400991.227,14039861.227,1.0,0.8925,0.0
+As-is rules,DC-PEW,Response: re-optimise + standby DC-MUL,107870725.2096,14509595.2096,1.0,1.0,0.0
+Recommended: Stage 1,DC-KHI,Design only,110954829.1621,17593699.1621,1.0,0.6633,0.0
+Recommended: Stage 1,DC-KHI,Response: re-optimise + standby DC-SUK,109823762.2877,16462632.2877,1.0,0.7436,0.0
+Recommended: Stage 1,DC-LHE,Design only,105989718.6048,12628588.6048,1.0,0.8112,0.0
+Recommended: Stage 1,DC-LHE,Response: re-optimise + standby DC-MUL,106454101.5747,13092971.5747,1.0,1.0,0.0
+Recommended: Stage 1,DC-ISB,Design only,106045190.2957,12684060.2957,1.0,0.8925,0.0
+Recommended: Stage 1,DC-ISB,Response: re-optimise + standby DC-MUL,106606092.4681,13244962.4681,1.0,0.8925,0.0
+MILP optimum (base),DC-KHI,Design only,129928550.6915,11986002.6749,0.7829,0.6901,155578.5973
+MILP optimum (base),DC-KHI,Response: re-optimise + standby DC-SUK,109939412.1962,14917313.7682,0.9853,0.7436,10512.4591
+MILP optimum (base),DC-ISB,Design only,109702955.6134,11624796.8607,0.9583,0.673,29854.6113
+MILP optimum (base),DC-ISB,Response: re-optimise + standby DC-PEW,106197514.2983,12836384.2983,1.0,0.8754,0.0
+MILP optimum (base),DC-MUL,Design only,105989718.6048,12628588.6048,1.0,0.8112,0.0
+MILP optimum (base),DC-MUL,Response: re-optimise + standby DC-SUK,106809275.5376,13448145.5376,1.0,0.8112,0.0

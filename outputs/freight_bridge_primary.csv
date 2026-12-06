@@ -1,0 +1,6 @@
+step,pkr
+"Model primary freight, as-is (planning-year demand, base rate)",4685610.18
+"volume, plant mix and week-timing difference (ledger base - model)",-675220.09
+plus: monthly fuel-index adjustment,28524.09
+plus: minimum-charge top-ups,152563.91
+"Shipment ledger primary freight, planning year",4191478.09

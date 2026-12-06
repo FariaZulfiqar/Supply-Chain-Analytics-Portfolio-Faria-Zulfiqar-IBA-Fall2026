@@ -1,0 +1,9 @@
+plan,plant_id,packs,annual_capacity,avg_utilisation,peak_utilisation
+As-is,PLT-KOR,680501,1123200,0.6059,0.7518
+As-is,PLT-LAN,36000,312000,0.1154,0.1432
+LP: re-allocate (same 4 DCs),PLT-KOR,680501,1123200,0.6059,0.7518
+LP: re-allocate (same 4 DCs),PLT-LAN,36000,312000,0.1154,0.1432
+Recommended: Stage 1,PLT-KOR,680501,1123200,0.6059,0.7518
+Recommended: Stage 1,PLT-LAN,36000,312000,0.1154,0.1432
+MILP optimum,PLT-KOR,680501,1123200,0.6059,0.7518
+MILP optimum,PLT-LAN,36000,312000,0.1154,0.1432

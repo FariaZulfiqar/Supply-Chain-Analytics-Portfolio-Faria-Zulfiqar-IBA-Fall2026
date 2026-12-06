@@ -1,0 +1,11 @@
+component_id,component,uom,net_requirement_per_pack,lead_time_days,peak_month_requirement,demand_plus20_peak_requirement,outage_prebuild_12000_packs,landhi_second_shift_month
+M08,HDPE bottle 30-tablet,each,1.015228,10.0,75215.228426,90258.274112,12182.741117,52791.878173
+M09,Cap with induction seal,each,1.015228,10.0,75215.228426,90258.274112,12182.741117,52791.878173
+M10,Printed carton + leaflet,each,1.010101,12.0,74835.353535,89802.424242,12121.212121,52525.252525
+M07,Film-coating premix,kg,0.000978,35.0,72.476413,86.971696,11.73913,50.869565
+M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",kg,0.005318,45.0,393.962253,472.754704,63.81075,276.51325
+M02,"Ascorbic acid, coated (Vitamin C)",kg,0.015464,40.0,1145.675258,1374.810309,185.56701,804.123711
+M03,Vitamin E acetate powder 50% (30 IU/tablet),kg,0.001856,45.0,137.481031,164.977237,22.268041,96.494845
+M04,Zinc sulfate monohydrate,kg,0.003061,14.0,226.796939,272.156327,36.734694,159.183673
+M05,Microcrystalline cellulose (filler/binder),kg,0.004592,21.0,340.195408,408.23449,55.102041,238.77551
+M06,Magnesium stearate (lubricant),kg,0.000245,21.0,18.143755,21.772506,2.938776,12.734694

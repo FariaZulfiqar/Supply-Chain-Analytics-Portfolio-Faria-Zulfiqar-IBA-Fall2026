@@ -1,0 +1,4 @@
+open_dcs,workings,variable_cost,fixed_cost,total
+A,Z1: 100 x 6 via A; Z2: 200 x 9 via A; Z3: 150 x 12 via A,4200,500,4700
+B,Z1: 100 x 14 via B; Z2: 200 x 10 via B; Z3: 150 x 8 via B,4600,450,5050
+A+B,Z1: 100 x 6 via A; Z2: 200 x 9 via A; Z3: 150 x 8 via B,3600,950,4550

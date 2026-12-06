@@ -1,0 +1,53 @@
+plan,zone,dc,packs,per_pack
+As-is,Z-KHI,DC-KHI,183683.0,11.793
+As-is,Z-HYD,DC-KHI,38385.0,13.525
+As-is,Z-SUK,DC-KHI,30513.0,16.484
+As-is,Z-QTA,DC-KHI,19203.0,19.578
+As-is,Z-LHE,DC-LHE,103800.0,20.932
+As-is,Z-GUJ,DC-LHE,44092.0,21.844
+As-is,Z-FSD,DC-LHE,47273.0,22.046
+As-is,Z-MUL,DC-LHE,35785.0,24.577
+As-is,Z-BWP,DC-LHE,23536.0,25.061
+As-is,Z-RWP,DC-ISB,85720.0,28.908
+As-is,Z-HAZ,DC-ISB,27458.0,29.504
+As-is,Z-PEW,DC-PEW,48272.0,30.297
+As-is,Z-MRD,DC-PEW,28781.0,30.77
+LP: re-allocate (same 4 DCs),Z-KHI,DC-KHI,183683.0,11.792
+LP: re-allocate (same 4 DCs),Z-HYD,DC-KHI,38385.0,13.524
+LP: re-allocate (same 4 DCs),Z-SUK,DC-KHI,30513.0,16.483
+LP: re-allocate (same 4 DCs),Z-QTA,DC-KHI,19203.0,19.577
+LP: re-allocate (same 4 DCs),Z-LHE,DC-LHE,103800.0,20.926
+LP: re-allocate (same 4 DCs),Z-GUJ,DC-LHE,44092.0,21.837
+LP: re-allocate (same 4 DCs),Z-FSD,DC-LHE,47273.0,22.04
+LP: re-allocate (same 4 DCs),Z-MUL,DC-LHE,35785.0,24.571
+LP: re-allocate (same 4 DCs),Z-BWP,DC-LHE,23536.0,25.055
+LP: re-allocate (same 4 DCs),Z-RWP,DC-ISB,85720.0,28.911
+LP: re-allocate (same 4 DCs),Z-HAZ,DC-ISB,27458.0,29.507
+LP: re-allocate (same 4 DCs),Z-PEW,DC-PEW,48272.0,30.299
+LP: re-allocate (same 4 DCs),Z-MRD,DC-PEW,28781.0,30.772
+MILP optimum,Z-KHI,DC-KHI,183683.0,11.792
+MILP optimum,Z-HYD,DC-KHI,38385.0,13.524
+MILP optimum,Z-SUK,DC-KHI,30513.0,16.483
+MILP optimum,Z-QTA,DC-KHI,19203.0,19.577
+MILP optimum,Z-GUJ,DC-ISB,44092.0,24.497
+MILP optimum,Z-RWP,DC-ISB,85720.0,22.022
+MILP optimum,Z-HAZ,DC-ISB,27458.0,22.618
+MILP optimum,Z-PEW,DC-ISB,48272.0,23.754
+MILP optimum,Z-MRD,DC-ISB,28781.0,23.338
+MILP optimum,Z-LHE,DC-MUL,103800.0,20.927
+MILP optimum,Z-FSD,DC-MUL,47273.0,19.498
+MILP optimum,Z-MUL,DC-MUL,35785.0,16.922
+MILP optimum,Z-BWP,DC-MUL,23536.0,17.945
+Recommended: Stage 1,Z-KHI,DC-KHI,183683.0,11.792
+Recommended: Stage 1,Z-HYD,DC-KHI,38385.0,13.524
+Recommended: Stage 1,Z-SUK,DC-KHI,30513.0,16.483
+Recommended: Stage 1,Z-QTA,DC-KHI,19203.0,19.577
+Recommended: Stage 1,Z-LHE,DC-LHE,103800.0,20.926
+Recommended: Stage 1,Z-GUJ,DC-LHE,44092.0,21.837
+Recommended: Stage 1,Z-FSD,DC-LHE,47273.0,22.04
+Recommended: Stage 1,Z-MUL,DC-LHE,35785.0,24.571
+Recommended: Stage 1,Z-BWP,DC-LHE,23536.0,25.055
+Recommended: Stage 1,Z-RWP,DC-ISB,85720.0,23.503
+Recommended: Stage 1,Z-HAZ,DC-ISB,27458.0,24.099
+Recommended: Stage 1,Z-PEW,DC-ISB,48272.0,25.235
+Recommended: Stage 1,Z-MRD,DC-ISB,28781.0,24.819
