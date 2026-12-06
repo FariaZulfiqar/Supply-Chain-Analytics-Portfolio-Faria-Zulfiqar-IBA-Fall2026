@@ -1,0 +1,7 @@
+sku,location_id,service_level_target,z_value,avg_daily_demand,sd_daily_demand,lead_time_days_mean,lead_time_days_sd,safety_stock_packs,reorder_point_packs,order_qty_packs,unit_value_pkr,annual_holding_rate,provenance
+SBZ30,DC-KHI,0.98,2.0537,743.66,328.93,8.15,1.49,2981.4,9042.0,9000.0,130.0,0.22,DERIVED in Assignment 1 (policy_analysis.csv)
+SBZ30,DC-LHE,0.98,2.0537,677.1,298.99,9.57,1.52,2837.4,9317.0,8200.0,130.0,0.22,DERIVED in Assignment 1 (policy_analysis.csv)
+SBZ30,DC-ISB,0.98,2.0537,311.23,141.07,9.42,1.95,1533.5,4465.0,3800.0,130.0,0.22,DERIVED in Assignment 1 (policy_analysis.csv)
+SBZ30,DC-PEW,0.98,2.0537,213.75,94.07,9.86,2.0,1065.5,3174.0,2600.0,130.0,0.22,DERIVED in Assignment 1 (policy_analysis.csv)
+SBZ30,DC-MUL,0.98,2.0537,,,,,,,,130.0,0.22,Candidate: computed in optimiser from pooled zone demand
+SBZ30,DC-SUK,0.98,2.0537,,,,,,,,130.0,0.22,Candidate: computed in optimiser from pooled zone demand

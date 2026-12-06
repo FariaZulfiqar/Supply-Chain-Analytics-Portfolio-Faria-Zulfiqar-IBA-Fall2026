@@ -1,0 +1,94 @@
+lane_id,origin_id,destination_id,echelon,mode,road_km,feasible,lead_time_days,service_restriction,provenance
+L-PLT-KOR-DC-KHI,PLT-KOR,DC-KHI,primary,road,15.0,1,2,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-LHE,PLT-KOR,DC-LHE,primary,road,1206.0,1,5,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-ISB,PLT-KOR,DC-ISB,primary,road,1363.0,1,5,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-PEW,PLT-KOR,DC-PEW,primary,road,1328.0,1,5,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-MUL,PLT-KOR,DC-MUL,primary,road,882.0,1,4,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-SUK,PLT-KOR,DC-SUK,primary,road,435.0,1,3,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-KHI,PLT-LAN,DC-KHI,primary,road,17.0,1,2,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-LHE,PLT-LAN,DC-LHE,primary,road,1197.0,1,4,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-ISB,PLT-LAN,DC-ISB,primary,road,1356.0,1,5,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-PEW,PLT-LAN,DC-PEW,primary,road,1323.0,1,5,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-MUL,PLT-LAN,DC-MUL,primary,road,874.0,1,4,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-PLT-LAN-DC-SUK,PLT-LAN,DC-SUK,primary,road,428.0,1,3,Temperature-controlled vehicle; store below 30C,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-KHI,DC-KHI,Z-KHI,secondary,road,15.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-HYD,DC-KHI,Z-HYD,secondary,road,169.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-SUK,DC-KHI,Z-SUK,secondary,road,432.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-QTA,DC-KHI,Z-QTA,secondary,road,707.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-LHE,DC-KHI,Z-LHE,secondary,road,1231.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-GUJ,DC-KHI,Z-GUJ,secondary,road,1282.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-FSD,DC-KHI,Z-FSD,secondary,road,1123.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-MUL,DC-KHI,Z-MUL,secondary,road,879.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-BWP,DC-KHI,Z-BWP,secondary,road,813.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-RWP,DC-KHI,Z-RWP,secondary,road,1355.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-HAZ,DC-KHI,Z-HAZ,secondary,road,1427.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-PEW,DC-KHI,Z-PEW,secondary,road,1326.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-KHI-Z-MRD,DC-KHI,Z-MRD,secondary,road,1370.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-KHI,DC-LHE,Z-KHI,secondary,road,1202.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-HYD,DC-LHE,Z-HYD,secondary,road,1052.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-SUK,DC-LHE,Z-SUK,secondary,road,791.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-QTA,DC-LHE,Z-QTA,secondary,road,843.0,1,4,Exceeds 3-day service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-LHE,DC-LHE,Z-LHE,secondary,road,26.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-GUJ,DC-LHE,Z-GUJ,secondary,road,107.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-FSD,DC-LHE,Z-FSD,secondary,road,125.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-MUL,DC-LHE,Z-MUL,secondary,road,350.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-BWP,DC-LHE,Z-BWP,secondary,road,393.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-RWP,DC-LHE,Z-RWP,secondary,road,322.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-HAZ,DC-LHE,Z-HAZ,secondary,road,384.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-PEW,DC-LHE,Z-PEW,secondary,road,457.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-LHE-Z-MRD,DC-LHE,Z-MRD,secondary,road,446.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-KHI,DC-ISB,Z-KHI,secondary,road,1356.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-HYD,DC-ISB,Z-HYD,secondary,road,1229.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-SUK,DC-ISB,Z-SUK,secondary,road,928.0,1,4,Exceeds 3-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-QTA,DC-ISB,Z-QTA,secondary,road,829.0,1,4,Exceeds 3-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-LHE,DC-ISB,Z-LHE,secondary,road,322.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-GUJ,DC-ISB,Z-GUJ,secondary,road,235.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-FSD,DC-ISB,Z-FSD,secondary,road,299.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-MUL,DC-ISB,Z-MUL,secondary,road,495.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-BWP,DC-ISB,Z-BWP,secondary,road,590.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-RWP,DC-ISB,Z-RWP,secondary,road,15.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-HAZ,DC-ISB,Z-HAZ,secondary,road,68.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-PEW,DC-ISB,Z-PEW,secondary,road,169.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-ISB-Z-MRD,DC-ISB,Z-MRD,secondary,road,132.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-KHI,DC-PEW,Z-KHI,secondary,road,1320.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-HYD,DC-PEW,Z-HYD,secondary,road,1208.0,1,5,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-SUK,DC-PEW,Z-SUK,secondary,road,898.0,1,4,Exceeds 3-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-QTA,DC-PEW,Z-QTA,secondary,road,729.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-LHE,DC-PEW,Z-LHE,secondary,road,456.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-GUJ,DC-PEW,Z-GUJ,secondary,road,380.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-FSD,DC-PEW,Z-FSD,secondary,road,385.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-MUL,DC-PEW,Z-MUL,secondary,road,509.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-BWP,DC-PEW,Z-BWP,secondary,road,616.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-RWP,DC-PEW,Z-RWP,secondary,road,172.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-HAZ,DC-PEW,Z-HAZ,secondary,road,182.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-PEW,DC-PEW,Z-PEW,secondary,road,15.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-PEW-Z-MRD,DC-PEW,Z-MRD,secondary,road,57.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-KHI,DC-MUL,Z-KHI,secondary,road,877.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-HYD,DC-MUL,Z-HYD,secondary,road,739.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-SUK,DC-MUL,Z-SUK,secondary,road,454.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-QTA,DC-MUL,Z-QTA,secondary,road,524.0,1,3,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-LHE,DC-MUL,Z-LHE,secondary,road,371.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-GUJ,DC-MUL,Z-GUJ,secondary,road,406.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-FSD,DC-MUL,Z-FSD,secondary,road,244.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-MUL,DC-MUL,Z-MUL,secondary,road,15.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-BWP,DC-MUL,Z-BWP,secondary,road,106.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-RWP,DC-MUL,Z-RWP,secondary,road,488.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-HAZ,DC-MUL,Z-HAZ,secondary,road,563.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-PEW,DC-MUL,Z-PEW,secondary,road,512.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-MUL-Z-MRD,DC-MUL,Z-MRD,secondary,road,540.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-KHI,DC-SUK,Z-KHI,secondary,road,428.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-HYD,DC-SUK,Z-HYD,secondary,road,314.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-SUK,DC-SUK,Z-SUK,secondary,road,15.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-QTA,DC-SUK,Z-QTA,secondary,road,397.0,1,2,Within service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-LHE,DC-SUK,Z-LHE,secondary,road,816.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-GUJ,DC-SUK,Z-GUJ,secondary,road,859.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-FSD,DC-SUK,Z-FSD,secondary,road,698.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-MUL,DC-SUK,Z-MUL,secondary,road,452.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-BWP,DC-SUK,Z-BWP,secondary,road,401.0,1,3,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-RWP,DC-SUK,Z-RWP,secondary,road,922.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-HAZ,DC-SUK,Z-HAZ,secondary,road,994.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-PEW,DC-SUK,Z-PEW,secondary,road,898.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-DC-SUK-Z-MRD,DC-SUK,Z-MRD,secondary,road,940.0,1,4,Exceeds 2-day service window,DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-LHE-RAIL,PLT-KOR,DC-LHE,primary,rail,1206.0,0,7,Excluded: no assured temperature-controlled rail service (ASSUMED),DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-ISB-RAIL,PLT-KOR,DC-ISB,primary,rail,1363.0,0,7,Excluded: no assured temperature-controlled rail service (ASSUMED),DERIVED: haversine x circuity 1.20
+L-PLT-KOR-DC-MUL-RAIL,PLT-KOR,DC-MUL,primary,rail,882.0,0,6,Excluded: no assured temperature-controlled rail service (ASSUMED),DERIVED: haversine x circuity 1.20

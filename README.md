@@ -1,22 +1,47 @@
-# Surbex-Z (Abbott Laboratories Pakistan, PSX: ABOT) - Inventory Management Analytics (MGT-353, Portfolio Milestone 2)
+# MGT-353 Portfolio Milestone 3: Distribution Network Optimisation
 
-**Illustrative model built from public information and synthetic data. Not company internal data.**
+> **Illustrative model built from public information and synthetic data. Not company internal data.**
 
-GitHub repository: https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026
+**Student:** Faria Zulfiqar (28774) · **Company:** Abbott Laboratories (Pakistan), PSX: ABOT · **Product:** Surbex-Z 30-tablet pack, BOM v1.0
+**GitHub:** https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026/tree/main/03-Network
 
-## Folder guide
+## Result (model, planning year Dec 2025 - Nov 2026)
+| Plan | Network cost | Saving vs as-is |
+|---|---|---|
+| As-is (4 DCs) | PKR 14.85m | - |
+| **Recommended pilot: Stage 1** (Karachi, Lahore, Islamabad) | PKR 13.82m | PKR 1.03m |
+| Mathematical optimum (Karachi, Islamabad, Multan) | PKR 13.09m | PKR 1.75m |
+
+The saving depends almost entirely on assumed DC fixed costs. Stage 1 is a judgement call, not the mathematical optimum.
+
+## Open these first
+1. `dashboards/`: three separate interactive dashboards (Distribution Manager, COO, CEO); each HTML file works offline on its own
+2. `screenshots/` (dashboard images) and `dashboards/Dashboard_export.pdf`
+3. `docs/Management_Recommendation.pdf` (editable .docx beside it)
+4. `excel/MGT353_M3_Network_SurbexZ.xlsx`
+
+## Folder map
 | Folder | Contents |
 |---|---|
-| 00_BOM | BOM v1.0 tables, process flow, machine/MRO map, 1,000-pack explosion, validation, dialogue and 10 verification items |
-| data | Synthetic linked CSVs, backtest outputs, scenarios, sensitivity, validation_report.csv |
-| code | Python (seed 42): params, BOM, engine, policy, generate, validate, dashboards, screenshots, Excel, docs, run_all.py, package script |
-| dashboards | Three self-contained interactive HTML dashboards (open in any browser, works offline) |
-| screenshots | PNG images of each dashboard (default state) plus alternate slicer states |
-| excel | Surbex_Z_Inventory_Analytics.xlsx (formulas), Power Query M scripts |
-| docs | Evidence pack, assumptions, data dictionary, ERD, wireframes, limitations, AI log, KPI catalogue (in workbook), management recommendation (.docx) |
+| data | Required CSVs (18,828 synthetic shipments) and the Assignment 1 inputs |
+| code | Generator, optimisation, validation, workbook, dashboards, notebook, packaging |
+| outputs | Results, scenarios, sensitivity, validation, fact table |
+| excel | Model workbook, PivotTable workbook, Power Query M scripts |
+| docs | Evidence pack, assumptions, data dictionary, ERD, KPI catalogue, formulation, validation, three checks, limitations, AI-use log, real data needed, wireframes, guides |
 
-## Reproduce
-`pip install -r requirements.txt` then `cd code && python run_all.py` (about one minute). Same seed + parameters = identical data (md5 of stock path checked in validation).
+## Run
+```
+pip install -r requirements.txt
+playwright install chromium
+python code/run_all.py          # full, about 30 minutes
+python code/run_all.py --quick  # re-uses the saved reversal scan
+```
+Notebook for Google Colab: `code/MGT353_M3_Network.ipynb` (not tested in Colab itself).
+PDF and ERD steps in s09 also need LibreOffice and mermaid-cli.
+Check performed: a clean quick-mode rebuild reproduced every CSV in data/ and outputs/ byte for byte.
 
-## Headline (base case, 24-month test window, synthetic)
-Fill rate 87.7% -> 99.1%; relevant cost PKR 40.9M -> 15.3M; average inventory PKR 6.7M -> 11.3M. See docs/management_recommendation.docx.
+## Still to be done by the student
+- Run the code and review `docs/assumptions_register.csv`.
+- In Excel: load the Power Query scripts, add slicers, run Solver (`docs/PowerQuery_PivotTable_Solver_guide.md`).
+- Upload to GitHub (`docs/GitHub_upload_steps.md`).
+- Complete the verification section of `docs/AI_use_log.md`.

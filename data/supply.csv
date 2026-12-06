@@ -1,0 +1,3 @@
+plant_id,sku,bom_version,uom,production_capacity_packs_month,dispatch_capacity_packs_month,variable_cost_pkr_per_pack,minimum_commitment_packs_month,provenance
+PLT-KOR,SBZ30,1.0,pack,93600,93600,130.0,30000,"ASSUMED (Korangi 3,600/day and PKR 130 carried from Assignment 1)"
+PLT-LAN,SBZ30,1.0,pack,26000,26000,136.0,3000,"ASSUMED (Korangi 3,600/day and PKR 130 carried from Assignment 1)"

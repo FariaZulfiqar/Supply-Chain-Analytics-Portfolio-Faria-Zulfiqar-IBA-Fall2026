@@ -1,0 +1,7 @@
+scenario_id,scenario_name,fuel_price_multiplier,demand_multiplier,outage_plant,outage_months,unavailable_dc,volume_discount,description,provenance
+S0,Base case,1.0,1.0,,0,,0,"Planning-year demand, base rate card",ASSUMED scenario input
+S1,Fuel +15%,1.15,1.0,,0,,0,Diesel +15%; freight rises by fuel share x 15%,ASSUMED scenario input
+S2,Demand +20%,1.0,1.2,,0,,0,"All zones, all months",ASSUMED scenario input
+S3,"Plant outage (Korangi, 1 peak month)",1.0,1.0,PLT-KOR,1,,0,11 normal months + 1 month without Korangi,ASSUMED scenario input
+S4,"DC unavailable (Lahore, full year)",1.0,1.0,,0,DC-LHE,0,Largest northern hub unavailable,ASSUMED scenario input
+S5,Volume freight discount,1.0,1.0,,0,,1,"12% off a primary lane above 200,000 packs/year",ASSUMED scenario input

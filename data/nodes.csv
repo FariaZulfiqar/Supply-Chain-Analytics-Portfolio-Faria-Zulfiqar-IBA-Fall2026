@@ -1,0 +1,23 @@
+node_id,name,node_type,city,region,latitude,longitude,capacity_packs_month,status,provenance,note
+PLT-KOR,Korangi plant,plant,Karachi,Sindh,24.836,67.13,93600.0,existing,REAL site / ASSUMED Surbex-Z line,"Plot 13, Sector 20, Korangi Industrial Area (ABOT Annual Report 2025)"
+PLT-LAN,Landhi plant,plant,Karachi,Sindh,24.853,67.215,26000.0,existing,REAL site / ASSUMED backup line,"Hyderabad Road, Landhi (ABOT Annual Report 2025)"
+IMP-PQ,Port Qasim,import_point,Karachi,Sindh,24.78,67.34,,upstream only,REAL location / ASSUMED usage,"Imported vitamin inputs; raw materials are procurement flows, not distributed here"
+DC-KHI,Karachi DC,dc,Karachi,Sindh,24.88,67.08,45000.0,existing,ASSUMED (carried from Assignment 1; no Karachi warehouse listed in AR 2025),
+DC-LHE,Lahore DC,dc,Lahore,Punjab,31.39,74.19,48000.0,existing,REAL warehouse / ASSUMED Surbex-Z role,"16 km Shahpur Kanjran, Multan Road (AR 2025)"
+DC-ISB,Islamabad DC,dc,Islamabad,ICT,33.66,73.04,32000.0,existing,REAL warehouse / ASSUMED Surbex-Z role,"Plot 136, Street 9, I-10/3 (AR 2025)"
+DC-PEW,Peshawar DC,dc,Peshawar,KP,34.01,71.58,15000.0,existing,"ASSUMED (AR 2025 lists a sales office, not a warehouse)",Carried from Assignment 1
+DC-MUL,Multan DC,dc,Multan,Punjab,30.18,71.52,26000.0,candidate,REAL warehouse / candidate for Surbex-Z,Khanewal Road (AR 2025)
+DC-SUK,Sukkur DC,dc,Sukkur,Sindh,27.705,68.857,15000.0,candidate,SPECULATIVE candidate location,Not a known Abbott site
+Z-KHI,Karachi demand zone,demand_zone,Karachi,Sindh,24.93,67.06,,active,ASSUMED zone definition / approximate coordinates,9 synthetic distributors
+Z-HYD,Hyderabad demand zone,demand_zone,Hyderabad,Sindh,25.396,68.357,,active,ASSUMED zone definition / approximate coordinates,4 synthetic distributors
+Z-SUK,Sukkur-Larkana demand zone,demand_zone,Sukkur-Larkana,Sindh,27.7,68.86,,active,ASSUMED zone definition / approximate coordinates,3 synthetic distributors
+Z-QTA,Quetta demand zone,demand_zone,Quetta,Balochistan,30.18,66.975,,active,ASSUMED zone definition / approximate coordinates,2 synthetic distributors
+Z-LHE,Lahore demand zone,demand_zone,Lahore,Punjab,31.52,74.36,,active,ASSUMED zone definition / approximate coordinates,9 synthetic distributors
+Z-GUJ,Gujranwala-Sialkot demand zone,demand_zone,Gujranwala-Sialkot,Punjab,32.19,74.19,,active,ASSUMED zone definition / approximate coordinates,5 synthetic distributors
+Z-FSD,Faisalabad demand zone,demand_zone,Faisalabad,Punjab,31.42,73.09,,active,ASSUMED zone definition / approximate coordinates,5 synthetic distributors
+Z-MUL,Multan demand zone,demand_zone,Multan,Punjab,30.2,71.47,,active,ASSUMED zone definition / approximate coordinates,4 synthetic distributors
+Z-BWP,Bahawalpur-RYK demand zone,demand_zone,Bahawalpur-RYK,Punjab,29.395,71.683,,active,ASSUMED zone definition / approximate coordinates,3 synthetic distributors
+Z-RWP,Rawalpindi-Islamabad demand zone,demand_zone,Rawalpindi-Islamabad,Punjab/ICT,33.6,73.05,,active,ASSUMED zone definition / approximate coordinates,6 synthetic distributors
+Z-HAZ,Abbottabad-Hazara demand zone,demand_zone,Abbottabad-Hazara,KP,34.15,73.22,,active,ASSUMED zone definition / approximate coordinates,2 synthetic distributors
+Z-PEW,Peshawar demand zone,demand_zone,Peshawar,KP,34.015,71.575,,active,ASSUMED zone definition / approximate coordinates,4 synthetic distributors
+Z-MRD,Mardan-Swat demand zone,demand_zone,Mardan-Swat,KP,34.2,72.04,,active,ASSUMED zone definition / approximate coordinates,3 synthetic distributors

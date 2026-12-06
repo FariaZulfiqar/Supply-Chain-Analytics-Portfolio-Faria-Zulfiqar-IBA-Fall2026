@@ -1,7 +1,8 @@
-pandas
-numpy
-scipy
-openpyxl
-matplotlib
-playwright
-python-docx
+numpy>=2.0
+pandas>=2.2
+openpyxl>=3.1
+PuLP==2.9.0
+python-docx>=1.1
+pillow>=10
+playwright>=1.40     # screenshots; run: playwright install chromium
+# optional tools: LibreOffice (PDF, PivotTables), mermaid-cli (ERD image)

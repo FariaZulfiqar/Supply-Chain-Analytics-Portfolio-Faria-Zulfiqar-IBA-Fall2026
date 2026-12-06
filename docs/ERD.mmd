@@ -1,0 +1,44 @@
+erDiagram
+ NODES ||--o{ LANES : "origin / destination"
+ LANES ||--|| FREIGHT_RATES : "priced by"
+ LANES ||--o{ SHIPMENTS : carries
+ NODES ||--o{ DEMAND_MONTHLY : "zone demand"
+ NODES ||--o| SUPPLY : "plant"
+ NODES ||--o| DC_COSTS : "DC site"
+ NODES ||--o{ INVENTORY_PARAMS : "stock at"
+ NODES ||--o{ CONSTRAINTS : "limits"
+ FUEL_INDEX ||--o{ SHIPMENTS : "month"
+ SCENARIOS }o..o{ NODES : "outage / loss"
+ NODES { string node_id PK
+  string node_type
+  float latitude
+  float longitude }
+ LANES { string lane_id PK
+  string origin_id FK
+  string destination_id FK
+  int road_km
+  int lead_time_days }
+ FREIGHT_RATES { string lane_id PK
+  float pkr_per_unit_total }
+ SHIPMENTS { string shipment_id PK
+  string lane_id FK
+  date dispatch_date
+  int shipped_qty
+  float freight_pkr
+  int otif }
+ DEMAND_MONTHLY { string month PK
+  string zone_id PK
+  string sku PK
+  int unconstrained_demand }
+ SUPPLY { string plant_id PK
+  int production_capacity }
+ DC_COSTS { string dc_id PK
+  int fixed_cost_pkr_month }
+ INVENTORY_PARAMS { string sku PK
+  string location_id PK
+  float safety_stock_packs }
+ CONSTRAINTS { string constraint_id PK
+  string entity_id }
+ FUEL_INDEX { string month PK
+  float fuel_index }
+ SCENARIOS { string scenario_id PK }

@@ -1,0 +1,26 @@
+assumption,base,low,high,unit,tag,rationale,tested_by
+Annual demand multiplier,1.0,0.6,1.2,x planning year,ASSUMED,Assignment 1 volume is itself an estimate,Demand volume
+DC fixed cost KHI/LHE/ISB/PEW/MUL/SUK,150/140/125/95/90/80,x0.7,x1.3,PKR thousand/month,ASSUMED,Space and staff share allocated to Surbex-Z,DC fixed cost
+Primary freight rate,60.0,42,84,PKR/t-km,ASSUMED,Temperature-controlled part load,Freight rate
+Secondary freight rate,90.0,63,126,PKR/t-km,ASSUMED,Smaller vehicles,Freight rate
+Handling cost,2.4-2.9,x0.7,x1.3,PKR/pack,ASSUMED,"Pick, pack, load",Handling cost
+Annual holding rate,0.22,0.16,0.28,fraction,ASSUMED,Assignment 1 range,Holding rate
+Road circuity factor,1.2,1.1,1.4,x straight line,ASSUMED,Checked roughly against known city road distances,Road circuity
+Demand variability,1.0,0.7,1.3,x A1 sigma,DERIVED,From Assignment 1,Demand variability
+Fuel price,1.0,0.85,1.15,x PKR 340/L,REAL base,Scenario range,Fuel price
+Fuel share of freight rate,0.45,0.35,0.55,fraction,ASSUMED,Pass-through of diesel,Fuel scenario
+Pack gross mass,0.0745,0.065,0.09,kg,DERIVED/ASSUMED,BOM tablets + assumed packaging,Not tested: chargeable mass is volumetric
+Chargeable mass per pack,0.125,0.09,0.17,kg,ASSUMED,0.5 L per pack at 250 kg/m3,Same effect as freight rate
+Korangi capacity,3600,3000,4200,packs/day,ASSUMED,Assignment 1,Capacity tests
+Landhi backup capacity,1000,500,2000,packs/day,ASSUMED,"Real site, assumed line",Outage scenario
+Landhi minimum commitment,3000,0,6000,packs/month,ASSUMED,Labour commitment,LP shadow price
+Variable cost Korangi/Landhi,130/136,120,150,PKR/pack,ASSUMED,Assignment 1 standard cost,Same for every plan
+Minimum charge primary/secondary,6000/250,x0.5,x1.5,PKR/trip or drop,ASSUMED,Carrier minimum,"Memo only, not in optimiser"
+Service windows,"2 days (3 for Sukkur, Quetta)",1-2,3,days,ASSUMED,Distributor promise,Infeasibility tests
+Lead-time rule,1 + ceil(km/400),km/300,km/500,days,ASSUMED,Processing plus driving,Service coverage
+One-off cost: new site / exit,1500000/600000,x0.5,x2,PKR,ASSUMED,Set-up and exit,Payback
+Volume discount,0.12,0.05,0.15,fraction above 200k packs/lane-year,ASSUMED,Carrier commitment,Scenario S5
+Zone shares of each A1 demand pool,see params.py,,,share,ASSUMED,Broad population weighting; not census-derived,Allocation
+Delay probability,"min(0.04+km/2500, 0.6)",,,probability,ASSUMED,Generator and expected on-time,On-time
+Truck / van capacity,8000/3000,,,packs,ASSUMED,Reefer pickup / van,Fleet utilisation
+Lost margin,158.0,100,200,PKR/pack,ASSUMED,Assignment 1,Unmet demand

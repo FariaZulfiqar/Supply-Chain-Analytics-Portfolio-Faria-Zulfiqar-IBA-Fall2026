@@ -1,0 +1,66 @@
+// Surbex-Z network: Power Query (M) scripts. Create each as: Data > Get Data > From Other Sources > Blank Query > Advanced Editor.
+// First create a parameter query named DataFolder (text), e.g. "C:\\M3\\data\\"   (end with a backslash)
+
+// ---- query: fnCsv
+(file as text) as table =>
+    Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & file), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true])
+
+// ---- query: Lanes
+let S = fnCsv("lanes_and_distances.csv"),
+    T = Table.TransformColumnTypes(S,{{"lane_id",type text},{"road_km",Int64.Type},{"feasible",Int64.Type},{"lead_time_days",Int64.Type}},"en-US")
+in T
+
+// ---- query: Rates
+let S = fnCsv("freight_rates.csv"),
+    T = Table.TransformColumnTypes(S,{{"lane_id",type text},{"pkr_per_unit_total",type number},{"truck_capacity_packs",Int64.Type},{"minimum_charge_pkr",type number}},"en-US")
+in T
+
+// ---- query: Shipments
+let S = fnCsv("shipments.csv"),
+    T = Table.TransformColumnTypes(S,{{"shipment_id",type text},{"dispatch_date",type date},{"promised_date",type date},{"delivered_date",type date},{"ordered_qty",Int64.Type},{"shipped_qty",Int64.Type},{"damaged_qty",Int64.Type},{"freight_pkr",type number},{"on_time",type number},{"in_full",type number},{"otif",type number},{"chargeable_tonne_km",type number}},"en-US"),
+    Blank = Table.ReplaceValue(T,"",null,Replacer.ReplaceValue,{"delivered_date"}),   // open shipments are KEPT
+    M = Table.AddColumn(Blank,"month", each Date.ToText([dispatch_date],"yyyy-MM"), type text),
+    Z = Table.AddColumn(M,"zone_id", each if [echelon]="secondary" then [destination_id] else null, type text),
+    DC = Table.AddColumn(Z,"dc_id", each if [echelon]="secondary" then [origin_id] else [destination_id], type text)
+in DC
+
+// ---- query: Demand
+let S = fnCsv("demand_monthly.csv"),
+    T = Table.TransformColumnTypes(S,{{"month",type text},{"zone_id",type text},{"unconstrained_demand",Int64.Type},{"fulfilled_demand",Int64.Type},{"seasonality_index",type number}},"en-US")
+in T
+
+// ---- query: Supply
+let S = fnCsv("supply.csv"), T = Table.TransformColumnTypes(S,{{"production_capacity_packs_month",Int64.Type},{"variable_cost_pkr_per_pack",type number},{"minimum_commitment_packs_month",Int64.Type}},"en-US") in T
+
+// ---- query: DCCosts
+let S = fnCsv("dc_costs.csv"), T = Table.TransformColumnTypes(S,{{"fixed_cost_pkr_month",Int64.Type},{"handling_cost_pkr_per_pack",type number},{"throughput_capacity_packs_month",Int64.Type}},"en-US") in T
+
+// ---- query: Service
+let S = fnCsv("constraints.csv"), F = Table.SelectRows(S, each [constraint_type]="service_window"),
+    T = Table.TransformColumnTypes(F,{{"value",Int64.Type}},"en-US"),
+    R = Table.SelectColumns(Table.RenameColumns(T,{{"entity_id","zone_id"},{"value","window_days"}}),{"zone_id","window_days"})
+in R
+
+// ---- query: ShipmentModel   (many-to-one joins only, so rows and quantities do not inflate)
+let J1 = Table.NestedJoin(Shipments,{"lane_id"},Lanes,{"lane_id"},"L",JoinKind.LeftOuter),
+    E1 = Table.ExpandTableColumn(J1,"L",{"lead_time_days","mode"}),
+    J2 = Table.NestedJoin(E1,{"lane_id"},Rates,{"lane_id"},"R",JoinKind.LeftOuter),
+    E2 = Table.ExpandTableColumn(J2,"R",{"pkr_per_unit_total","truck_capacity_packs"}),
+    J3 = Table.NestedJoin(E2,{"zone_id"},Service,{"zone_id"},"S",JoinKind.LeftOuter),
+    E3 = Table.ExpandTableColumn(J3,"S",{"window_days"}),
+    J4 = Table.NestedJoin(E3,{"dc_id"},DCCosts,{"dc_id"},"C",JoinKind.LeftOuter),
+    E4 = Table.ExpandTableColumn(J4,"C",{"handling_cost_pkr_per_pack"}),
+    Check = if Table.RowCount(E4) = Table.RowCount(Shipments) then E4 else error "Join inflated rows"
+in Check
+
+// ---- query: ZoneMonth   (demand vs shipments: aggregate shipments BEFORE joining)
+let A = Table.Group(Table.SelectRows(Shipments, each [echelon]="secondary"), {"month","zone_id"}, {{"shipped", each List.Sum([shipped_qty]), Int64.Type},{"freight", each List.Sum([freight_pkr]), type number}}),
+    J = Table.NestedJoin(Demand,{"month","zone_id"},A,{"month","zone_id"},"A",JoinKind.LeftOuter),
+    E = Table.ExpandTableColumn(J,"A",{"shipped","freight"})
+in E
+
+// ---- query: PlantSupply   (primary shipments by plant and month with capacity)
+let A = Table.Group(Table.SelectRows(Shipments, each [echelon]="primary"), {"month","origin_id"}, {{"dispatched", each List.Sum([shipped_qty]), Int64.Type}}),
+    J = Table.NestedJoin(A,{"origin_id"},Supply,{"plant_id"},"P",JoinKind.LeftOuter),
+    E = Table.ExpandTableColumn(J,"P",{"production_capacity_packs_month"})
+in E
