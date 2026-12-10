@@ -1,25 +1,10 @@
-parameter,direction,first_multiplier_that_changes_footprint,new_footprint,tested_to
-DC fixed cost (all sites),decrease,,no change in tested range,0.25
-DC fixed cost (all sites),increase,,no change in tested range,3.0
-Lahore DC fixed cost,decrease,0.7,DC-KHI | DC-LHE | DC-PEW,0.25
-Lahore DC fixed cost,increase,,no change in tested range,3.0
-Multan DC fixed cost,decrease,,no change in tested range,0.25
-Multan DC fixed cost,increase,1.5,DC-KHI | DC-LHE | DC-PEW,3.0
-Peshawar DC fixed cost,decrease,0.6,DC-KHI | DC-LHE | DC-PEW,0.25
-Peshawar DC fixed cost,increase,,no change in tested range,3.0
-Freight rate,decrease,,no change in tested range,0.25
-Freight rate,increase,,no change in tested range,3.0
-Handling cost,decrease,,no change in tested range,0.25
-Handling cost,increase,,no change in tested range,3.0
-Holding rate 16%-28%,decrease,,no change in tested range,0.25
-Holding rate 16%-28%,increase,,no change in tested range,3.0
-Road circuity 1.10-1.40,decrease,,no change in tested range,0.25
-Road circuity 1.10-1.40,increase,,no change in tested range,3.0
-Demand variability,decrease,,no change in tested range,0.25
-Demand variability,increase,,no change in tested range,3.0
-Fuel price,decrease,,no change in tested range,0.25
-Fuel price,increase,,no change in tested range,3.0
-Demand volume (capacity fixed),decrease,0.6,DC-KHI | DC-PEW | DC-MUL,0.25
-Demand volume (capacity fixed),increase,1.2,DC-KHI | DC-LHE | DC-PEW,1.2
-Business scale (demand and capacity together),decrease,0.5,infeasible,0.25
-Business scale (demand and capacity together),increase,7.0,DC-KHI | DC-LHE | DC-ISB | DC-MUL,10.0
+assumption,base_value,reversal_value,effect
+Lost margin per pack (multiple of PKR 158),1.00,0.10,Recommended plan stops saving money
+Supplier outage probability (multiple of base),1.00,none in 0-1,Plan still saves with no outages at all
+Holding rate (22% a year),22%,above 110%,Extra safety stock no longer pays
+Price premium of the M01 alternate source,8.5%,14%,Optimiser drops the second source for the B-vitamin blend
+Outage probability at which M01 dual sourcing is dropped,10% a year,4.0% a year,Optimiser returns to single sourcing
+Saving if safety stock is raised but sourcing shares are NOT changed,-,PKR 5.1m,Compare with full plan saving PKR 5.9m
+Saving if shares change but safety stock does NOT,-,PKR 1.5m,Shows which lever carries the result
+"Safety stock actually held today (assumed 15 days imports, 7 local)",15 / 7 days,at 30 / 14 days the saving is PKR 1.9m,MOST IMPORTANT: the headline saving of PKR 5.9m rests on today's buffers being thin; verify with stock records
+Share of leakage removed by controls,50%,none in 0-100%,Result does not depend on leakage recovery

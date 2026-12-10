@@ -1,0 +1,95 @@
+item_id,item_name,record_type,category,uom,std_price_PKR,equipment_id,criticality,promised_lead_time_days,lot_multiple,moq,in_product_bom,bom_version,preferred_supplier_id,alternate_supplier_id,provenance
+M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",MATERIAL,Imported API/premix,kg,6000.0,,High,45.0,25.0,25.0,True,1.1,S01,S10,Quantities from approved BOM; price ASSUMED
+M02,"Ascorbic acid, coated (Vitamin C)",MATERIAL,Imported API/premix,kg,1350.0,,High,40.0,25.0,500.0,True,1.1,S02,S11,Quantities from approved BOM; price ASSUMED
+M03,Vitamin E acetate powder 50% (30 IU/tablet),MATERIAL,Imported API/premix,kg,4200.0,,Medium,45.0,25.0,50.0,True,1.1,S03,S12,Quantities from approved BOM; price ASSUMED
+M04,Zinc sulfate monohydrate,MATERIAL,Local excipient/mineral,kg,950.0,,Medium,14.0,25.0,100.0,True,1.1,S04,S13,Quantities from approved BOM; price ASSUMED
+M05,Microcrystalline cellulose (filler/binder),MATERIAL,Local excipient/mineral,kg,720.0,,Low,21.0,25.0,200.0,True,1.1,S05,S14,Quantities from approved BOM; price ASSUMED
+M06,Magnesium stearate (lubricant),MATERIAL,Local excipient/mineral,kg,1150.0,,Low,21.0,25.0,25.0,True,1.1,S05,S14,Quantities from approved BOM; price ASSUMED
+M07,Film-coating premix,MATERIAL,Imported API/premix,kg,3900.0,,Medium,35.0,25.0,50.0,True,1.1,S06,S15,Quantities from approved BOM; price ASSUMED
+M08,"HDPE bottle, 30-tablet",MATERIAL,Packaging,each,14.0,,High,10.0,5000.0,20000.0,True,1.1,S07,S16,Quantities from approved BOM; price ASSUMED
+M09,Cap with induction seal liner,MATERIAL,Packaging,each,6.5,,High,10.0,5000.0,20000.0,True,1.1,S07,S16,Quantities from approved BOM; price ASSUMED
+M10,Printed carton + leaflet,MATERIAL,Packaging,each,11.0,,High,12.0,2500.0,10000.0,True,1.1,S08,S17,Quantities from approved BOM; price ASSUMED
+M11,Tablet press punch & die set (MRO),SPARE,MRO spares,each,480000.0,EQ03,High,60.0,1.0,1.0,False,1.1,S09,S18,ASSUMED
+SP01,Dispensing booth HEPA filter,SPARE,MRO spares,each,20900.0,EQ01,High,30.0,1.0,1.0,False,1.1,S19,S22,ASSUMED
+SP02,Weigh-scale load cell,SPARE,MRO spares,each,35750.0,EQ01,High,45.0,1.0,1.0,False,1.1,S20,S23,ASSUMED
+SP03,Sifter screen mesh,SPARE,MRO spares,each,4680.0,EQ02,Medium,14.0,1.0,1.0,False,1.1,S21,S24,ASSUMED
+SP04,Blender seal kit,SPARE,MRO spares,set,12100.0,EQ02,High,28.0,1.0,1.0,False,1.1,S22,S25,ASSUMED
+SP05,Blender gearbox bearing,SPARE,MRO spares,each,5390.0,EQ02,High,10.0,1.0,1.0,False,1.1,S23,S26,ASSUMED
+SP06,Press compression roller,SPARE,MRO spares,each,79750.0,EQ03,High,60.0,1.0,1.0,False,1.1,S24,S27,ASSUMED
+SP07,Press cam track,SPARE,MRO spares,each,53900.0,EQ03,High,60.0,1.0,1.0,False,1.1,S25,S28,ASSUMED
+SP08,Turret lubricant (food grade),SPARE,MRO spares,litre,1760.0,EQ03,Medium,14.0,1.0,1.0,False,1.1,S26,S29,ASSUMED
+SP09,Feeder paddle set,SPARE,MRO spares,set,10180.0,EQ03,High,30.0,1.0,1.0,False,1.1,S27,S30,ASSUMED
+SP10,Spray nozzle kit,SPARE,MRO spares,set,14850.0,EQ04,High,35.0,1.0,1.0,False,1.1,S28,S19,ASSUMED
+SP11,Coating pan drive belt,SPARE,MRO spares,each,4180.0,EQ04,Medium,10.0,1.0,1.0,False,1.1,S29,S20,ASSUMED
+SP12,Peristaltic pump tubing,SPARE,MRO spares,metre,520.0,EQ04,Medium,12.0,1.0,1.0,False,1.1,S30,S21,ASSUMED
+SP13,Inlet air filter,SPARE,MRO spares,each,3520.0,EQ04,Medium,10.0,1.0,1.0,False,1.1,S19,S22,ASSUMED
+SP14,Counting sensor head,SPARE,MRO spares,each,29700.0,EQ05,High,45.0,1.0,1.0,False,1.1,S20,S23,ASSUMED
+SP15,Filler vibratory feeder tray,SPARE,MRO spares,each,19800.0,EQ05,High,35.0,1.0,1.0,False,1.1,S21,S24,ASSUMED
+SP16,Conveyor belt (filler),SPARE,MRO spares,each,6880.0,EQ05,High,12.0,1.0,1.0,False,1.1,S22,S25,ASSUMED
+SP17,Induction sealer coil,SPARE,MRO spares,each,39600.0,EQ06,High,45.0,1.0,1.0,False,1.1,S23,S26,ASSUMED
+SP18,Sealer cooling fan,SPARE,MRO spares,each,3740.0,EQ06,Medium,8.0,1.0,1.0,False,1.1,S24,S27,ASSUMED
+SP19,Labeller print head,SPARE,MRO spares,each,22550.0,EQ07,High,30.0,1.0,1.0,False,1.1,S25,S28,ASSUMED
+SP20,Cartoner suction cups,SPARE,MRO spares,set,1600.0,EQ07,Medium,10.0,1.0,1.0,False,1.1,S26,S29,ASSUMED
+SP21,Cartoner glue nozzle,SPARE,MRO spares,each,2580.0,EQ07,Medium,14.0,1.0,1.0,False,1.1,S27,S30,ASSUMED
+SP22,Servo motor and drive,SPARE,MRO spares,each,90750.0,EQ07,High,50.0,1.0,1.0,False,1.1,S28,S19,ASSUMED
+SP23,PLC input/output module,SPARE,MRO spares,each,48400.0,EQ05,High,40.0,1.0,1.0,False,1.1,S29,S20,ASSUMED
+SP24,Proximity sensor,SPARE,MRO spares,each,1980.0,EQ05,Medium,7.0,1.0,1.0,False,1.1,S30,S21,ASSUMED
+SP25,Pneumatic cylinder,SPARE,MRO spares,each,4900.0,EQ07,Medium,9.0,1.0,1.0,False,1.1,S19,S22,ASSUMED
+SP26,Solenoid valve,SPARE,MRO spares,each,2860.0,EQ05,Medium,7.0,1.0,1.0,False,1.1,S20,S23,ASSUMED
+SP27,V-belts and couplings,SPARE,MRO spares,set,1320.0,EQ02,Low,5.0,1.0,1.0,False,1.1,S21,S24,ASSUMED
+SP28,Gaskets and O-rings,SPARE,MRO spares,set,600.0,EQ04,Low,5.0,1.0,1.0,False,1.1,S22,S25,ASSUMED
+SP29,Fasteners and fittings,SPARE,MRO spares,lot,990.0,EQ01,Low,4.0,1.0,1.0,False,1.1,S23,S26,ASSUMED
+SP30,HVAC pre-filter,SPARE,MRO spares,each,1040.0,EQ08,Medium,7.0,1.0,1.0,False,1.1,S24,S27,ASSUMED
+SP31,HVAC fan motor,SPARE,MRO spares,each,25300.0,EQ08,High,21.0,1.0,1.0,False,1.1,S25,S28,ASSUMED
+SP32,Purified-water RO membrane,SPARE,MRO spares,each,31900.0,EQ09,High,40.0,1.0,1.0,False,1.1,S26,S29,ASSUMED
+SP33,UV lamp (water loop),SPARE,MRO spares,each,7980.0,EQ09,High,25.0,1.0,1.0,False,1.1,S27,S30,ASSUMED
+SP34,Air compressor service kit,SPARE,MRO spares,set,13200.0,EQ10,High,18.0,1.0,1.0,False,1.1,S28,S19,ASSUMED
+SP35,HPLC pump seal kit,SPARE,MRO spares,set,17050.0,EQ11,High,35.0,1.0,1.0,False,1.1,S29,S20,ASSUMED
+CN01,Nitrile gloves,CONSUMABLE,Plant consumables,box,1160.0,,Medium,7.0,1.0,1.0,False,1.1,S31,S34,ASSUMED
+CN02,Hair nets and shoe covers,CONSUMABLE,Plant consumables,pack,520.0,,Low,7.0,1.0,1.0,False,1.1,S32,S35,ASSUMED
+CN03,Cleanroom coveralls,CONSUMABLE,Plant consumables,each,1000.0,,Medium,14.0,1.0,1.0,False,1.1,S33,S36,ASSUMED
+CN04,Face masks,CONSUMABLE,Plant consumables,box,420.0,,Medium,7.0,1.0,1.0,False,1.1,S34,S37,ASSUMED
+CN05,Sanitiser (IPA 70%),CONSUMABLE,Plant consumables,litre,620.0,,Medium,5.0,1.0,1.0,False,1.1,S35,S38,ASSUMED
+CN06,Detergent for equipment cleaning,CONSUMABLE,Plant consumables,kg,740.0,,Medium,10.0,1.0,1.0,False,1.1,S36,S31,ASSUMED
+CN07,Lint-free wipes,CONSUMABLE,Plant consumables,pack,710.0,,Low,10.0,1.0,1.0,False,1.1,S37,S32,ASSUMED
+CN08,Corrugated shipper (48 packs),CONSUMABLE,Plant consumables,each,70.0,,High,8.0,1.0,1.0,False,1.1,S38,S33,ASSUMED
+CN09,Shrink film,CONSUMABLE,Plant consumables,kg,510.0,,Medium,8.0,1.0,1.0,False,1.1,S31,S34,ASSUMED
+CN10,BOPP tape,CONSUMABLE,Plant consumables,roll,130.0,,Low,6.0,1.0,1.0,False,1.1,S32,S35,ASSUMED
+CN11,Thermal transfer ribbon,CONSUMABLE,Plant consumables,roll,920.0,,High,10.0,1.0,1.0,False,1.1,S33,S36,ASSUMED
+CN12,Dust-collector filter bags,CONSUMABLE,Plant consumables,each,2080.0,,Medium,21.0,1.0,1.0,False,1.1,S34,S37,ASSUMED
+CN13,Desiccant sachets,CONSUMABLE,Plant consumables,pack,1400.0,,High,18.0,1.0,1.0,False,1.1,S35,S38,ASSUMED
+CN14,Pallets,CONSUMABLE,Plant consumables,each,1520.0,,Low,7.0,1.0,1.0,False,1.1,S36,S31,ASSUMED
+CN15,Batch record stationery,CONSUMABLE,Plant consumables,pack,480.0,,Low,5.0,1.0,1.0,False,1.1,S37,S32,ASSUMED
+CN16,Disposable sampling bags,CONSUMABLE,Plant consumables,pack,1080.0,,Low,12.0,1.0,1.0,False,1.1,S38,S33,ASSUMED
+LB01,HPLC columns,CONSUMABLE,Lab consumables,each,50700.0,EQ11,High,40.0,1.0,1.0,False,1.1,S39,S42,ASSUMED
+LB02,HPLC-grade solvents,CONSUMABLE,Lab consumables,litre,1880.0,EQ11,High,25.0,1.0,1.0,False,1.1,S40,S43,ASSUMED
+LB03,Vitamin reference standards,CONSUMABLE,Lab consumables,vial,13650.0,EQ11,High,45.0,1.0,1.0,False,1.1,S41,S44,ASSUMED
+LB04,Analytical reagents,CONSUMABLE,Lab consumables,bottle,2800.0,,Medium,21.0,1.0,1.0,False,1.1,S42,S45,ASSUMED
+LB05,Microbiology culture media,CONSUMABLE,Lab consumables,bottle,5590.0,,High,30.0,1.0,1.0,False,1.1,S43,S39,ASSUMED
+LB06,Petri dishes and swabs,CONSUMABLE,Lab consumables,pack,810.0,,Medium,10.0,1.0,1.0,False,1.1,S44,S40,ASSUMED
+LB07,Volumetric glassware,CONSUMABLE,Lab consumables,each,1200.0,,Low,10.0,1.0,1.0,False,1.1,S45,S41,ASSUMED
+LB08,Syringe filters,CONSUMABLE,Lab consumables,pack,3510.0,EQ11,Medium,25.0,1.0,1.0,False,1.1,S39,S42,ASSUMED
+LB09,pH buffers and standards,CONSUMABLE,Lab consumables,set,2020.0,,Medium,15.0,1.0,1.0,False,1.1,S40,S43,ASSUMED
+LB10,Dissolution tester consumables,CONSUMABLE,Lab consumables,set,6370.0,,Medium,30.0,1.0,1.0,False,1.1,S41,S44,ASSUMED
+LB11,Karl Fischer reagent,CONSUMABLE,Lab consumables,bottle,4680.0,,Medium,25.0,1.0,1.0,False,1.1,S42,S45,ASSUMED
+LB12,Weighing boats and spatulas,CONSUMABLE,Lab consumables,pack,510.0,,Low,8.0,1.0,1.0,False,1.1,S43,S39,ASSUMED
+SV01,Instrument calibration visit,SERVICE,Outsourced services,job,28000.0,EQ11,High,10.0,1.0,1.0,False,1.1,S46,S49,ASSUMED
+SV02,Contract laboratory testing,SERVICE,Outsourced services,batch,19000.0,,High,12.0,1.0,1.0,False,1.1,S47,S50,ASSUMED
+SV03,Preventive maintenance - press and coater,SERVICE,Outsourced services,job,46000.0,EQ03,High,7.0,1.0,1.0,False,1.1,S48,S51,ASSUMED
+SV04,Preventive maintenance - packaging line,SERVICE,Outsourced services,job,34000.0,EQ05,High,7.0,1.0,1.0,False,1.1,S49,S52,ASSUMED
+SV05,HVAC maintenance and filter integrity test,SERVICE,Outsourced services,job,52000.0,EQ08,High,10.0,1.0,1.0,False,1.1,S50,S53,ASSUMED
+SV06,Pest control,SERVICE,Outsourced services,visit,8500.0,,Low,5.0,1.0,1.0,False,1.1,S51,S46,ASSUMED
+SV07,Pharma waste disposal,SERVICE,Outsourced services,trip,16500.0,,Medium,5.0,1.0,1.0,False,1.1,S52,S47,ASSUMED
+SV08,Inbound clearing and transport,SERVICE,Outsourced services,job,24000.0,,Medium,5.0,1.0,1.0,False,1.1,S53,S48,ASSUMED
+SV09,Process and cleaning validation support,SERVICE,Outsourced services,job,95000.0,,Medium,21.0,1.0,1.0,False,1.1,S46,S49,ASSUMED
+EQ01,Dispensing booth,MACHINE,Production,,,EQ01,High,,,,False,1.1,,,ASSUMED equipment
+EQ02,Blender/sifter,MACHINE,Production,,,EQ02,High,,,,False,1.1,,,ASSUMED equipment
+EQ03,Rotary tablet press,MACHINE,Production,,,EQ03,High,,,,False,1.1,,,ASSUMED equipment
+EQ04,Film-coating pan,MACHINE,Production,,,EQ04,High,,,,False,1.1,,,ASSUMED equipment
+EQ05,Counter/filler line,MACHINE,Production,,,EQ05,High,,,,False,1.1,,,ASSUMED equipment
+EQ06,Induction sealer,MACHINE,Production,,,EQ06,High,,,,False,1.1,,,ASSUMED equipment
+EQ07,Cartoner/labeller,MACHINE,Production,,,EQ07,High,,,,False,1.1,,,ASSUMED equipment
+EQ08,HVAC and dust extraction,MACHINE,Utility,,,EQ08,High,,,,False,1.1,,,ASSUMED equipment
+EQ09,Purified water system,MACHINE,Utility,,,EQ09,High,,,,False,1.1,,,ASSUMED equipment
+EQ10,Compressed air system,MACHINE,Utility,,,EQ10,High,,,,False,1.1,,,ASSUMED equipment
+EQ11,QA laboratory (HPLC and instruments),MACHINE,Quality control,,,EQ11,High,,,,False,1.1,,,ASSUMED equipment

@@ -1,0 +1,8 @@
+equipment_id,equipment,capacity_note,site
+EQ01,Dispensing booth,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ02,Blender/sifter,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ03,Rotary tablet press,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ04,Film-coating pan,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ05,Counter/filler line,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ06,Induction sealer,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"
+EQ07,Cartoner/labeller,"Line capacity 3,600 packs/working day ASSUMED (EQ05 bottleneck)","Korangi, Karachi (REAL site; line ASSUMED)"

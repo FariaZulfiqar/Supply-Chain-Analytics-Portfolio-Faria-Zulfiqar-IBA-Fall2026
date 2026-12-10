@@ -1,0 +1,969 @@
+communication_id,supplier_id,po_line_id,ncr_id,comm_date,direction,channel,subject,message_summary
+COM-000001,S37,POL-000081,NCR-00001,2024-12-08,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000002,S37,POL-000081,NCR-00001,2024-12-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000003,S29,POL-000065,NCR-00002,2024-12-15,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000004,S34,POL-000029,,2024-12-16,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000005,S29,POL-000065,NCR-00002,2024-12-16,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000006,S37,POL-000081,NCR-00001,2024-12-17,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000007,S23,POL-000114,NCR-00003,2024-12-17,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000008,S23,POL-000114,NCR-00003,2024-12-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000009,S21,POL-000019,,2024-12-18,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000010,S33,POL-000132,NCR-00004,2024-12-21,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000011,S27,POL-000063,,2024-12-22,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000012,S29,POL-000065,NCR-00002,2024-12-22,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000013,S23,POL-000114,NCR-00003,2024-12-24,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000014,S33,POL-000132,NCR-00004,2024-12-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000015,S53,POL-000324,,2024-12-25,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000016,S40,POL-000039,NCR-00005,2024-12-25,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000017,S33,POL-000132,NCR-00004,2024-12-26,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000018,S40,POL-000039,NCR-00005,2024-12-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000019,S37,POL-000133,NCR-00007,2024-12-30,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000020,S38,POL-000254,NCR-00008,2024-12-31,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000021,S08,POL-000146,NCR-00006,2025-01-01,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000022,S08,POL-000146,NCR-00006,2025-01-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000023,S38,POL-000254,NCR-00008,2025-01-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000024,S39,POL-000084,,2025-01-02,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000025,S37,POL-000133,NCR-00007,2025-01-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000026,S37,POL-000133,NCR-00007,2025-01-02,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000027,S43,POL-000042,,2025-01-03,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000028,S40,POL-000039,NCR-00005,2025-01-03,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000029,S38,POL-000254,NCR-00008,2025-01-07,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000030,S08,POL-000146,NCR-00006,2025-01-08,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000031,S27,POL-000503,NCR-00010,2025-01-09,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000032,S27,POL-000503,NCR-00010,2025-01-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000033,S36,POL-000463,NCR-00011,2025-01-11,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000034,S07,POL-000435,NCR-00009,2025-01-12,Outbound,Email,NCR notification,Neck finish dimension out of tolerance; capping failures likely.
+COM-000035,S36,POL-000463,NCR-00011,2025-01-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000036,S47,POL-000478,,2025-01-13,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000037,S07,POL-000435,NCR-00009,2025-01-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000038,S07,POL-000435,NCR-00009,2025-01-13,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000039,S27,POL-000503,NCR-00010,2025-01-13,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000040,S36,POL-000463,NCR-00011,2025-01-14,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000041,S21,POL-000599,,2025-01-18,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000042,S41,POL-000040,,2025-01-19,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000043,S21,POL-000441,,2025-01-19,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000044,S40,POL-000409,,2025-01-21,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000045,S27,POL-000450,NCR-00012,2025-01-21,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000046,S27,POL-000450,NCR-00012,2025-01-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000047,S27,POL-000450,NCR-00012,2025-01-23,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000048,S30,POL-000694,NCR-00014,2025-01-23,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000049,S30,POL-000694,NCR-00014,2025-01-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000050,S05,POL-000479,NCR-00013,2025-01-24,Outbound,Email,NCR notification,Foreign particles observed during sampling.
+COM-000051,S05,POL-000479,NCR-00013,2025-01-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000052,S30,POL-000513,NCR-00018,2025-01-25,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000053,S30,POL-000513,NCR-00018,2025-01-25,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000054,S21,POL-000675,NCR-00016,2025-01-26,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000055,S19,POL-000052,,2025-01-27,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000056,S21,POL-000675,NCR-00016,2025-01-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000057,S33,POL-000649,NCR-00017,2025-01-27,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000058,S30,POL-000513,NCR-00018,2025-01-27,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000059,S41,POL-000194,,2025-01-28,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000060,S30,POL-000694,NCR-00014,2025-01-28,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000061,S07,POL-000594,NCR-00015,2025-01-28,Outbound,Email,NCR notification,Print registration and shade variation against approved artwork.
+COM-000062,S05,POL-000479,NCR-00013,2025-01-29,Inbound,Email,Supplier response,Bag-filling area housekeeping lapse. Action: Line clearance checklist and covered filling.
+COM-000063,S07,POL-000594,NCR-00015,2025-01-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000064,S07,POL-000594,NCR-00015,2025-01-29,Inbound,Email,Supplier response,Ink viscosity not controlled during run. Action: Approved shade card at line; hourly checks.
+COM-000065,S21,POL-000675,NCR-00016,2025-01-29,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000066,S33,POL-000649,NCR-00017,2025-01-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000067,S43,POL-000535,NCR-00020,2025-01-29,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000068,S42,POL-000534,,2025-01-30,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000069,S43,POL-000535,NCR-00020,2025-01-30,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000070,S08,POL-000724,NCR-00019,2025-01-31,Outbound,Email,NCR notification,Print registration and shade variation against approved artwork.
+COM-000071,S43,POL-000535,NCR-00020,2025-01-31,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000072,S27,POL-000671,,2025-02-01,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000073,S37,POL-000656,NCR-00021,2025-02-01,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000074,S08,POL-000724,NCR-00019,2025-02-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000075,S08,POL-000724,NCR-00019,2025-02-02,Inbound,Email,Supplier response,Ink viscosity not controlled during run. Action: Approved shade card at line; hourly checks.
+COM-000076,S37,POL-000656,NCR-00021,2025-02-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000077,S33,POL-000649,NCR-00017,2025-02-05,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000078,S37,POL-000932,NCR-00024,2025-02-05,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000079,S21,POL-000856,NCR-00022,2025-02-06,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000080,S21,POL-000856,NCR-00022,2025-02-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000081,S37,POL-000932,NCR-00024,2025-02-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000082,S37,POL-000932,NCR-00024,2025-02-06,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000083,S01,POL-000266,NCR-00023,2025-02-09,Outbound,Email,NCR notification,Loss on drying above limit; drum liner compromised.
+COM-000084,S21,POL-000908,NCR-00027,2025-02-09,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000085,S21,POL-000908,NCR-00027,2025-02-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000086,S37,POL-000656,NCR-00021,2025-02-12,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000087,S01,POL-000266,NCR-00023,2025-02-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000088,S07,POL-000902,NCR-00026,2025-02-12,Outbound,Email,NCR notification,Neck finish dimension out of tolerance; capping failures likely.
+COM-000089,S07,POL-000903,NCR-00025,2025-02-13,Outbound,Email,NCR notification,Neck finish dimension out of tolerance; capping failures likely.
+COM-000090,S07,POL-000903,NCR-00025,2025-02-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000091,S07,POL-000902,NCR-00026,2025-02-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000092,S41,POL-000991,,2025-02-15,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000093,S01,POL-000266,NCR-00023,2025-02-15,Inbound,Email,Supplier response,Liner supplier changed without notice. Action: Revert to approved liner and add desiccant; replace affected drums.
+COM-000094,S07,POL-000903,NCR-00025,2025-02-15,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000095,S07,POL-000902,NCR-00026,2025-02-15,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000096,S33,POL-001092,NCR-00028,2025-02-17,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000097,S21,POL-000856,NCR-00022,2025-02-18,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000098,S33,POL-001092,NCR-00028,2025-02-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000099,S45,POL-000832,,2025-02-19,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000100,S32,POL-001151,NCR-00029,2025-02-19,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000101,S53,POL-001174,NCR-00031,2025-02-19,Outbound,Email,NCR notification,Fault recurred within one week; job needs to be redone.
+COM-000102,S53,POL-001174,NCR-00031,2025-02-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000103,S25,POL-001135,NCR-00032,2025-02-19,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000104,S21,POL-000908,NCR-00027,2025-02-20,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000105,S25,POL-001135,NCR-00032,2025-02-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000106,S23,POL-001187,NCR-00034,2025-02-20,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000107,S32,POL-001151,NCR-00029,2025-02-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000108,S38,POL-001103,NCR-00030,2025-02-21,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000109,S23,POL-001187,NCR-00034,2025-02-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000110,S38,POL-001178,NCR-00035,2025-02-21,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000111,S33,POL-001092,NCR-00028,2025-02-22,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000112,S25,POL-001135,NCR-00032,2025-02-22,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000113,S31,POL-001148,NCR-00033,2025-02-22,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000114,S32,POL-001151,NCR-00029,2025-02-23,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000115,S38,POL-001103,NCR-00030,2025-02-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000116,S38,POL-001103,NCR-00030,2025-02-23,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000117,S38,POL-001178,NCR-00035,2025-02-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000118,S39,POL-000885,,2025-02-24,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000119,S53,POL-001174,NCR-00031,2025-02-24,Inbound,Email,Supplier response,Root cause not isolated on first visit. Action: Senior technician sign-off and repeat check.
+COM-000120,S31,POL-001148,NCR-00033,2025-02-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000121,S38,POL-001178,NCR-00035,2025-02-24,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000122,S25,POL-000787,NCR-00036,2025-02-24,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000123,S23,POL-001187,NCR-00034,2025-02-27,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000124,S25,POL-000787,NCR-00036,2025-02-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000125,S31,POL-001148,NCR-00033,2025-03-02,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000126,S36,POL-001347,NCR-00037,2025-03-02,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000127,S06,POL-000841,,2025-03-03,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000128,S47,POL-001213,,2025-03-03,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000129,S36,POL-001347,NCR-00037,2025-03-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000130,S36,POL-001347,NCR-00037,2025-03-03,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000131,S24,POL-001360,NCR-00038,2025-03-03,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000132,S41,POL-000713,,2025-03-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000133,S40,POL-001106,,2025-03-04,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000134,S02,POL-000768,,2025-03-05,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000135,S24,POL-001360,NCR-00038,2025-03-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000136,S24,POL-001360,NCR-00038,2025-03-06,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000137,S19,POL-000959,,2025-03-08,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000138,S22,POL-001014,,2025-03-08,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000139,S25,POL-000787,NCR-00036,2025-03-08,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000140,S51,POL-001172,,2025-03-09,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000141,S01,POL-000771,,2025-03-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000142,S26,POL-001305,,2025-03-12,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000143,S44,POL-001400,NCR-00041,2025-03-12,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000144,S44,POL-001400,NCR-00041,2025-03-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000145,S27,POL-001441,NCR-00039,2025-03-14,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000146,S44,POL-001400,NCR-00041,2025-03-14,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000147,S41,POL-001473,,2025-03-15,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000148,S27,POL-001441,NCR-00039,2025-03-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000149,S32,POL-001555,NCR-00043,2025-03-15,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000150,S03,POL-000847,,2025-03-16,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000151,S27,POL-001192,NCR-00040,2025-03-16,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000152,S27,POL-001192,NCR-00040,2025-03-16,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000153,S37,POL-001325,NCR-00042,2025-03-17,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000154,S37,POL-001325,NCR-00042,2025-03-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000155,S32,POL-001555,NCR-00043,2025-03-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000156,S27,POL-001192,NCR-00040,2025-03-19,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000157,S32,POL-001555,NCR-00043,2025-03-19,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000158,S21,POL-001421,NCR-00044,2025-03-19,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000159,S21,POL-001421,NCR-00044,2025-03-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000160,S36,POL-001459,NCR-00045,2025-03-20,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000161,S36,POL-001459,NCR-00045,2025-03-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000162,S02,POL-001052,,2025-03-22,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000163,S27,POL-001441,NCR-00039,2025-03-22,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000164,S37,POL-001325,NCR-00042,2025-03-24,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000165,S21,POL-001642,,2025-03-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000166,S21,POL-001421,NCR-00044,2025-03-25,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000167,S21,POL-001540,NCR-00046,2025-03-27,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000168,S21,POL-001540,NCR-00046,2025-03-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000169,S17,POL-001634,NCR-00047,2025-03-27,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000170,S17,POL-001634,NCR-00047,2025-03-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000171,S17,POL-001634,NCR-00047,2025-03-28,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000172,S02,POL-001176,,2025-03-30,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000173,S44,POL-001731,NCR-00049,2025-03-30,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000174,S44,POL-001731,NCR-00049,2025-03-30,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000175,S02,POL-000896,NCR-00048,2025-04-01,Outbound,Email,NCR notification,Certificate of analysis does not match batch label.
+COM-000176,S39,POL-001267,,2025-04-02,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000177,S21,POL-001691,,2025-04-02,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000178,S36,POL-001459,NCR-00045,2025-04-03,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000179,S44,POL-001731,NCR-00049,2025-04-03,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000180,S02,POL-001283,,2025-04-04,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000181,S21,POL-001540,NCR-00046,2025-04-04,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000182,S02,POL-000896,NCR-00048,2025-04-04,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000183,S27,POL-001549,,2025-04-05,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000184,S04,POL-001739,NCR-00050,2025-04-07,Outbound,Email,NCR notification,Torn bags and wet outer packaging on arrival.
+COM-000185,S02,POL-000896,NCR-00048,2025-04-08,Inbound,Email,Supplier response,Documentation clerk attached the previous batch certificate. Action: Electronic COA linked to batch number.
+COM-000186,S26,POL-001801,NCR-00052,2025-04-09,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000187,S04,POL-001739,NCR-00050,2025-04-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000188,S26,POL-001801,NCR-00052,2025-04-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000189,S39,POL-001563,,2025-04-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000190,S04,POL-001739,NCR-00050,2025-04-11,Inbound,Email,Supplier response,Loads were not shrink-wrapped. Action: Shrink-wrap and closed-body truck.
+COM-000191,S40,POL-001826,,2025-04-12,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000192,S08,POL-001747,NCR-00051,2025-04-12,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000193,S26,POL-001801,NCR-00052,2025-04-12,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000194,S08,POL-001747,NCR-00051,2025-04-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000195,S08,POL-001747,NCR-00051,2025-04-15,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000196,S38,POL-001995,NCR-00053,2025-04-17,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000197,S38,POL-001995,NCR-00053,2025-04-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000198,S41,POL-001472,,2025-04-20,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000199,S02,POL-001574,,2025-04-23,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000200,S35,POL-001908,,2025-04-23,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000201,S31,POL-001985,NCR-00054,2025-04-26,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000202,S21,POL-001967,,2025-04-27,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000203,S31,POL-001985,NCR-00054,2025-04-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000204,S38,POL-001995,NCR-00053,2025-04-28,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000205,S20,POL-002058,,2025-05-04,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000206,S31,POL-001985,NCR-00054,2025-05-04,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000207,S21,POL-002062,NCR-00055,2025-05-04,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000208,S21,POL-002102,,2025-05-05,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000209,S01,POL-001680,,2025-05-06,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000210,S02,POL-001746,,2025-05-06,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000211,S24,POL-001890,NCR-00056,2025-05-06,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000212,S24,POL-001890,NCR-00056,2025-05-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000213,S21,POL-002062,NCR-00055,2025-05-07,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000214,S31,POL-002162,NCR-00057,2025-05-07,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000215,S24,POL-001890,NCR-00056,2025-05-09,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000216,S21,POL-002062,NCR-00055,2025-05-10,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000217,S31,POL-002162,NCR-00057,2025-05-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000218,S31,POL-002162,NCR-00057,2025-05-17,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000219,S42,POL-002044,NCR-00058,2025-05-17,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000220,S42,POL-002044,NCR-00058,2025-05-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000221,S07,POL-002320,NCR-00059,2025-05-18,Outbound,Email,NCR notification,Neck finish dimension out of tolerance; capping failures likely.
+COM-000222,S19,POL-002057,,2025-05-19,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000223,S07,POL-002320,NCR-00059,2025-05-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000224,S07,POL-002320,NCR-00059,2025-05-21,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000225,S11,POL-002005,,2025-05-22,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000226,S28,POL-001947,,2025-05-24,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000227,S30,POL-002119,,2025-05-24,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000228,S33,POL-002352,,2025-05-24,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000229,S20,POL-002429,,2025-05-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000230,S42,POL-002044,NCR-00058,2025-05-26,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000231,S37,POL-002547,NCR-00061,2025-05-30,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000232,S45,POL-002464,,2025-06-01,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000233,S29,POL-002534,NCR-00062,2025-06-01,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000234,S29,POL-002534,NCR-00062,2025-06-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000235,S42,POL-002274,NCR-00060,2025-06-02,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000236,S37,POL-002547,NCR-00061,2025-06-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000237,S25,POL-001891,,2025-06-03,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000238,S42,POL-002274,NCR-00060,2025-06-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000239,S29,POL-002534,NCR-00062,2025-06-05,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000240,S38,POL-002629,NCR-00063,2025-06-06,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000241,S38,POL-002629,NCR-00063,2025-06-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000242,S37,POL-002547,NCR-00061,2025-06-09,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000243,S02,POL-002233,,2025-06-10,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000244,S21,POL-002610,,2025-06-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000245,S07,POL-002641,,2025-06-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000246,S07,POL-002642,,2025-06-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000247,S24,POL-002389,NCR-00064,2025-06-11,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000248,S01,POL-002178,,2025-06-12,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000249,S24,POL-002389,NCR-00064,2025-06-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000250,S32,POL-002701,NCR-00065,2025-06-12,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000251,S07,POL-002649,,2025-06-13,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000252,S42,POL-002274,NCR-00060,2025-06-13,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000253,S38,POL-002629,NCR-00063,2025-06-13,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000254,S32,POL-002701,NCR-00065,2025-06-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000255,S01,POL-002236,,2025-06-17,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000256,S27,POL-002648,,2025-06-17,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000257,S07,POL-002681,,2025-06-17,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000258,S11,POL-002322,,2025-06-18,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000259,S25,POL-002528,NCR-00066,2025-06-19,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000260,S25,POL-002528,NCR-00066,2025-06-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000261,S30,POL-002786,NCR-00067,2025-06-19,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000262,S27,POL-002822,NCR-00068,2025-06-20,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000263,S22,POL-002524,,2025-06-21,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000264,S30,POL-002786,NCR-00067,2025-06-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000265,S27,POL-002822,NCR-00068,2025-06-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000266,S30,POL-002786,NCR-00067,2025-06-23,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000267,S01,POL-002324,,2025-06-24,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000268,S41,POL-002366,,2025-06-24,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000269,S27,POL-002617,,2025-06-24,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000270,S24,POL-002389,NCR-00064,2025-06-24,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000271,S07,POL-002760,,2025-06-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000272,S32,POL-002701,NCR-00065,2025-06-25,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000273,S22,POL-002767,,2025-06-26,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000274,S25,POL-002528,NCR-00066,2025-06-26,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000275,S27,POL-002822,NCR-00068,2025-06-28,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000276,S21,POL-002764,NCR-00069,2025-06-29,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000277,S44,POL-002890,NCR-00070,2025-06-29,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000278,S30,POL-002910,NCR-00071,2025-06-30,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000279,S45,POL-002802,NCR-00072,2025-06-30,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000280,S45,POL-002802,NCR-00072,2025-06-30,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000281,S07,POL-002847,,2025-07-01,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000282,S21,POL-002764,NCR-00069,2025-07-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000283,S21,POL-002764,NCR-00069,2025-07-01,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000284,S30,POL-002910,NCR-00071,2025-07-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000285,S30,POL-002910,NCR-00071,2025-07-01,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000286,S30,POL-002909,NCR-00073,2025-07-01,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000287,S30,POL-002909,NCR-00073,2025-07-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000288,S44,POL-002890,NCR-00070,2025-07-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000289,S07,POL-002898,,2025-07-03,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000290,S30,POL-002949,NCR-00074,2025-07-03,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000291,S30,POL-002949,NCR-00074,2025-07-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000292,S45,POL-002802,NCR-00072,2025-07-04,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000293,S30,POL-002909,NCR-00073,2025-07-04,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000294,S44,POL-002890,NCR-00070,2025-07-05,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000295,S23,POL-002981,NCR-00075,2025-07-06,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000296,S23,POL-002981,NCR-00075,2025-07-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000297,S03,POL-002517,,2025-07-07,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000298,S43,POL-002801,,2025-07-09,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000299,S07,POL-002933,,2025-07-09,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000300,S23,POL-002981,NCR-00075,2025-07-09,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000301,S02,POL-002640,,2025-07-10,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000302,S36,POL-002994,NCR-00076,2025-07-11,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000303,S20,POL-002568,,2025-07-12,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000304,S07,POL-002972,,2025-07-12,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000305,S30,POL-002949,NCR-00074,2025-07-12,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000306,S36,POL-002994,NCR-00076,2025-07-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000307,S44,POL-003042,NCR-00077,2025-07-12,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000308,S28,POL-002780,,2025-07-13,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000309,S44,POL-003042,NCR-00077,2025-07-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000310,S44,POL-003042,NCR-00077,2025-07-15,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000311,S01,POL-002646,,2025-07-16,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000312,S08,POL-002975,NCR-00078,2025-07-16,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000313,S07,POL-002898,NCR-00079,2025-07-16,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000314,S02,POL-002680,,2025-07-17,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000315,S08,POL-002975,NCR-00078,2025-07-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000316,S47,POL-003045,,2025-07-18,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000317,S08,POL-002975,NCR-00078,2025-07-18,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000318,S07,POL-002898,NCR-00079,2025-07-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000319,S07,POL-002898,NCR-00079,2025-07-18,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000320,S30,POL-003076,NCR-00080,2025-07-18,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000321,S19,POL-002813,,2025-07-19,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000322,S36,POL-002994,NCR-00076,2025-07-19,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000323,S30,POL-003076,NCR-00080,2025-07-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000324,S43,POL-002924,NCR-00081,2025-07-21,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000325,S43,POL-002924,NCR-00081,2025-07-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000326,S30,POL-003076,NCR-00080,2025-07-23,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000327,S29,POL-003110,NCR-00082,2025-07-23,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000328,S29,POL-003110,NCR-00082,2025-07-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000329,S20,POL-003229,NCR-00083,2025-07-26,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000330,S40,POL-002997,,2025-07-27,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000331,S43,POL-002924,NCR-00081,2025-07-27,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000332,S29,POL-003110,NCR-00082,2025-07-27,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000333,S20,POL-003229,NCR-00083,2025-07-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000334,S21,POL-003149,,2025-07-29,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000335,S20,POL-003229,NCR-00083,2025-07-30,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000336,S19,POL-002977,,2025-08-02,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000337,S34,POL-003118,,2025-08-02,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000338,S27,POL-003314,NCR-00085,2025-08-03,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000339,S27,POL-003314,NCR-00085,2025-08-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000340,S28,POL-002660,,2025-08-04,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000341,S38,POL-003289,,2025-08-07,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000342,S25,POL-003312,NCR-00084,2025-08-07,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000343,S42,POL-003167,NCR-00086,2025-08-07,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000344,S25,POL-003312,NCR-00084,2025-08-08,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000345,S43,POL-003169,,2025-08-09,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000346,S32,POL-003321,NCR-00087,2025-08-09,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000347,S28,POL-003400,NCR-00088,2025-08-09,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000348,S42,POL-003167,NCR-00086,2025-08-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000349,S28,POL-003400,NCR-00088,2025-08-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000350,S33,POL-003363,,2025-08-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000351,S25,POL-003312,NCR-00084,2025-08-11,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000352,S32,POL-003321,NCR-00087,2025-08-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000353,S27,POL-003314,NCR-00085,2025-08-12,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000354,S42,POL-003167,NCR-00086,2025-08-13,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000355,S28,POL-003400,NCR-00088,2025-08-13,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000356,S38,POL-003418,NCR-00089,2025-08-13,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000357,S38,POL-003418,NCR-00089,2025-08-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000358,S40,POL-003250,,2025-08-14,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000359,S38,POL-003418,NCR-00089,2025-08-14,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000360,S27,POL-003154,,2025-08-15,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000361,S43,POL-003170,,2025-08-15,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000362,S32,POL-003321,NCR-00087,2025-08-15,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000363,S01,POL-002999,,2025-08-17,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000364,S49,POL-003294,NCR-00090,2025-08-17,Outbound,Email,NCR notification,Service report incomplete; calibration or test evidence missing.
+COM-000365,S49,POL-003294,NCR-00090,2025-08-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000366,S27,POL-003070,NCR-00091,2025-08-19,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000367,S37,POL-003554,NCR-00092,2025-08-20,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000368,S30,POL-003504,NCR-00093,2025-08-20,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000369,S30,POL-003504,NCR-00093,2025-08-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000370,S45,POL-003428,,2025-08-22,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000371,S27,POL-003070,NCR-00091,2025-08-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000372,S27,POL-003070,NCR-00091,2025-08-22,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000373,S40,POL-003369,,2025-08-23,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000374,S37,POL-003554,NCR-00092,2025-08-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000375,S44,POL-003561,NCR-00094,2025-08-25,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000376,S44,POL-003561,NCR-00094,2025-08-25,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000377,S38,POL-003587,NCR-00095,2025-08-26,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000378,S49,POL-003294,NCR-00090,2025-08-27,Inbound,Email,Supplier response,Technician did not upload evidence. Action: Job cannot close without attachments.
+COM-000379,S30,POL-003504,NCR-00093,2025-08-27,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000380,S38,POL-003587,NCR-00095,2025-08-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000381,S33,POL-003551,,2025-08-29,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000382,S26,POL-003571,NCR-00097,2025-08-29,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000383,S01,POL-003144,,2025-08-30,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000384,S37,POL-003554,NCR-00092,2025-08-30,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000385,S27,POL-003576,NCR-00096,2025-08-30,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000386,S27,POL-003573,NCR-00098,2025-08-30,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000387,S40,POL-003421,,2025-08-31,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000388,S38,POL-003587,NCR-00095,2025-08-31,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000389,S27,POL-003573,NCR-00098,2025-08-31,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000390,S41,POL-003373,,2025-09-01,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000391,S27,POL-003576,NCR-00096,2025-09-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000392,S26,POL-003571,NCR-00097,2025-09-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000393,S26,POL-003571,NCR-00097,2025-09-02,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000394,S27,POL-003667,NCR-00099,2025-09-02,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000395,S27,POL-003667,NCR-00099,2025-09-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000396,S24,POL-003620,NCR-00102,2025-09-03,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000397,S38,POL-003645,,2025-09-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000398,S27,POL-003573,NCR-00098,2025-09-04,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000399,S36,POL-003681,NCR-00100,2025-09-04,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000400,S36,POL-003681,NCR-00100,2025-09-05,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000401,S24,POL-003620,NCR-00102,2025-09-05,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000402,S24,POL-003620,NCR-00102,2025-09-05,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000403,S34,POL-003552,,2025-09-06,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000404,S44,POL-003561,NCR-00094,2025-09-06,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000405,S27,POL-003576,NCR-00096,2025-09-06,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000406,S27,POL-003667,NCR-00099,2025-09-06,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000407,S07,POL-003693,NCR-00103,2025-09-09,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000408,S08,POL-003568,NCR-00101,2025-09-10,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000409,S08,POL-003568,NCR-00101,2025-09-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000410,S07,POL-003693,NCR-00103,2025-09-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000411,S07,POL-003693,NCR-00103,2025-09-11,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000412,S36,POL-003681,NCR-00100,2025-09-15,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000413,S08,POL-003568,NCR-00101,2025-09-15,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000414,S33,POL-003725,NCR-00104,2025-09-17,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000415,S01,POL-003384,,2025-09-18,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000416,S33,POL-003725,NCR-00104,2025-09-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000417,S33,POL-003725,NCR-00104,2025-09-18,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000418,S38,POL-003771,NCR-00106,2025-09-18,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000419,S41,POL-003423,,2025-09-19,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000420,S32,POL-003859,NCR-00105,2025-09-19,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000421,S38,POL-003771,NCR-00106,2025-09-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000422,S32,POL-003859,NCR-00105,2025-09-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000423,S32,POL-003859,NCR-00105,2025-09-21,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000424,S38,POL-003771,NCR-00106,2025-09-21,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000425,S39,POL-003733,,2025-09-23,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000426,S43,POL-003736,,2025-09-23,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000427,S01,POL-003442,,2025-09-24,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000428,S27,POL-003886,NCR-00108,2025-09-25,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000429,S27,POL-003886,NCR-00108,2025-09-25,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000430,S07,POL-003912,NCR-00107,2025-09-26,Outbound,Email,NCR notification,Neck finish dimension out of tolerance; capping failures likely.
+COM-000431,S07,POL-003912,NCR-00107,2025-09-26,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000432,S07,POL-003912,NCR-00107,2025-09-27,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000433,S01,POL-003521,,2025-09-29,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000434,S39,POL-003733,NCR-00110,2025-09-29,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000435,S45,POL-003872,,2025-10-01,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000436,S32,POL-004048,NCR-00109,2025-10-01,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000437,S32,POL-004048,NCR-00109,2025-10-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000438,S39,POL-003733,NCR-00110,2025-10-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000439,S39,POL-003733,NCR-00110,2025-10-02,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000440,S29,POL-003716,,2025-10-04,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000441,S22,POL-003756,,2025-10-04,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000442,S45,POL-003871,,2025-10-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000443,S31,POL-004141,NCR-00111,2025-10-05,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000444,S31,POL-004141,NCR-00111,2025-10-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000445,S27,POL-003886,NCR-00108,2025-10-07,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000446,S32,POL-004048,NCR-00109,2025-10-08,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000447,S32,POL-004194,NCR-00112,2025-10-09,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000448,S32,POL-004194,NCR-00112,2025-10-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000449,S02,POL-003745,,2025-10-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000450,S19,POL-003834,,2025-10-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000451,S45,POL-003959,,2025-10-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000452,S31,POL-004141,NCR-00111,2025-10-13,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000453,S43,POL-004003,NCR-00114,2025-10-15,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000454,S21,POL-004128,,2025-10-16,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000455,S29,POL-004230,NCR-00113,2025-10-16,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000456,S43,POL-004003,NCR-00114,2025-10-16,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000457,S01,POL-003751,,2025-10-18,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000458,S41,POL-003773,,2025-10-18,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000459,S29,POL-004230,NCR-00113,2025-10-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000460,S32,POL-004194,NCR-00112,2025-10-20,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000461,S29,POL-004230,NCR-00113,2025-10-20,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000462,S45,POL-004109,,2025-10-21,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000463,S08,POL-004259,,2025-10-21,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000464,S43,POL-004003,NCR-00114,2025-10-22,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000465,S24,POL-004401,NCR-00115,2025-10-22,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000466,S24,POL-004401,NCR-00115,2025-10-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000467,S21,POL-004223,,2025-10-23,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000468,S01,POL-003829,,2025-10-24,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000469,S41,POL-003869,,2025-10-24,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000470,S45,POL-004210,,2025-10-25,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000471,S41,POL-004106,,2025-10-28,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000472,S07,POL-004355,NCR-00116,2025-10-28,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000473,S07,POL-004355,NCR-00116,2025-10-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000474,S24,POL-004401,NCR-00115,2025-10-31,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000475,S07,POL-004355,NCR-00116,2025-10-31,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000476,S45,POL-004210,NCR-00117,2025-11-02,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000477,S45,POL-004210,NCR-00117,2025-11-04,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000478,S45,POL-004210,NCR-00117,2025-11-05,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000479,S30,POL-004558,NCR-00118,2025-11-05,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000480,S30,POL-004558,NCR-00118,2025-11-07,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000481,S41,POL-004296,,2025-11-09,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000482,S35,POL-004435,,2025-11-10,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000483,S30,POL-004558,NCR-00118,2025-11-11,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000484,S45,POL-004504,,2025-11-15,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000485,S38,POL-004681,NCR-00119,2025-11-15,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000486,S35,POL-004717,NCR-00120,2025-11-15,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000487,S01,POL-004167,,2025-11-16,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000488,S38,POL-004681,NCR-00119,2025-11-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000489,S35,POL-004717,NCR-00120,2025-11-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000490,S45,POL-004501,,2025-11-18,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000491,S38,POL-004680,NCR-00121,2025-11-18,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000492,S22,POL-004743,NCR-00122,2025-11-18,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000493,S35,POL-004717,NCR-00120,2025-11-19,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000494,S22,POL-004743,NCR-00122,2025-11-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000495,S27,POL-004423,NCR-00123,2025-11-19,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000496,S29,POL-004705,NCR-00124,2025-11-19,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000497,S29,POL-004705,NCR-00124,2025-11-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000498,S38,POL-004680,NCR-00121,2025-11-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000499,S22,POL-004743,NCR-00122,2025-11-21,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000500,S29,POL-004705,NCR-00124,2025-11-21,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000501,S38,POL-004681,NCR-00119,2025-11-22,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000502,S27,POL-004423,NCR-00123,2025-11-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000503,S27,POL-004423,NCR-00123,2025-11-22,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000504,S45,POL-004600,,2025-11-23,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000505,S03,POL-004316,NCR-00125,2025-11-24,Outbound,Email,NCR notification,Certificate of analysis does not match batch label.
+COM-000506,S39,POL-004593,,2025-11-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000507,S03,POL-004316,NCR-00125,2025-11-25,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000508,S33,POL-004768,NCR-00126,2025-11-26,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000509,S33,POL-004768,NCR-00126,2025-11-26,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000510,S53,POL-004865,NCR-00127,2025-11-27,Outbound,Email,NCR notification,Service report incomplete; calibration or test evidence missing.
+COM-000511,S38,POL-004680,NCR-00121,2025-11-28,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000512,S53,POL-004865,NCR-00127,2025-11-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000513,S03,POL-004316,NCR-00125,2025-11-30,Inbound,Email,Supplier response,Documentation clerk attached the previous batch certificate. Action: Electronic COA linked to batch number.
+COM-000514,S43,POL-004544,NCR-00128,2025-11-30,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000515,S20,POL-004362,,2025-12-01,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000516,S53,POL-004865,NCR-00127,2025-12-01,Inbound,Email,Supplier response,Technician did not upload evidence. Action: Job cannot close without attachments.
+COM-000517,S43,POL-004544,NCR-00128,2025-12-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000518,S38,POL-004854,NCR-00129,2025-12-01,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000519,S38,POL-004854,NCR-00129,2025-12-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000520,S22,POL-004928,NCR-00130,2025-12-03,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000521,S22,POL-004928,NCR-00130,2025-12-04,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000522,S33,POL-004768,NCR-00126,2025-12-05,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000523,S22,POL-004928,NCR-00130,2025-12-06,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000524,S38,POL-004855,NCR-00131,2025-12-06,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000525,S38,POL-004855,NCR-00131,2025-12-07,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000526,S38,POL-004854,NCR-00129,2025-12-08,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000527,S39,POL-004777,,2025-12-09,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000528,S43,POL-004544,NCR-00128,2025-12-09,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000529,S35,POL-004993,NCR-00132,2025-12-09,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000530,S35,POL-004993,NCR-00132,2025-12-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000531,S35,POL-004993,NCR-00132,2025-12-10,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000532,S43,POL-004817,NCR-00133,2025-12-10,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000533,S43,POL-004817,NCR-00133,2025-12-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000534,S32,POL-005041,NCR-00134,2025-12-11,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000535,S32,POL-005041,NCR-00134,2025-12-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000536,S41,POL-005004,NCR-00135,2025-12-12,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000537,S27,POL-004749,,2025-12-13,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000538,S41,POL-005004,NCR-00135,2025-12-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000539,S43,POL-004817,NCR-00133,2025-12-17,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000540,S32,POL-005041,NCR-00134,2025-12-17,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000541,S19,POL-004792,,2025-12-18,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000542,S41,POL-004815,,2025-12-19,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000543,S38,POL-004855,NCR-00131,2025-12-20,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000544,S24,POL-004525,NCR-00136,2025-12-20,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000545,S24,POL-004420,,2025-12-21,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000546,S45,POL-004912,,2025-12-21,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000547,S24,POL-004525,NCR-00136,2025-12-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000548,S22,POL-005077,NCR-00137,2025-12-21,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000549,S31,POL-005153,NCR-00138,2025-12-21,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000550,S31,POL-005153,NCR-00138,2025-12-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000551,S41,POL-005004,NCR-00135,2025-12-22,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000552,S31,POL-005207,NCR-00140,2025-12-22,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000553,S31,POL-005207,NCR-00140,2025-12-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000554,S22,POL-005077,NCR-00137,2025-12-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000555,S22,POL-005077,NCR-00137,2025-12-23,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000556,S25,POL-005197,NCR-00139,2025-12-23,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000557,S25,POL-005197,NCR-00139,2025-12-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000558,S01,POL-004823,NCR-00141,2025-12-24,Outbound,Email,NCR notification,Certificate of analysis does not match batch label.
+COM-000559,S45,POL-005008,,2025-12-25,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000560,S31,POL-005207,NCR-00140,2025-12-25,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000561,S24,POL-004525,NCR-00136,2025-12-26,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000562,S01,POL-004823,NCR-00141,2025-12-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000563,S37,POL-005313,NCR-00142,2025-12-28,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000564,S37,POL-005313,NCR-00142,2025-12-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000565,S19,POL-004792,NCR-00143,2025-12-31,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000566,S25,POL-005197,NCR-00139,2026-01-01,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000567,S24,POL-004886,NCR-00144,2026-01-01,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000568,S31,POL-005153,NCR-00138,2026-01-02,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000569,S45,POL-005113,,2026-01-03,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000570,S01,POL-004823,NCR-00141,2026-01-03,Inbound,Email,Supplier response,Documentation clerk attached the previous batch certificate. Action: Electronic COA linked to batch number.
+COM-000571,S19,POL-004792,NCR-00143,2026-01-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000572,S24,POL-004886,NCR-00144,2026-01-03,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000573,S24,POL-004886,NCR-00144,2026-01-03,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000574,S19,POL-004792,NCR-00143,2026-01-04,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000575,S38,POL-005378,NCR-00145,2026-01-04,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000576,S39,POL-004856,,2026-01-05,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000577,S37,POL-005313,NCR-00142,2026-01-05,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000578,S38,POL-005380,NCR-00146,2026-01-05,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000579,S45,POL-005176,,2026-01-06,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000580,S38,POL-005378,NCR-00145,2026-01-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000581,S38,POL-005380,NCR-00146,2026-01-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000582,S30,POL-005506,NCR-00147,2026-01-08,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000583,S38,POL-005378,NCR-00145,2026-01-09,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000584,S30,POL-005506,NCR-00147,2026-01-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000585,S27,POL-005136,,2026-01-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000586,S42,POL-005227,,2026-01-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000587,S21,POL-005342,,2026-01-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000588,S38,POL-005380,NCR-00146,2026-01-12,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000589,S45,POL-005391,NCR-00148,2026-01-12,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000590,S45,POL-005391,NCR-00148,2026-01-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000591,S20,POL-004924,,2026-01-13,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000592,S29,POL-005470,,2026-01-14,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000593,S30,POL-005506,NCR-00147,2026-01-14,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000594,S33,POL-005421,NCR-00151,2026-01-14,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000595,S31,POL-005574,NCR-00150,2026-01-15,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000596,S33,POL-005421,NCR-00151,2026-01-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000597,S45,POL-005391,NCR-00148,2026-01-16,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000598,S08,POL-005334,NCR-00149,2026-01-16,Outbound,Email,NCR notification,Print registration and shade variation against approved artwork.
+COM-000599,S01,POL-004980,,2026-01-17,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000600,S41,POL-005225,,2026-01-17,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000601,S31,POL-005574,NCR-00150,2026-01-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000602,S33,POL-005421,NCR-00151,2026-01-17,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000603,S08,POL-005334,NCR-00149,2026-01-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000604,S08,POL-005334,NCR-00149,2026-01-18,Inbound,Email,Supplier response,Ink viscosity not controlled during run. Action: Approved shade card at line; hourly checks.
+COM-000605,S31,POL-005574,NCR-00150,2026-01-19,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000606,S45,POL-005599,,2026-01-20,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000607,S39,POL-005171,,2026-01-21,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000608,S06,POL-005184,NCR-00152,2026-01-21,Outbound,Email,NCR notification,Assay result outside specification limit on incoming test.
+COM-000609,S36,POL-005587,NCR-00153,2026-01-21,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000610,S06,POL-005184,NCR-00152,2026-01-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000611,S06,POL-005184,NCR-00152,2026-01-22,Inbound,Email,Supplier response,Retest of retained sample confirms deviation in one blending batch. Action: Add in-process assay check before release; replace batch.
+COM-000612,S36,POL-005587,NCR-00153,2026-01-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000613,S45,POL-005438,,2026-01-24,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000614,S19,POL-005543,,2026-01-26,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000615,S27,POL-005467,,2026-01-27,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000616,S36,POL-005587,NCR-00153,2026-01-27,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000617,S23,POL-005723,NCR-00154,2026-01-27,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000618,S23,POL-005723,NCR-00154,2026-01-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000619,S41,POL-005435,,2026-01-30,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000620,S23,POL-005723,NCR-00154,2026-01-31,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000621,S45,POL-005534,,2026-02-01,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000622,S29,POL-005790,NCR-00155,2026-02-01,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000623,S29,POL-005790,NCR-00155,2026-02-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000624,S39,POL-005592,,2026-02-05,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000625,S53,POL-005924,NCR-00156,2026-02-06,Outbound,Email,NCR notification,Service report incomplete; calibration or test evidence missing.
+COM-000626,S53,POL-005924,NCR-00156,2026-02-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000627,S31,POL-005796,NCR-00157,2026-02-09,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000628,S45,POL-005700,,2026-02-10,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000629,S45,POL-005922,,2026-02-10,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000630,S23,POL-005831,NCR-00158,2026-02-10,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000631,S23,POL-005831,NCR-00158,2026-02-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000632,S45,POL-005752,,2026-02-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000633,S21,POL-005828,,2026-02-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000634,S29,POL-005790,NCR-00155,2026-02-11,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000635,S53,POL-005924,NCR-00156,2026-02-11,Inbound,Email,Supplier response,Technician did not upload evidence. Action: Job cannot close without attachments.
+COM-000636,S31,POL-005796,NCR-00157,2026-02-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000637,S31,POL-005796,NCR-00157,2026-02-12,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000638,S03,POL-005399,,2026-02-13,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000639,S29,POL-006002,NCR-00159,2026-02-13,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000640,S29,POL-006002,NCR-00159,2026-02-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000641,S36,POL-006017,NCR-00160,2026-02-13,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000642,S31,POL-006064,NCR-00162,2026-02-14,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000643,S31,POL-006064,NCR-00162,2026-02-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000644,S41,POL-005697,,2026-02-15,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000645,S37,POL-006020,NCR-00161,2026-02-15,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000646,S29,POL-006057,NCR-00163,2026-02-15,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000647,S36,POL-006017,NCR-00160,2026-02-16,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000648,S37,POL-006020,NCR-00161,2026-02-16,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000649,S06,POL-005613,,2026-02-17,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000650,S29,POL-006057,NCR-00163,2026-02-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000651,S29,POL-006002,NCR-00159,2026-02-18,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000652,S29,POL-006057,NCR-00163,2026-02-18,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000653,S37,POL-006020,NCR-00161,2026-02-19,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000654,S31,POL-006064,NCR-00162,2026-02-19,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000655,S23,POL-005831,NCR-00158,2026-02-20,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000656,S21,POL-005659,,2026-02-21,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000657,S36,POL-006017,NCR-00160,2026-02-23,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000658,S21,POL-006046,,2026-02-26,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000659,S21,POL-005772,NCR-00164,2026-02-26,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000660,S21,POL-005772,NCR-00164,2026-02-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000661,S41,POL-005695,,2026-03-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000662,S21,POL-005772,NCR-00164,2026-03-04,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000663,S38,POL-006370,NCR-00165,2026-03-04,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000664,S38,POL-006370,NCR-00165,2026-03-05,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000665,S45,POL-006158,,2026-03-06,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000666,S27,POL-005996,,2026-03-08,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000667,S39,POL-006023,,2026-03-08,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000668,S21,POL-006483,NCR-00166,2026-03-09,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000669,S21,POL-006483,NCR-00166,2026-03-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000670,S21,POL-006483,NCR-00166,2026-03-11,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000671,S38,POL-006370,NCR-00165,2026-03-12,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000672,S26,POL-006347,NCR-00167,2026-03-12,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000673,S26,POL-006347,NCR-00167,2026-03-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000674,S31,POL-006451,NCR-00168,2026-03-14,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000675,S31,POL-006515,NCR-00169,2026-03-16,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000676,S43,POL-006154,,2026-03-17,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000677,S31,POL-006451,NCR-00168,2026-03-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000678,S31,POL-006515,NCR-00169,2026-03-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000679,S08,POL-006430,NCR-00170,2026-03-18,Outbound,Email,NCR notification,Print registration and shade variation against approved artwork.
+COM-000680,S26,POL-006347,NCR-00167,2026-03-19,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000681,S08,POL-006430,NCR-00170,2026-03-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000682,S08,POL-006430,NCR-00170,2026-03-19,Inbound,Email,Supplier response,Ink viscosity not controlled during run. Action: Approved shade card at line; hourly checks.
+COM-000683,S21,POL-006432,,2026-03-20,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000684,S31,POL-006451,NCR-00168,2026-03-20,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000685,S31,POL-006515,NCR-00169,2026-03-21,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000686,S11,POL-006041,,2026-03-22,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000687,S39,POL-006256,,2026-03-22,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000688,S38,POL-006577,NCR-00171,2026-03-22,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000689,S38,POL-006577,NCR-00171,2026-03-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000690,S38,POL-006577,NCR-00171,2026-03-23,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000691,S19,POL-006216,,2026-03-24,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000692,S35,POL-006624,NCR-00172,2026-03-24,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000693,S35,POL-006624,NCR-00172,2026-03-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000694,S22,POL-006114,,2026-03-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000695,S22,POL-006337,,2026-03-27,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000696,S43,POL-006422,,2026-04-02,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000697,S23,POL-006794,NCR-00173,2026-04-04,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000698,S37,POL-006764,NCR-00175,2026-04-05,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000699,S35,POL-006624,NCR-00172,2026-04-06,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000700,S23,POL-006794,NCR-00173,2026-04-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000701,S37,POL-006764,NCR-00175,2026-04-06,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000702,S37,POL-006764,NCR-00175,2026-04-07,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000703,S28,POL-006509,NCR-00176,2026-04-07,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000704,S40,POL-006636,,2026-04-08,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000705,S23,POL-006794,NCR-00173,2026-04-08,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000706,S07,POL-006748,NCR-00174,2026-04-08,Outbound,Email,NCR notification,Print registration and shade variation against approved artwork.
+COM-000707,S25,POL-006839,NCR-00177,2026-04-08,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000708,S07,POL-006748,NCR-00174,2026-04-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000709,S28,POL-006509,NCR-00176,2026-04-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000710,S33,POL-006827,NCR-00180,2026-04-09,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000711,S33,POL-006827,NCR-00180,2026-04-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000712,S40,POL-006688,,2026-04-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000713,S21,POL-006749,,2026-04-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000714,S25,POL-006839,NCR-00177,2026-04-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000715,S30,POL-006802,NCR-00179,2026-04-11,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000716,S30,POL-006802,NCR-00179,2026-04-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000717,S28,POL-006509,NCR-00176,2026-04-12,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000718,S27,POL-006798,NCR-00178,2026-04-12,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000719,S07,POL-006748,NCR-00174,2026-04-13,Inbound,Email,Supplier response,Ink viscosity not controlled during run. Action: Approved shade card at line; hourly checks.
+COM-000720,S43,POL-006584,,2026-04-14,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000721,S27,POL-006798,NCR-00178,2026-04-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000722,S23,POL-006937,NCR-00181,2026-04-15,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000723,S21,POL-006498,,2026-04-16,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000724,S31,POL-006726,,2026-04-16,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000725,S25,POL-006839,NCR-00177,2026-04-16,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000726,S30,POL-006802,NCR-00179,2026-04-18,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000727,S23,POL-006937,NCR-00181,2026-04-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000728,S38,POL-006909,NCR-00182,2026-04-20,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000729,S38,POL-006909,NCR-00182,2026-04-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000730,S23,POL-006937,NCR-00181,2026-04-21,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000731,S33,POL-006827,NCR-00180,2026-04-22,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000732,S27,POL-006798,NCR-00178,2026-04-25,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000733,S38,POL-006909,NCR-00182,2026-04-26,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000734,S22,POL-006889,NCR-00183,2026-04-26,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000735,S22,POL-006889,NCR-00183,2026-04-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000736,S30,POL-007137,NCR-00184,2026-04-28,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000737,S33,POL-007046,,2026-04-29,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000738,S22,POL-006889,NCR-00183,2026-04-30,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000739,S30,POL-007137,NCR-00184,2026-04-30,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000740,S33,POL-007044,,2026-05-01,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000741,S30,POL-007137,NCR-00184,2026-05-02,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000742,S43,POL-006870,,2026-05-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000743,S32,POL-007226,NCR-00185,2026-05-04,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000744,S33,POL-007099,NCR-00186,2026-05-04,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000745,S02,POL-006743,,2026-05-05,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000746,S33,POL-007099,NCR-00186,2026-05-05,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000747,S32,POL-007226,NCR-00185,2026-05-07,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000748,S32,POL-007226,NCR-00185,2026-05-07,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000749,S33,POL-007232,NCR-00187,2026-05-07,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000750,S33,POL-007232,NCR-00187,2026-05-08,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000751,S33,POL-007099,NCR-00186,2026-05-09,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000752,S41,POL-006771,,2026-05-11,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000753,S11,POL-006787,,2026-05-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000754,S35,POL-007101,,2026-05-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000755,S38,POL-007236,NCR-00188,2026-05-11,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000756,S38,POL-007236,NCR-00188,2026-05-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000757,S24,POL-007028,NCR-00190,2026-05-13,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000758,S40,POL-007053,,2026-05-14,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000759,S33,POL-007232,NCR-00187,2026-05-14,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000760,S21,POL-007296,NCR-00189,2026-05-14,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000761,S24,POL-007028,NCR-00190,2026-05-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000762,S38,POL-007236,NCR-00188,2026-05-16,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000763,S21,POL-007296,NCR-00189,2026-05-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000764,S06,POL-006973,,2026-05-19,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000765,S39,POL-007150,,2026-05-20,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000766,S42,POL-007153,,2026-05-20,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000767,S24,POL-007028,NCR-00190,2026-05-21,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000768,S03,POL-006882,NCR-00191,2026-05-21,Outbound,Email,NCR notification,Assay result outside specification limit on incoming test.
+COM-000769,S37,POL-007396,NCR-00192,2026-05-21,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000770,S03,POL-006882,NCR-00191,2026-05-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000771,S37,POL-007396,NCR-00192,2026-05-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000772,S21,POL-007296,NCR-00189,2026-05-25,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000773,S03,POL-006882,NCR-00191,2026-05-25,Inbound,Email,Supplier response,Retest of retained sample confirms deviation in one blending batch. Action: Add in-process assay check before release; replace batch.
+COM-000774,S37,POL-007396,NCR-00192,2026-05-28,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000775,S49,POL-007417,NCR-00193,2026-05-28,Outbound,Email,NCR notification,Fault recurred within one week; job needs to be redone.
+COM-000776,S49,POL-007417,NCR-00193,2026-05-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000777,S28,POL-007217,NCR-00194,2026-05-30,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000778,S28,POL-007217,NCR-00194,2026-05-31,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000779,S49,POL-007417,NCR-00193,2026-06-03,Inbound,Email,Supplier response,Root cause not isolated on first visit. Action: Senior technician sign-off and repeat check.
+COM-000780,S28,POL-007217,NCR-00194,2026-06-03,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000781,S01,POL-007071,,2026-06-06,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000782,S40,POL-007406,,2026-06-07,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000783,S22,POL-007554,NCR-00195,2026-06-08,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000784,S50,POL-007537,,2026-06-09,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000785,S22,POL-007554,NCR-00195,2026-06-09,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000786,S33,POL-007575,NCR-00196,2026-06-10,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000787,S33,POL-007575,NCR-00196,2026-06-10,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000788,S22,POL-007554,NCR-00195,2026-06-11,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000789,S21,POL-007551,,2026-06-13,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000790,S33,POL-007575,NCR-00196,2026-06-14,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000791,S40,POL-007585,NCR-00198,2026-06-17,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000792,S31,POL-007685,NCR-00197,2026-06-18,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000793,S40,POL-007585,NCR-00198,2026-06-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000794,S40,POL-007585,NCR-00198,2026-06-19,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000795,S38,POL-007739,NCR-00199,2026-06-19,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000796,S26,POL-007678,NCR-00200,2026-06-19,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000797,S26,POL-007678,NCR-00200,2026-06-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000798,S31,POL-007685,NCR-00197,2026-06-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000799,S03,POL-007285,,2026-06-22,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000800,S38,POL-007739,NCR-00199,2026-06-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000801,S40,POL-007624,,2026-06-23,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000802,S47,POL-007748,NCR-00201,2026-06-24,Outbound,Email,NCR notification,Fault recurred within one week; job needs to be redone.
+COM-000803,S31,POL-007685,NCR-00197,2026-06-25,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000804,S47,POL-007748,NCR-00201,2026-06-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000805,S09,POL-007169,,2026-06-28,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000806,S26,POL-007678,NCR-00200,2026-06-29,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000807,S03,POL-007361,,2026-06-30,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000808,S38,POL-007739,NCR-00199,2026-07-03,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000809,S47,POL-007748,NCR-00201,2026-07-03,Inbound,Email,Supplier response,Root cause not isolated on first visit. Action: Senior technician sign-off and repeat check.
+COM-000810,S38,POL-007797,,2026-07-05,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000811,S19,POL-007964,,2026-07-10,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000812,S24,POL-007640,,2026-07-11,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000813,S45,POL-007845,,2026-07-12,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000814,S21,POL-008010,,2026-07-12,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000815,S27,POL-007723,,2026-07-13,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000816,S20,POL-007547,,2026-07-14,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000817,S44,POL-007945,NCR-00202,2026-07-15,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000818,S01,POL-007601,,2026-07-16,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000819,S39,POL-007884,,2026-07-18,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000820,S44,POL-007945,NCR-00202,2026-07-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000821,S44,POL-007945,NCR-00202,2026-07-19,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000822,S35,POL-008154,NCR-00205,2026-07-19,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000823,S37,POL-007882,NCR-00203,2026-07-20,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000824,S44,POL-008120,NCR-00206,2026-07-20,Outbound,Email,NCR notification,Bottle seal broken on arrival.
+COM-000825,S44,POL-008120,NCR-00206,2026-07-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000826,S45,POL-007845,NCR-00204,2026-07-21,Outbound,Email,NCR notification,Remaining shelf life below agreed minimum.
+COM-000827,S45,POL-007845,NCR-00204,2026-07-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000828,S44,POL-008120,NCR-00206,2026-07-21,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000829,S03,POL-007665,,2026-07-22,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000830,S37,POL-007882,NCR-00203,2026-07-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000831,S35,POL-008154,NCR-00205,2026-07-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000832,S29,POL-007781,NCR-00207,2026-07-22,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000833,S21,POL-008058,NCR-00208,2026-07-22,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000834,S40,POL-007941,,2026-07-23,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000835,S37,POL-007882,NCR-00203,2026-07-23,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000836,S21,POL-008058,NCR-00208,2026-07-23,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000837,S21,POL-008058,NCR-00208,2026-07-23,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000838,S45,POL-007845,NCR-00204,2026-07-24,Inbound,Email,Supplier response,Old stock allocated first. Action: Minimum 70% shelf life rule at dispatch.
+COM-000839,S29,POL-007781,NCR-00207,2026-07-24,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000840,S29,POL-007781,NCR-00207,2026-07-24,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000841,S35,POL-008151,NCR-00210,2026-07-25,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000842,S35,POL-008151,NCR-00210,2026-07-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000843,S03,POL-007594,NCR-00209,2026-07-28,Outbound,Email,NCR notification,Assay result outside specification limit on incoming test.
+COM-000844,S03,POL-007594,NCR-00209,2026-07-28,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000845,S35,POL-008154,NCR-00205,2026-08-01,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000846,S01,POL-007758,NCR-00211,2026-08-02,Outbound,Email,NCR notification,Assay result outside specification limit on incoming test.
+COM-000847,S02,POL-007898,,2026-08-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000848,S35,POL-008151,NCR-00210,2026-08-04,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000849,S01,POL-007758,NCR-00211,2026-08-05,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000850,S20,POL-008056,,2026-08-06,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000851,S45,POL-008220,,2026-08-07,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000852,S21,POL-008275,,2026-08-08,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000853,S03,POL-007594,NCR-00209,2026-08-09,Inbound,Email,Supplier response,Retest of retained sample confirms deviation in one blending batch. Action: Add in-process assay check before release; replace batch.
+COM-000854,S01,POL-007904,,2026-08-10,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000855,S21,POL-008228,,2026-08-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000856,S01,POL-007758,NCR-00211,2026-08-11,Inbound,Email,Supplier response,Retest of retained sample confirms deviation in one blending batch. Action: Add in-process assay check before release; replace batch.
+COM-000857,S27,POL-008321,NCR-00212,2026-08-11,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000858,S39,POL-008216,,2026-08-12,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000859,S27,POL-008321,NCR-00212,2026-08-13,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000860,S30,POL-008404,NCR-00213,2026-08-13,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000861,S30,POL-008404,NCR-00213,2026-08-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000862,S02,POL-008053,,2026-08-16,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000863,S27,POL-008321,NCR-00212,2026-08-16,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000864,S26,POL-008494,NCR-00214,2026-08-16,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000865,S26,POL-008494,NCR-00214,2026-08-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000866,S30,POL-008514,NCR-00215,2026-08-18,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000867,S28,POL-008453,NCR-00217,2026-08-19,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000868,S26,POL-008494,NCR-00214,2026-08-21,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000869,S30,POL-008514,NCR-00215,2026-08-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000870,S28,POL-008453,NCR-00217,2026-08-21,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000871,S03,POL-008079,,2026-08-22,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000872,S30,POL-008514,NCR-00215,2026-08-22,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000873,S28,POL-008453,NCR-00217,2026-08-22,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000874,S01,POL-007904,NCR-00216,2026-08-23,Outbound,Email,NCR notification,Loss on drying above limit; drum liner compromised.
+COM-000875,S30,POL-008404,NCR-00213,2026-08-26,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000876,S01,POL-007904,NCR-00216,2026-08-26,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000877,S53,POL-008613,NCR-00218,2026-08-26,Outbound,Email,NCR notification,Fault recurred within one week; job needs to be redone.
+COM-000878,S53,POL-008613,NCR-00218,2026-08-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000879,S20,POL-008133,,2026-08-30,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000880,S01,POL-007904,NCR-00216,2026-08-31,Inbound,Email,Supplier response,Liner supplier changed without notice. Action: Revert to approved liner and add desiccant; replace affected drums.
+COM-000881,S20,POL-008352,,2026-09-01,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000882,S53,POL-008613,NCR-00218,2026-09-02,Inbound,Email,Supplier response,Root cause not isolated on first visit. Action: Senior technician sign-off and repeat check.
+COM-000883,S33,POL-008648,NCR-00219,2026-09-02,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000884,S06,POL-008341,,2026-09-04,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000885,S33,POL-008648,NCR-00219,2026-09-04,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000886,S33,POL-008648,NCR-00219,2026-09-04,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000887,S19,POL-008682,,2026-09-05,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000888,S40,POL-008570,,2026-09-10,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000889,S36,POL-008790,NCR-00220,2026-09-11,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000890,S36,POL-008790,NCR-00220,2026-09-14,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000891,S48,POL-008857,NCR-00221,2026-09-14,Outbound,Email,NCR notification,Service report incomplete; calibration or test evidence missing.
+COM-000892,S36,POL-008790,NCR-00220,2026-09-16,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000893,S40,POL-008657,,2026-09-17,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000894,S48,POL-008857,NCR-00221,2026-09-17,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000895,S38,POL-008943,NCR-00223,2026-09-20,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000896,S38,POL-008943,NCR-00223,2026-09-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000897,S48,POL-008857,NCR-00221,2026-09-21,Inbound,Email,Supplier response,Technician did not upload evidence. Action: Job cannot close without attachments.
+COM-000898,S14,POL-008764,NCR-00222,2026-09-22,Outbound,Email,NCR notification,Particle size distribution outside agreed range.
+COM-000899,S14,POL-008764,NCR-00222,2026-09-22,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000900,S30,POL-009028,NCR-00224,2026-09-24,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000901,S19,POL-008623,,2026-09-25,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000902,S14,POL-008764,NCR-00222,2026-09-25,Inbound,Email,Supplier response,Mill screen worn beyond limit. Action: Replace screen and add sieve test per lot.
+COM-000903,S30,POL-009028,NCR-00224,2026-09-25,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000904,S21,POL-008906,NCR-00225,2026-09-28,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000905,S20,POL-008814,,2026-09-29,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000906,S30,POL-009028,NCR-00224,2026-09-30,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000907,S22,POL-009073,NCR-00226,2026-09-30,Outbound,Email,NCR notification,Part dimensions do not match drawing; will not fit assembly.
+COM-000908,S40,POL-008850,,2026-10-01,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000909,S38,POL-008943,NCR-00223,2026-10-01,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000910,S21,POL-008906,NCR-00225,2026-10-01,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000911,S21,POL-008906,NCR-00225,2026-10-01,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000912,S26,POL-009082,NCR-00227,2026-10-01,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000913,S22,POL-009073,NCR-00226,2026-10-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000914,S26,POL-009082,NCR-00227,2026-10-02,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000915,S09,POL-008534,NCR-00228,2026-10-04,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000916,S37,POL-008996,,2026-10-06,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000917,S09,POL-008534,NCR-00228,2026-10-07,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000918,S22,POL-009073,NCR-00226,2026-10-10,Inbound,Email,Supplier response,Mould or tool wear caused drift. Action: Tool refurbishment and first-article inspection.
+COM-000919,S21,POL-009114,,2026-10-11,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000920,S26,POL-009082,NCR-00227,2026-10-11,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000921,S26,POL-009080,NCR-00230,2026-10-11,Outbound,Email,NCR notification,Component failed bench test on receipt.
+COM-000922,S26,POL-009080,NCR-00230,2026-10-11,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000923,S02,POL-008762,,2026-10-12,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000924,S04,POL-009193,NCR-00229,2026-10-13,Outbound,Email,NCR notification,Particle size distribution outside agreed range.
+COM-000925,S04,POL-009193,NCR-00229,2026-10-15,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000926,S07,POL-009195,NCR-00231,2026-10-15,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000927,S01,POL-008766,,2026-10-16,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000928,S09,POL-008534,NCR-00228,2026-10-16,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000929,S04,POL-009193,NCR-00229,2026-10-16,Inbound,Email,Supplier response,Mill screen worn beyond limit. Action: Replace screen and add sieve test per lot.
+COM-000930,S07,POL-009195,NCR-00231,2026-10-18,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000931,S07,POL-009195,NCR-00231,2026-10-19,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000932,S01,POL-008864,,2026-10-22,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000933,S26,POL-009080,NCR-00230,2026-10-22,Inbound,Email,Supplier response,Component damaged during bench assembly. Action: Pre-dispatch functional test.
+COM-000934,S19,POL-009069,,2026-10-23,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000935,S07,POL-009352,NCR-00232,2026-10-25,Outbound,Email,NCR notification,Induction liner fails seal-integrity test.
+COM-000936,S07,POL-009352,NCR-00232,2026-10-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000937,S07,POL-009352,NCR-00232,2026-10-27,Inbound,Email,Supplier response,Liner lot from new sub-supplier. Action: Revert sub-supplier and test each lot.
+COM-000938,S46,POL-009456,NCR-00233,2026-10-27,Outbound,Email,NCR notification,Service report incomplete; calibration or test evidence missing.
+COM-000939,S46,POL-009456,NCR-00233,2026-10-27,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000940,S40,POL-009236,,2026-10-28,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000941,S41,POL-009002,,2026-10-31,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000942,S34,POL-009495,,2026-11-01,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000943,S40,POL-009342,,2026-11-05,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000944,S46,POL-009456,NCR-00233,2026-11-05,Inbound,Email,Supplier response,Technician did not upload evidence. Action: Job cannot close without attachments.
+COM-000945,S19,POL-009292,,2026-11-09,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000946,S27,POL-009558,NCR-00234,2026-11-10,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000947,S27,POL-009558,NCR-00234,2026-11-12,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000948,S45,POL-009519,,2026-11-14,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000949,S38,POL-009592,,2026-11-14,Outbound,Supplier portal,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000950,S27,POL-009558,NCR-00234,2026-11-14,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.
+COM-000951,S24,POL-009722,NCR-00235,2026-11-17,Outbound,Email,NCR notification,Wrong part number supplied.
+COM-000952,S40,POL-009511,,2026-11-18,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000953,S38,POL-009697,NCR-00236,2026-11-18,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000954,S24,POL-009722,NCR-00235,2026-11-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000955,S38,POL-009697,NCR-00236,2026-11-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000956,S38,POL-009748,NCR-00237,2026-11-19,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000957,S38,POL-009748,NCR-00237,2026-11-19,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000958,S33,POL-009740,NCR-00238,2026-11-20,Outbound,Email,NCR notification,Cartons crushed in transit; contents unusable.
+COM-000959,S33,POL-009740,NCR-00238,2026-11-20,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000960,S41,POL-009275,,2026-11-21,Outbound,Phone,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000961,S45,POL-009603,,2026-11-21,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000962,S38,POL-009748,NCR-00237,2026-11-22,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000963,S38,POL-009697,NCR-00236,2026-11-23,Inbound,Email,Supplier response,Substitute grade shipped without approval. Action: No substitution without written approval.
+COM-000964,S33,POL-009740,NCR-00238,2026-11-25,Inbound,Email,Supplier response,Poor stacking in transit. Action: Stronger outer cartons and stacking limit.
+COM-000965,S11,POL-009430,,2026-11-28,Outbound,Email,Delivery follow-up,Promised date passed; revised dispatch date requested.
+COM-000966,S38,POL-009785,NCR-00240,2026-11-29,Outbound,Email,NCR notification,Grade supplied differs from specification.
+COM-000967,S38,POL-009785,NCR-00240,2026-11-29,Inbound,Email,Acknowledgement,Supplier acknowledged the non-conformance.
+COM-000968,S24,POL-009722,NCR-00235,2026-11-30,Inbound,Email,Supplier response,Picking error at warehouse. Action: Barcode verification at dispatch.

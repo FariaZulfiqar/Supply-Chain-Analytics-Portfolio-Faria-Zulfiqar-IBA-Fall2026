@@ -1,134 +1,204 @@
 > **Illustrative model built from public information and synthetic data. Not company internal data.**
 
 # Validation report
-**72 of 72 executed tests passed** (code/s03_validate.py).
+120 tests run by `code/s03_validate.py`: **120 passed, 0 failed**.
 
-| group | test | result | detail |
+## Primary key
+| Test | Failures | Result | Detail |
 |---|---|---|---|
-| Volume | At least 15,000 shipment transactions | PASS | 18828 |
-| Volume | At least 24 months of zone demand | PASS | 36 |
-| Volume | 8-15 demand zones and 3-6 candidate DC sites | PASS | 13 zones, 6 DC sites |
-| Keys | nodes: primary key unique | PASS | ['node_id'] |
-| Keys | lanes: primary key unique | PASS | ['lane_id'] |
-| Keys | freight_rates: primary key unique | PASS | ['lane_id'] |
-| Keys | shipments: primary key unique | PASS | ['shipment_id'] |
-| Keys | demand_monthly: primary key unique | PASS | ['month', 'zone_id', 'sku'] |
-| Keys | lanes.origin/destination exist in nodes | PASS |  |
-| Keys | shipments.lane_id exists in lanes | PASS |  |
-| Keys | every lane has exactly one rate | PASS |  |
-| Keys | demand zones exist in nodes | PASS |  |
-| Keys | no shipment uses an infeasible (rail) lane | PASS |  |
-| Keys | shipment lane endpoints match lane master | PASS |  |
-| Values | no negative quantities, freight or distance | PASS |  |
-| Values | shipped <= ordered and damaged <= shipped | PASS |  |
-| Values | fulfilled <= unconstrained demand | PASS |  |
-| Values | single SKU, UOM = pack, BOM version 1.0 | PASS |  |
-| Values | BOM version equals Assignment-1 approved BOM header | PASS | BOM-SBZ30-1.0 |
-| Dates | dispatch <= promised and dispatch < delivered | PASS |  |
-| Dates | all dispatches inside the 24-month window | PASS |  |
-| Missing | delivery date blank only for deliberately open (In transit) rows | PASS | 27 open rows preserved |
-| Missing | no blanks in mandatory shipment fields | PASS |  |
-| Reconciliation | zone demand adds back to Assignment-1 daily demand (every pool-month) | PASS | max abs diff 0.0 |
-| Reconciliation | seasonality index averages 1.0 in every zone-year | PASS | range 1.000000-1.000000 |
-| Reconciliation | secondary shipments = fulfilled demand (every zone-month) | PASS | 1253325 |
-| Reconciliation | primary into each DC = secondary out of it (24 months) | PASS |  |
-| Reconciliation | fact table totals = shipment totals (no join inflation) | PASS |  |
-| Reconciliation | shipments x lanes x rates join keeps row count and quantity | PASS |  |
-| Reconciliation | freight = base + fuel adjustment + minimum top-up on every row | PASS |  |
-| Reconciliation | freight bridge model -> shipment ledger closes | PASS | unexplained PKR 11.98 |
-| Reconciliation | ledger base freight = shipped quantity x lane rate | PASS |  |
-| Flow balance | As-is: DC inflow = outflow | PASS |  |
-| Flow balance | As-is: every zone receives its demand | PASS |  |
-| Constraints | As-is: DC peak-month throughput within capacity | PASS | max 62.5% |
-| Constraints | As-is: plant peak within capacity and annual minimum met | PASS |  |
-| Constraints | As-is: all volume inside service window | PASS |  |
-| Cost | As-is: components add to total landed cost | PASS |  |
-| Cost | As-is: flow-level freight = summary freight | PASS |  |
-| Flow balance | LP: re-allocate (same 4 DCs): DC inflow = outflow | PASS |  |
-| Flow balance | LP: re-allocate (same 4 DCs): every zone receives its demand | PASS |  |
-| Constraints | LP: re-allocate (same 4 DCs): DC peak-month throughput within capacity | PASS | max 62.5% |
-| Constraints | LP: re-allocate (same 4 DCs): plant peak within capacity and annual minimum met | PASS |  |
-| Constraints | LP: re-allocate (same 4 DCs): all volume inside service window | PASS |  |
-| Cost | LP: re-allocate (same 4 DCs): components add to total landed cost | PASS |  |
-| Cost | LP: re-allocate (same 4 DCs): flow-level freight = summary freight | PASS |  |
-| Flow balance | Recommended: Stage 1: DC inflow = outflow | PASS |  |
-| Flow balance | Recommended: Stage 1: every zone receives its demand | PASS |  |
-| Constraints | Recommended: Stage 1: DC peak-month throughput within capacity | PASS | max 62.5% |
-| Constraints | Recommended: Stage 1: plant peak within capacity and annual minimum met | PASS |  |
-| Constraints | Recommended: Stage 1: all volume inside service window | PASS |  |
-| Cost | Recommended: Stage 1: components add to total landed cost | PASS |  |
-| Cost | Recommended: Stage 1: flow-level freight = summary freight | PASS |  |
-| Flow balance | MILP optimum: DC inflow = outflow | PASS |  |
-| Flow balance | MILP optimum: every zone receives its demand | PASS |  |
-| Constraints | MILP optimum: DC peak-month throughput within capacity | PASS | max 83.7% |
-| Constraints | MILP optimum: plant peak within capacity and annual minimum met | PASS |  |
-| Constraints | MILP optimum: all volume inside service window | PASS |  |
-| Cost | MILP optimum: components add to total landed cost | PASS |  |
-| Cost | MILP optimum: flow-level freight = summary freight | PASS |  |
-| Optimiser | LP cost <= as-is cost on the same footprint | PASS |  |
-| Optimiser | MILP optimum <= every other plan | PASS |  |
-| Optimiser | MILP footprint equals exhaustive search of all DC subsets (exact safety stock) | PASS | ['DC-KHI', 'DC-ISB', 'DC-MUL'] |
-| Assignment-1 link | DC-KHI: network safety stock within 3% of Assignment-1 value | PASS | M3 2,985 vs A1 2,981 packs |
-| Assignment-1 link | DC-LHE: network safety stock within 3% of Assignment-1 value | PASS | M3 2,889 vs A1 2,837 packs |
-| Assignment-1 link | DC-ISB: network safety stock within 3% of Assignment-1 value | PASS | M3 1,527 vs A1 1,534 packs |
-| Assignment-1 link | DC-PEW: network safety stock within 3% of Assignment-1 value | PASS | M3 1,058 vs A1 1,066 packs |
-| Optimiser | Hand-enumerated 2-DC / 3-zone instance equals solver optimum | PASS | hand=4550 solver=4550.0 |
-| Reproducibility | shipments.csv: same seed gives identical file | PASS | 0956955a5b67247640a612e69c2c7085 |
-| Reproducibility | demand_monthly.csv: same seed gives identical file | PASS | 6823c62a3ccf51b1fe109ef568a0e36c |
-| Reproducibility | lanes_and_distances.csv: same seed gives identical file | PASS | 83a33888031cc82d9730bfa1cbe3f73f |
-| Reproducibility | freight_rates.csv: same seed gives identical file | PASS | 2e990dcd6f634ca4684cc7e1af4bf32c |
+| materials_machines: item_id unique and not null | 0 | PASS | 94 rows |
+| supplier_master: supplier_id unique and not null | 0 | PASS | 53 rows |
+| contracts_price_agreements: contract_id unique and not null | 0 | PASS | 100 rows |
+| pr_headers: pr_id unique and not null | 0 | PASS | 6194 rows |
+| pr_lines: pr_line_id unique and not null | 0 | PASS | 10260 rows |
+| pr_approvals: pr_approval_id unique and not null | 0 | PASS | 6600 rows |
+| rfq_events: rfq_id unique and not null | 0 | PASS | 331 rows |
+| supplier_bids: bid_id unique and not null | 0 | PASS | 827 rows |
+| bid_evaluations: evaluation_id unique and not null | 0 | PASS | 827 rows |
+| sourcing_awards: award_id unique and not null | 0 | PASS | 331 rows |
+| po_headers: po_id unique and not null | 0 | PASS | 5934 rows |
+| po_lines: po_line_id unique and not null | 0 | PASS | 10000 rows |
+| po_approval_history: po_approval_id unique and not null | 0 | PASS | 5934 rows |
+| shipments_asn: asn_id unique and not null | 0 | PASS | 9796 rows |
+| grn_headers: grn_id unique and not null | 0 | PASS | 8200 rows |
+| grn_lines: grn_line_id unique and not null | 0 | PASS | 10357 rows |
+| quality_inspections: inspection_id unique and not null | 0 | PASS | 10357 rows |
+| ncr_cases: ncr_id unique and not null | 0 | PASS | 240 rows |
+| supplier_communications: communication_id unique and not null | 0 | PASS | 968 rows |
+| invoice_headers: invoice_id unique and not null | 0 | PASS | 9822 rows |
+| invoice_lines: invoice_line_id unique and not null | 0 | PASS | 10293 rows |
+| three_way_match_exceptions: exception_id unique and not null | 0 | PASS | 962 rows |
+| credit_debit_notes: note_id unique and not null | 0 | PASS | 719 rows |
+| payment_headers: payment_id unique and not null | 0 | PASS | 3362 rows |
+| payment_allocations: allocation_id unique and not null | 0 | PASS | 9741 rows |
+| p2p_po_line_fact: po_line_id unique and not null | 0 | PASS | 10000 rows |
+| company_sites_departments: site_id+department_id unique and not null | 0 | PASS | 4 rows |
+| product_bom: component_id unique and not null | 0 | PASS | 12 rows |
 
-## Hand-checked small instance
-1 plant, 2 DCs (A, B), 3 zones with demand 100 / 200 / 150. Inbound cost A 2, B 5; handling 1; outbound A (3, 6, 9), B (8, 4, 2); fixed A 500, B 450. Each zone takes the cheaper open DC.
-
-| open_dcs | workings | variable_cost | fixed_cost | total |
-|---|---|---|---|---|
-| A | Z1: 100 x 6 via A; Z2: 200 x 9 via A; Z3: 150 x 12 via A | 4200 | 500 | 4700 |
-| B | Z1: 100 x 14 via B; Z2: 200 x 10 via B; Z3: 150 x 8 via B | 4600 | 450 | 5050 |
-| A+B | Z1: 100 x 6 via A; Z2: 200 x 9 via A; Z3: 150 x 8 via B | 3600 | 950 | 4550 |
-
-The minimum equals the solver result.
-
-## Freight cost reconciliation: model to shipment ledger (planning year)
-Secondary:
-| step | pkr |
-|---|---|
-| Model secondary freight, as-is (unconstrained demand, base fuel) | 1650105.34 |
-| less: demand not shipped under Assignment-1 current policy | -187125.31 |
-| plus: monthly fuel-index adjustment | 10286.86 |
-| plus: minimum-charge top-ups | 1053862.43 |
-| Bridge result | 2527129.33 |
-| Shipment ledger secondary freight, planning year | 2527141.31 |
-| Unexplained difference | 11.98 |
-
-Primary:
-| step | pkr |
-|---|---|
-| Model primary freight, as-is (planning-year demand, base rate) | 4685610.18 |
-| volume, plant mix and week-timing difference (ledger base - model) | -675220.09 |
-| plus: monthly fuel-index adjustment | 28524.09 |
-| plus: minimum-charge top-ups | 152563.91 |
-| Shipment ledger primary freight, planning year | 4191478.09 |
-
-Minimum charges are in the shipment ledger but not in the optimiser's linear rates. Their effect on each plan:
-
-| plan | min_charge_topup_pkr | saving_vs_asis_incl_topup_pkr | weekly_consolidation_topup_pkr_asis |
+## Foreign key
+| Test | Failures | Result | Detail |
 |---|---|---|---|
-| As-is | 1060110 | 0.0 | 96463.0 |
-| LP: re-allocate (same 4 DCs) | 1060110 | 1328.0 |  |
-| Recommended: Stage 1 | 982977 | 1106337.0 |  |
-| MILP optimum | 851493 | 1963467.0 |  |
+| pr_lines.pr_id -> pr_headers.pr_id | 0 | PASS | 10260 links checked |
+| pr_approvals.pr_id -> pr_headers.pr_id | 0 | PASS | 6600 links checked |
+| pr_lines.item_id -> materials_machines.item_id | 0 | PASS | 10260 links checked |
+| rfq_events.item_id -> materials_machines.item_id | 0 | PASS | 331 links checked |
+| supplier_bids.rfq_id -> rfq_events.rfq_id | 0 | PASS | 827 links checked |
+| supplier_bids.supplier_id -> supplier_master.supplier_id | 0 | PASS | 827 links checked |
+| bid_evaluations.bid_id -> supplier_bids.bid_id | 0 | PASS | 827 links checked |
+| sourcing_awards.bid_id -> supplier_bids.bid_id | 0 | PASS | 331 links checked |
+| contracts_price_agreements.award_id -> sourcing_awards.award_id | 0 | PASS | 100 links checked |
+| contracts_price_agreements.supplier_id -> supplier_master.supplier_id | 0 | PASS | 100 links checked |
+| po_headers.supplier_id -> supplier_master.supplier_id | 0 | PASS | 5934 links checked |
+| po_lines.po_id -> po_headers.po_id | 0 | PASS | 10000 links checked |
+| po_lines.pr_line_id -> pr_lines.pr_line_id | 0 | PASS | 10000 links checked |
+| po_lines.item_id -> materials_machines.item_id | 0 | PASS | 10000 links checked |
+| po_lines.contract_id -> contracts_price_agreements.contract_id | 0 | PASS | 5438 links checked |
+| po_lines.rfq_id -> rfq_events.rfq_id | 0 | PASS | 3211 links checked |
+| po_lines.award_id -> sourcing_awards.award_id | 0 | PASS | 3211 links checked |
+| po_approval_history.po_id -> po_headers.po_id | 0 | PASS | 5934 links checked |
+| shipments_asn.po_line_id -> po_lines.po_line_id | 0 | PASS | 9796 links checked |
+| grn_lines.grn_id -> grn_headers.grn_id | 0 | PASS | 10357 links checked |
+| grn_lines.po_line_id -> po_lines.po_line_id | 0 | PASS | 10357 links checked |
+| grn_lines.asn_id -> shipments_asn.asn_id | 0 | PASS | 9754 links checked |
+| quality_inspections.grn_line_id -> grn_lines.grn_line_id | 0 | PASS | 10357 links checked |
+| ncr_cases.inspection_id -> quality_inspections.inspection_id | 0 | PASS | 240 links checked |
+| supplier_communications.ncr_id -> ncr_cases.ncr_id | 0 | PASS | 716 links checked |
+| invoice_headers.po_id -> po_headers.po_id | 0 | PASS | 9822 links checked |
+| invoice_lines.invoice_id -> invoice_headers.invoice_id | 0 | PASS | 10293 links checked |
+| invoice_lines.po_line_id -> po_lines.po_line_id | 0 | PASS | 10293 links checked |
+| invoice_lines.grn_line_id -> grn_lines.grn_line_id | 0 | PASS | 10293 links checked |
+| three_way_match_exceptions.invoice_line_id -> invoice_lines.invoice_line_id | 0 | PASS | 962 links checked |
+| credit_debit_notes.exception_id -> three_way_match_exceptions.exception_id | 0 | PASS | 719 links checked |
+| payment_allocations.payment_id -> payment_headers.payment_id | 0 | PASS | 9741 links checked |
+| payment_allocations.invoice_id -> invoice_headers.invoice_id | 0 | PASS | 9741 links checked |
 
-## Infeasibility tests (reported as found)
-| test | solver_status | open_dcs |
+## Volume
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| Exactly 10,000 PO lines | 0 | PASS |  |
+| At least 130 distinct fields across the schema | 0 | PASS | 266 distinct field names |
+
+## Date order
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| PR date <= PR approval | 0 | PASS | 10000 rows |
+| PR approval <= PO creation | 0 | PASS | 10000 rows |
+| PO creation <= PO approval | 0 | PASS | 10000 rows |
+| PO approval <= PO issue | 0 | PASS | 10000 rows |
+| PO issue <= first receipt | 0 | PASS | 9802 rows |
+| PO issue <= promised date | 0 | PASS | 10000 rows |
+| Receipt <= inspection | 0 | PASS | 10336 rows |
+| NCR raised <= supplier informed | 0 | PASS | 239 rows |
+| Informed <= response | 0 | PASS | 238 rows |
+| Response <= resolution | 0 | PASS | 235 rows |
+| Receipt <= invoice | 0 | PASS | 10293 rows |
+| Invoice <= payment | 0 | PASS | 9741 rows |
+
+## Cut-off
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| No po_headers.po_issue_date after 2026-11-30 | 0 | PASS |  |
+| No grn_headers.grn_date after 2026-11-30 | 0 | PASS |  |
+| No quality_inspections.inspection_date after 2026-11-30 | 0 | PASS |  |
+| No invoice_headers.invoice_date after 2026-11-30 | 0 | PASS |  |
+| No payment_headers.payment_date after 2026-11-30 | 0 | PASS |  |
+| No ncr_cases.resolution_date after 2026-11-30 | 0 | PASS |  |
+| No supplier_communications.comm_date after 2026-11-30 | 0 | PASS |  |
+
+## Quantity
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| All quantities non-negative | 0 | PASS |  |
+| Accepted + rejected + pending = received | 0 | PASS |  |
+| Received <= ordered (no over-receipt) | 0 | PASS |  |
+| Billed <= received | 0 | PASS |  |
+| PO quantity equals linked PR quantity | 0 | PASS |  |
+
+## Units
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| PO unit of measure matches item master | 0 | PASS |  |
+| BOM version and component recorded on every PO line | 0 | PASS |  |
+
+## Money
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| unit_price_PKR = currency price x FX (within PKR 0.01) | 0 | PASS |  |
+| Invoice header gross = sum of lines | 0 | PASS |  |
+| Payment header = sum of allocations | 0 | PASS |  |
+| Allocations never exceed invoice net payable | 0 | PASS |  |
+
+## No double counting
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| Fact total = source total: received quantity | 0 | PASS | fact 4,007,115 | source 4,007,115 |
+| Fact total = source total: invoiced gross PKR | 0 | PASS | fact 269,277,742 | source 269,277,742 |
+| Fact total = source total: credit/debit notes PKR | 0 | PASS | fact 2,967,772 | source 2,967,772 |
+| Fact total = source total: paid PKR | 0 | PASS | fact 245,526,625 | source 245,526,625 |
+| Fact total = source total: open payable PKR | 0 | PASS | fact 20,783,345 | source 20,783,345 |
+| Fact total = source total: exception value PKR | 0 | PASS | fact 3,124,931 | source 3,124,931 |
+
+## BOM tie-out
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| M08: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.012 |
+| M09: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.012 |
+| M10: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.012 |
+| M07: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.011 |
+| M01: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.010 |
+| M02: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.011 |
+| M03: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.014 |
+| M04: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.014 |
+| M05: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.009 |
+| M06: ordered / BOM requirement within 0.95-1.08 | 0 | PASS | ratio 1.030 |
+
+## Open cases preserved
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| Dataset keeps open PO lines | 0 | PASS | 138 found |
+| Dataset keeps partially received lines | 0 | PASS | 13 found |
+| Dataset keeps QA-pending quantity lines | 0 | PASS | 21 found |
+| Dataset keeps open NCRs | 0 | PASS | 5 found |
+| Dataset keeps open match exceptions | 0 | PASS | 18 found |
+| Dataset keeps unpaid invoice value lines | 0 | PASS | 640 found |
+| Dataset keeps PRs not yet converted | 0 | PASS | 260 found |
+
+## Missingness
+| Test | Failures | Result | Detail |
+|---|---|---|---|
+| Mandatory PO-line fields complete | 0 | PASS |  |
+| Missing receipt date only where nothing received | 0 | PASS |  |
+| Contract call-off lines carry a contract | 0 | PASS |  |
+| Spot RFQ lines carry RFQ and award | 0 | PASS |  |
+
+## Table manifest
+| File | Rows | Columns |
 |---|---|---|
-| Base MILP (published windows) | Optimal | DC-KHI / DC-ISB / DC-MUL |
-| All zones within 2 days, all 6 DCs allowed | Optimal | DC-KHI / DC-ISB / DC-MUL / DC-SUK |
-| All zones within 2 days, existing 4 DCs only | Infeasible | - |
-| All zones next-day (1 day) | Infeasible | - |
-| Demand x2 with current capacities | Infeasible | - |
-| Only Karachi DC | Infeasible | - |
-
-## Not verified
-- The workbook formulas were recalculated in LibreOffice, not Microsoft Excel. Excel Solver was not run; its sheets hold the Python solution and satisfy the constraints as formulas.
-- PivotTables were built with LibreOffice and not opened in desktop Excel.
+| company_sites_departments.csv | 4 | 9 |
+| product_bom.csv | 12 | 25 |
+| materials_machines.csv | 94 | 16 |
+| supplier_master.csv | 53 | 15 |
+| contracts_price_agreements.csv | 100 | 18 |
+| pr_headers.csv | 6,194 | 10 |
+| pr_lines.csv | 10,260 | 13 |
+| pr_approvals.csv | 6,600 | 7 |
+| rfq_events.csv | 331 | 15 |
+| supplier_bids.csv | 827 | 13 |
+| bid_evaluations.csv | 827 | 10 |
+| sourcing_awards.csv | 331 | 13 |
+| po_headers.csv | 5,934 | 15 |
+| po_lines.csv | 10,000 | 24 |
+| po_approval_history.csv | 5,934 | 7 |
+| shipments_asn.csv | 9,796 | 12 |
+| grn_headers.csv | 8,200 | 6 |
+| grn_lines.csv | 10,357 | 8 |
+| quality_inspections.csv | 10,357 | 11 |
+| ncr_cases.csv | 240 | 19 |
+| supplier_communications.csv | 968 | 9 |
+| invoice_headers.csv | 9,822 | 15 |
+| invoice_lines.csv | 10,293 | 17 |
+| three_way_match_exceptions.csv | 962 | 11 |
+| credit_debit_notes.csv | 719 | 9 |
+| payment_headers.csv | 3,362 | 5 |
+| payment_allocations.csv | 9,741 | 4 |
+| p2p_po_line_fact.csv | 10,000 | 98 |

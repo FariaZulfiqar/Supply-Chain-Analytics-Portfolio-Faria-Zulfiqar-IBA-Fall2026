@@ -1,29 +1,19 @@
-scenario_id,scenario,design,response,network_cost_pkr,total_landed_pkr,lost_margin_pkr,economic_cost_pkr,fill_rate,service_within_window,expected_on_time,unmet_packs,network_cost_per_pack,open_dcs,outage_month_fill_rate
-S0,Base case,As-is rules,Rules,14847821.2913,108208951.2913,0.0,108208951.2913,1.0,1.0,0.963,0.0,20.7227,DC-KHI | DC-LHE | DC-ISB | DC-PEW,
-S0,Base case,Recommended: Stage 1,Flows re-optimised,13818617.5949,107179747.5949,0.0,107179747.5949,1.0,1.0,0.9606,0.0,19.2863,DC-KHI | DC-LHE | DC-ISB,
-S0,Base case,MILP optimum (base),Flows re-optimised,13092971.5747,106454101.5747,0.0,106454101.5747,1.0,1.0,0.9534,0.0,18.2735,DC-KHI | DC-ISB | DC-MUL,
-S0,Base case,Full redesign for scenario,Footprint and flows re-optimised,13092971.5747,106454101.5747,0.0,106454101.5747,1.0,1.0,0.9534,0.0,18.2735,DC-KHI | DC-ISB | DC-MUL,
-S1,Fuel +15%,As-is rules,Rules,15275482.0892,108636612.0892,0.0,108636612.0892,1.0,1.0,0.963,0.0,21.3196,DC-KHI | DC-LHE | DC-ISB | DC-PEW,
-S1,Fuel +15%,Recommended: Stage 1,Flows re-optimised,14254838.3105,107615968.3105,0.0,107615968.3105,1.0,1.0,0.9606,0.0,19.8951,DC-KHI | DC-LHE | DC-ISB,
-S1,Fuel +15%,MILP optimum (base),Flows re-optimised,13519723.8823,106880853.8823,0.0,106880853.8823,1.0,1.0,0.9534,0.0,18.8691,DC-KHI | DC-ISB | DC-MUL,
-S1,Fuel +15%,Full redesign for scenario,Footprint and flows re-optimised,13519723.8823,106880853.8823,0.0,106880853.8823,1.0,1.0,0.9534,0.0,18.8691,DC-KHI | DC-ISB | DC-MUL,
-S2,Demand +20%,As-is rules,Rules,16592747.9444,128582903.9444,0.0,128582903.9444,1.0,1.0,0.963,0.0,19.2984,DC-KHI | DC-LHE | DC-ISB | DC-PEW,
-S2,Demand +20%,Recommended: Stage 1,Flows re-optimised,15587685.1138,127577841.1138,0.0,127577841.1138,1.0,1.0,0.9606,0.0,18.1294,DC-KHI | DC-LHE | DC-ISB,
-S2,Demand +20%,MILP optimum (base),Capacity breach: zone split-sourced,14837139.2139,126827295.2139,0.0,126827295.2139,1.0,1.0,0.9534,0.0,17.2565,DC-KHI | DC-ISB | DC-MUL,
-S2,Demand +20%,Full redesign for scenario,Footprint and flows re-optimised,15324185.3725,127314341.3725,0.0,127314341.3725,1.0,1.0,0.9555,0.0,17.8229,DC-KHI | DC-LHE | DC-PEW,
-S5,Volume freight discount,As-is rules,Rules,14546008.2374,107907138.2374,0.0,107907138.2374,1.0,1.0,0.963,0.0,20.3014,DC-KHI | DC-LHE | DC-ISB | DC-PEW,
-S5,Volume freight discount,Recommended: Stage 1,Flows re-optimised,13383640.267,106744770.267,0.0,106744770.267,1.0,1.0,0.9591,0.0,18.6792,DC-KHI | DC-LHE | DC-ISB,
-S5,Volume freight discount,MILP optimum (base),Flows re-optimised,12589037.6374,105950167.6374,0.0,105950167.6374,1.0,1.0,0.9534,0.0,17.5702,DC-KHI | DC-ISB | DC-MUL,
-S5,Volume freight discount,Full redesign for scenario,Footprint and flows re-optimised,12589037.6374,105950167.6374,0.0,105950167.6374,1.0,1.0,0.9534,0.0,17.5702,DC-KHI | DC-ISB | DC-MUL,
-S3,"Plant outage (Korangi, 1 peak month)",As-is rules,No response,14317700.7361,102829190.647,6061901.0313,113878731.7673,0.9465,1.0,0.963,38366.4622,21.1134,DC-KHI | DC-LHE | DC-ISB | DC-PEW,0.4821
-S3,"Plant outage (Korangi, 1 peak month)",As-is rules,Response: Landhi 2nd shift + pre-built stock,15166516.7265,108774006.6375,57901.0313,108879547.7578,0.9995,1.0,0.963,366.4622,21.1783,DC-KHI | DC-LHE | DC-ISB | DC-PEW,0.9951
-S3,"Plant outage (Korangi, 1 peak month)",Recommended: Stage 1,No response,13134756.9602,101618052.6946,6096167.7829,112730054.7292,0.9462,1.0,0.9606,38583.3404,19.3752,DC-KHI | DC-LHE | DC-ISB,0.4792
-S3,"Plant outage (Korangi, 1 peak month)",Recommended: Stage 1,Response: Landhi 2nd shift + pre-built stock,14133962.0313,107713257.7793,92167.7825,107881259.8132,0.9992,1.0,0.9606,583.3404,19.7424,DC-KHI | DC-LHE | DC-ISB,0.9921
-S3,"Plant outage (Korangi, 1 peak month)",MILP optimum (base),No response,12419771.9437,100925836.0991,6068495.3929,111987397.3217,0.9464,1.0,0.9534,38408.1987,18.3157,DC-KHI | DC-ISB | DC-MUL,0.4816
-S3,"Plant outage (Korangi, 1 peak month)",MILP optimum (base),Response: Landhi 2nd shift + pre-built stock,13423320.96,107025385.116,64495.3991,107142946.3498,0.9994,1.0,0.9534,408.1987,18.7452,DC-KHI | DC-ISB | DC-MUL,0.9945
-S4,"One DC unavailable (worst case, full year)",As-is rules,KHI lost; Rules (revert to Karachi),17158420.8535,102451964.4524,9805220.3952,120324771.2487,0.9134,0.6164,0.6563,62058.3569,26.2184,DC-LHE | DC-ISB | DC-PEW,
-S4,"One DC unavailable (worst case, full year)",As-is rules,KHI lost; Response: re-optimise + standby DC-SUK,17422185.9697,110783315.9697,0.0,110783315.9697,1.0,0.7436,0.766,0.0,24.3156,DC-LHE | DC-ISB | DC-PEW | DC-SUK,
-S4,"One DC unavailable (worst case, full year)",Recommended: Stage 1,KHI lost; Design only,17593699.1621,110954829.1621,0.0,110954829.1621,1.0,0.6633,0.6412,0.0,24.555,DC-LHE | DC-ISB,
-S4,"One DC unavailable (worst case, full year)",Recommended: Stage 1,KHI lost; Response: re-optimise + standby DC-SUK,16462632.2877,109823762.2877,0.0,109823762.2877,1.0,0.7436,0.7546,0.0,22.9764,DC-LHE | DC-ISB | DC-SUK,
-S4,"One DC unavailable (worst case, full year)",MILP optimum (base),KHI lost; Design only,11986002.6749,85121914.6749,24581418.3702,129928550.6915,0.7829,0.6901,0.8611,155578.5973,21.3684,DC-ISB | DC-MUL,
-S4,"One DC unavailable (worst case, full year)",MILP optimum (base),KHI lost; Response: re-optimise + standby DC-SUK,14917313.7682,106911823.9682,1660968.5417,109939412.1962,0.9853,0.7436,0.7864,10512.4591,21.1297,DC-ISB | DC-MUL | DC-SUK,
+code,scenario,plan,annual_cost_PKR,purchase_PKR,holding_PKR,lost_margin_PKR,material_availability_pct,short_days,packs_lost,safety_stock_value_PKR,changed_materials
+S0,Baseline assumptions,Current practice,125679931,62914595,453306,6863680,92.14,24.5,43441,2060484,
+S0,Baseline assumptions,Recommended plan,119787126,62874861,1060461,212769,99.76,0.8,1347,4820277,0
+S0,Baseline assumptions,Re-optimised for scenario,119787126,62874861,1060461,212769,99.76,0.8,1347,4820277,0
+S1,Supplier failure: S01 (B-vitamin blend) out 180 days,Current practice,131252456,62914595,453306,12436205,85.76,44.4,78710,2060484,
+S1,Supplier failure: S01 (B-vitamin blend) out 180 days,Recommended plan,120457995,62874861,1060461,883638,98.99,3.2,5593,4820277,0
+S1,Supplier failure: S01 (B-vitamin blend) out 180 days,Re-optimised for scenario,119898635,62874861,1233656,151083,99.83,0.5,956,5607527,1
+S2,Exchange rate +15%,Current practice,133543893,68758493,506142,6863680,92.14,24.5,43441,2300644,
+S2,Exchange rate +15%,Recommended plan,127704663,68712046,1172268,212769,99.76,0.8,1347,5328492,0
+S2,Exchange rate +15%,Re-optimised for scenario,127704663,68712046,1172268,212769,99.76,0.8,1347,5328492,0
+S3,Material cost +12%,Current practice,133314091,70464347,507703,6863680,92.14,24.5,43441,2307742,
+S3,Material cost +12%,Recommended plan,127490556,70419844,1187716,212769,99.76,0.8,1347,5398710,0
+S3,Material cost +12%,Re-optimised for scenario,127490556,70419844,1187716,212769,99.76,0.8,1347,5398710,0
+S4,Defect rate doubles,Current practice,126129275,62914595,453306,7062923,91.91,25.2,44702,2060484,
+S4,Defect rate doubles,Recommended plan,120047057,62874861,1060461,212769,99.76,0.8,1347,4820277,0
+S4,Defect rate doubles,Re-optimised for scenario,120047057,62874861,1060461,212769,99.76,0.8,1347,4820277,0
+S5,Promised lead time +25%,Current practice,131949786,62914595,453306,13133536,84.96,46.9,83124,2060484,
+S5,Promised lead time +25%,Recommended plan,120248804,62874861,1060461,674448,99.23,2.4,4269,4820277,0
+S5,Promised lead time +25%,Re-optimised for scenario,120090170,62874861,1260359,315916,99.64,1.1,1999,5728903,2

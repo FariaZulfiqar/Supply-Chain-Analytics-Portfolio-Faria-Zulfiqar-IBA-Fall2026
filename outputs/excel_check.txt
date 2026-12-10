@@ -1,0 +1,1 @@
+Workbook recalculated in LibreOffice: 80 checks PASS, 0 FAIL, 0 error cells.

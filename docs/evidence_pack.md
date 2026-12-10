@@ -1,29 +1,19 @@
 > **Illustrative model built from public information and synthetic data. Not company internal data.**
 
 # Public evidence pack
-Company: Abbott Laboratories (Pakistan) Limited (PSX: ABOT). Product: Surbex-Z, 30-tablet pack. Accessed 3-6 December 2026.
+Company: Abbott Laboratories (Pakistan) Limited (PSX: ABOT). Product: Surbex-Z, 30-tablet bottle. Facts below were carried from the Milestone 2/3 evidence packs; two were re-opened for this milestone (marked *).
 
-| Topic | Fact used | Tag | Document / page | URL or file |
-|---|---|---|---|---|
-| Manufacturing plants | Plot 13, Sector 20, Korangi; Plot 258 & 324 Hyderabad Road, Landhi (Karachi) | REAL | ABOT Annual Report 2025, p.8 (Corporate Information) | https://dps.psx.com.pk/download/document/273772.pdf |
-| Warehouses | I-10/3 Islamabad; 16 km Shahpur Kanjran, Multan Road, Lahore; Khanewal Road, Multan | REAL | ABOT Annual Report 2025, p.8 | https://dps.psx.com.pk/download/document/273772.pdf |
-| Sales office | University Town, Peshawar (listed as sales office, not warehouse) | REAL | ABOT Annual Report 2025, p.8 | https://dps.psx.com.pk/download/document/273772.pdf |
-| Product position | Surbex Z: no.1 vitamin B complex brand; 21.4 million annual prescriptions | REAL | ABOT Annual Report 2025, p.18 (Key Brands) | https://dps.psx.com.pk/download/document/273772.pdf |
-| Distribution reach | Over 50 distributors nationwide | REAL | ABOT Annual Report 2025, p.31 (SWOT) | https://dps.psx.com.pk/download/document/273772.pdf |
-| Company scale | Net sales 2025 PKR 75,398m; selling & distribution expense PKR 11,086m (company-wide, all products) | REAL | ABOT Annual Report 2025, p.106 | https://dps.psx.com.pk/download/document/273772.pdf |
-| Diesel price | High-speed diesel PKR 340/litre from 2 Dec 2026 | REAL | Profit by Pakistan Today, 1 Dec 2026 (news report of government notification) | https://profit.pakistantoday.com.pk/2026/12/01/govt-cuts-diesel-price-by-re1-keeps-petrol-unchanged |
-| Pharma distribution rules | Store/transport per labelled conditions; temperature maintained in transport (sec. 11.6, 15) | REAL | DRAP Guidelines on Good Distribution Practices | https://www.dra.gov.pk/wp-content/uploads/2022/05/Guidelines-on-Good-Distribution-Practices-for-Pharamceutical-Products-DRAP-GDP-28-May2020.pdf |
-| Product definition | 30-tablet pack, BOM-SBZ30-1.0 | DERIVED/ASSUMED | Assignment 1 approved BOM (illustrative) | data/upstream_assignment1/bom_lines.csv |
-| Demand history | Daily demand by DC, Dec 2023-Nov 2026 | SYNTHETIC | Assignment 1 generator | data/upstream_assignment1/demand_daily.csv |
+| # | Fact used | Tag | Source |
+|---|---|---|---|
+| 1 | Company and ticker | REAL | PSX filings, e.g. https://dps.psx.com.pk/download/document/273772.pdf |
+| 2 | Korangi plant (Plot 13, Sector 20) and Landhi plant exist; Korangi is the modelled site | REAL | ABOT Annual Report 2025, p.8 (same URL) |
+| 3 | Surbex-Z is a multivitamin and zinc tablet; sold in 30-tablet packs; ingredient strengths | REAL (listings vary slightly) | https://www.marham.pk/medicines/surbex-z ; https://oladoc.com/health-zone/surbex-z-uses/ |
+| 4 | Surbex-Z described as no.1 vitamin B complex brand | REAL | Annual Report 2025, p.18 |
+| 5* | USD/PKR interbank close Rs 276.65 on 10 Nov 2026 | REAL | https://arynews.tv/us-dollar-closes-at-rs276-65-as-sbp-issues-m2m-rates |
+| 6* | 18% sales tax on raw materials for pharmaceutical products (up from 1%), June 2024 | REAL | https://www.dawn.com/news/1839754/drug-prices-to-rise-as-18pc-sales-tax-imposed-on-raw-materials |
+| 7 | Imported-input and rupee risk is a recognised cost driver for Pakistani pharma | REAL (context, 2018) | https://brecorder.com/news/amp/4643500 |
+| 8 | BOM quantities, scrap, costs, bottle format | DERIVED/ASSUMED | Milestone 2 approved BOM, 00_BOM/ |
+| 9 | Suppliers, prices, lead times, volumes, contracts, quality, payments | SYNTHETIC | code/s02_generate.py, seed 42 |
 
-## What the evidence does NOT show
-- No public data on Surbex-Z pack volume, which warehouses stock it, lane flows, freight rates, DC costs, capacities or service levels. All of these are ASSUMED or SYNTHETIC.
-- 21.4 million annual **prescriptions** is not a pack count, but it suggests real volume is probably far larger than the model's 717k packs a year. See the business-scale reversal test.
-- No Karachi warehouse appears in the report. The Karachi DC is carried from Assignment 1 as an assumed plant-adjacent finished-goods store.
-- Please open the Annual Report and confirm the page numbers before presenting.
-
-## Network map and labels
-- Existing/modelled: Korangi and Landhi plants; Karachi*, Lahore, Islamabad, Peshawar* DCs (*assumed).
-- Candidates: Multan (real Abbott warehouse, assumed new for Surbex-Z); **Sukkur (speculative)**.
-- Import point: Port Qasim (raw materials only; upstream procurement, no finished-goods flow).
-- 13 demand zones (assumed definitions).
+## Not verified
+ABOT's real BOM, suppliers, prices, contracts, volumes, stock policy and ERP data are confidential and are not used. Supplier names are fictitious. Pakistani corporate buying practice (approval limits, payment behaviour) is assumed from general practice, not from any source. **Please open each URL and confirm before submitting** (the Annual Report page numbers were checked in Milestone 3; items 5 and 6 were read by the AI on 9 Dec 2026 and the AI did not check the other URLs again this milestone).

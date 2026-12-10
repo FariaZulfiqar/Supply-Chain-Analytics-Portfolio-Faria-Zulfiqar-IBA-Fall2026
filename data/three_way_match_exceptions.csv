@@ -1,0 +1,963 @@
+exception_id,invoice_id,invoice_line_id,po_line_id,supplier_id,exception_type,amount_PKR_incl_tax,raised_date,resolved_date,resolution,status
+EXC-00001,INV-000011,INL-000011,POL-000081,S37,QUANTITY - billed above accepted,542.35,2024-12-14,2024-12-27,Credit/debit note,Resolved
+EXC-00002,INV-000026,INL-000028,POL-000069,S32,DISCOUNT - agreed discount missing,74.81,2024-12-16,2024-12-27,Accepted and paid (leakage),Resolved
+EXC-00003,INV-000027,INL-000029,POL-000095,S16,PRICE - invoice above PO,3776.0,2024-12-18,2025-01-16,Credit/debit note,Resolved
+EXC-00004,INV-000038,INL-000041,POL-000125,S32,DISCOUNT - agreed discount missing,251.33,2024-12-19,2024-12-26,Credit/debit note,Resolved
+EXC-00005,INV-000045,INL-000049,POL-000155,S21,PRICE - invoice above PO,385.25,2024-12-19,2025-01-03,Credit/debit note,Resolved
+EXC-00006,INV-000046,INL-000050,POL-000114,S23,QUANTITY - billed above accepted,1133.43,2024-12-20,2024-12-28,Credit/debit note,Resolved
+EXC-00007,INV-000058,INL-000062,POL-000065,S29,QUANTITY - billed above accepted,4657.93,2024-12-19,2024-12-21,Credit/debit note,Resolved
+EXC-00008,INV-000082,INL-000087,POL-000066,S29,DISCOUNT - agreed discount missing,288.12,2024-12-22,2025-01-17,Credit/debit note,Resolved
+EXC-00009,INV-000090,INL-000095,POL-000093,S04,DISCOUNT - agreed discount missing,1045.96,2024-12-24,2025-01-20,Credit/debit note,Resolved
+EXC-00010,INV-000106,INL-000112,POL-000148,S26,PRICE - invoice above PO,337.15,2024-12-24,2024-12-28,Credit/debit note,Resolved
+EXC-00011,INV-000109,INL-000116,POL-000174,S31,DISCOUNT - agreed discount missing,431.43,2024-12-23,2025-01-14,Credit/debit note,Resolved
+EXC-00012,INV-000118,INL-000126,POL-000187,S37,PRICE - invoice above PO,178.62,2024-12-25,2025-01-14,Credit/debit note,Resolved
+EXC-00013,INV-000127,INL-000135,POL-000192,S37,DISCOUNT - agreed discount missing,65.08,2024-12-27,2024-12-30,Accepted and paid (leakage),Resolved
+EXC-00014,INV-000142,INL-000152,POL-000218,S21,DISCOUNT - agreed discount missing,91.52,2024-12-27,2024-12-30,Credit/debit note,Resolved
+EXC-00015,INV-000157,INL-000170,POL-000215,S07,PRICE - invoice above PO,1150.5,2024-12-28,2025-01-06,Credit/debit note,Resolved
+EXC-00016,INV-000162,INL-000177,POL-000231,S32,DISCOUNT - agreed discount missing,88.02,2024-12-29,2025-01-12,Credit/debit note,Resolved
+EXC-00017,INV-000179,INL-000195,POL-000290,S31,DISCOUNT - agreed discount missing,365.06,2024-12-29,2025-01-15,Accepted and paid (leakage),Resolved
+EXC-00018,INV-000185,INL-000201,POL-000317,S46,DISCOUNT - agreed discount missing,774.7,2024-12-31,2025-02-08,Accepted and paid (leakage),Resolved
+EXC-00019,INV-000218,INL-000235,POL-000039,S40,QUANTITY - billed above accepted,12933.32,2025-01-02,2025-01-11,Credit/debit note,Resolved
+EXC-00020,INV-000228,INL-000245,POL-000257,S40,TAX - wrong rate,109.6,2025-01-02,2025-01-13,Credit/debit note,Resolved
+EXC-00021,INV-000237,INL-000255,POL-000221,S22,DISCOUNT - agreed discount missing,235.91,2025-01-03,2025-01-09,Credit/debit note,Resolved
+EXC-00022,INV-000248,INL-000266,POL-000254,S38,QUANTITY - billed above accepted,4610.8,2025-01-02,2025-01-06,Credit/debit note,Resolved
+EXC-00023,INV-000267,INL-000286,POL-000264,S08,PRICE - invoice above PO,2344.3,2025-01-05,2025-01-21,Credit/debit note,Resolved
+EXC-00024,INV-000267,INL-000286,POL-000264,S08,DISCOUNT - agreed discount missing,924.63,2025-01-04,2025-01-08,Accepted and paid (leakage),Resolved
+EXC-00025,INV-000267,INL-000286,POL-000264,S08,TAX - wrong rate,529.93,2025-01-05,2025-01-14,Credit/debit note,Resolved
+EXC-00026,INV-000274,INL-000293,POL-000181,S35,DISCOUNT - agreed discount missing,80.62,2025-01-04,2025-01-26,Credit/debit note,Resolved
+EXC-00027,INV-000290,INL-000309,POL-000355,S35,DISCOUNT - agreed discount missing,257.87,2025-01-06,2025-01-08,Accepted and paid (leakage),Resolved
+EXC-00028,INV-000298,INL-000319,POL-000279,S24,TAX - wrong rate,98.15,2025-01-09,2025-01-27,Credit/debit note,Resolved
+EXC-00029,INV-000306,INL-000327,POL-000195,S42,DISCOUNT - agreed discount missing,426.79,2025-01-09,2025-01-21,Accepted and paid (leakage),Resolved
+EXC-00030,INV-000306,INL-000327,POL-000195,S42,TAX - wrong rate,179.32,2025-01-08,2025-01-15,Credit/debit note,Resolved
+EXC-00031,INV-000368,INL-000390,POL-000463,S36,QUANTITY - billed above accepted,3301.74,2025-01-11,2025-01-18,Credit/debit note,Resolved
+EXC-00032,INV-000375,INL-000398,POL-000558,S25,DISCOUNT - agreed discount missing,108.04,2025-01-14,2025-01-31,Credit/debit note,Resolved
+EXC-00033,INV-000382,INL-000405,POL-000526,S37,PRICE - invoice above PO,113.14,2025-01-13,2025-01-24,Credit/debit note,Resolved
+EXC-00034,INV-000388,INL-000412,POL-000556,S23,DISCOUNT - agreed discount missing,34.0,2025-01-14,2025-01-24,Accepted and paid (leakage),Resolved
+EXC-00035,INV-000391,INL-000415,POL-000459,S32,DISCOUNT - agreed discount missing,255.03,2025-01-15,2025-01-18,Credit/debit note,Resolved
+EXC-00036,INV-000396,INL-000420,POL-000267,S05,DISCOUNT - agreed discount missing,811.01,2025-01-15,2025-01-30,Accepted and paid (leakage),Resolved
+EXC-00037,INV-000400,INL-000426,POL-000562,S25,DISCOUNT - agreed discount missing,43.22,2025-01-14,2025-01-21,Accepted and paid (leakage),Resolved
+EXC-00038,INV-000404,INL-000430,POL-000527,S37,PRICE - invoice above PO,43.09,2025-01-15,2025-01-18,Credit/debit note,Resolved
+EXC-00039,INV-000410,INL-000436,POL-000424,S17,PRICE - invoice above PO,7257.0,2025-01-17,2025-01-21,Credit/debit note,Resolved
+EXC-00040,INV-000414,INL-000440,POL-000454,S30,PRICE - invoice above PO,134.13,2025-01-17,2025-01-28,Accepted and paid (leakage),Resolved
+EXC-00041,INV-000426,INL-000453,POL-000565,S27,DISCOUNT - agreed discount missing,124.59,2025-01-18,2025-01-30,Accepted and paid (leakage),Resolved
+EXC-00042,INV-000438,INL-000466,POL-000519,S36,PRICE - invoice above PO,485.33,2025-01-18,2025-02-07,Credit/debit note,Resolved
+EXC-00043,INV-000438,INL-000466,POL-000519,S36,DISCOUNT - agreed discount missing,313.56,2025-01-17,2025-01-26,Credit/debit note,Resolved
+EXC-00044,INV-000452,INL-000482,POL-000505,S28,PRICE - invoice above PO,297.27,2025-01-19,2025-01-31,Accepted and paid (leakage),Resolved
+EXC-00045,INV-000467,INL-000500,POL-000625,S52,PRICE - invoice above PO,756.85,2025-01-21,2025-01-24,Credit/debit note,Resolved
+EXC-00046,INV-000479,INL-000512,POL-000200,S45,PRICE - invoice above PO,1545.35,2025-01-21,2025-02-03,Credit/debit note,Resolved
+EXC-00047,INV-000483,INL-000516,POL-000379,S22,DISCOUNT - agreed discount missing,136.14,2025-01-23,2025-02-02,Credit/debit note,Resolved
+EXC-00048,INV-000500,INL-000533,POL-000631,S20,PRICE - invoice above PO,1290.33,2025-01-23,2025-01-28,Credit/debit note,Resolved
+EXC-00049,INV-000509,INL-000542,POL-000268,S19,DISCOUNT - agreed discount missing,470.37,2025-01-23,2025-02-11,Credit/debit note,Resolved
+EXC-00050,INV-000522,INL-000556,POL-000620,S41,PRICE - invoice above PO,333.18,2025-01-26,2025-02-03,Credit/debit note,Resolved
+EXC-00051,INV-000525,INL-000559,POL-000479,S05,QUANTITY - billed above accepted,9350.65,2025-01-27,2025-02-04,Credit/debit note,Resolved
+EXC-00052,INV-000533,INL-000567,POL-000702,S35,PRICE - invoice above PO,1151.19,2025-01-25,2025-02-09,Credit/debit note,Resolved
+EXC-00053,INV-000537,INL-000571,POL-000594,S07,QUANTITY - billed above accepted,13299.84,2025-01-26,2025-02-25,Credit/debit note,Resolved
+EXC-00054,INV-000538,INL-000572,POL-000634,S07,PRICE - invoice above PO,1298.0,2025-01-26,2025-02-11,Credit/debit note,Resolved
+EXC-00055,INV-000538,INL-000572,POL-000634,S07,DISCOUNT - agreed discount missing,1870.3,2025-01-26,2025-02-12,Accepted and paid (leakage),Resolved
+EXC-00056,INV-000547,INL-000581,POL-000694,S30,QUANTITY - billed above accepted,2213.18,2025-01-28,2025-02-04,Credit/debit note,Resolved
+EXC-00057,INV-000553,INL-000587,POL-000661,S44,DISCOUNT - agreed discount missing,135.33,2025-01-27,2025-02-03,Accepted and paid (leakage),Resolved
+EXC-00058,INV-000570,INL-000604,POL-000664,S47,DISCOUNT - agreed discount missing,407.14,2025-01-28,2025-02-06,Credit/debit note,Resolved
+EXC-00059,INV-000572,INL-000606,POL-000722,S53,DISCOUNT - agreed discount missing,674.27,2025-01-28,2025-02-01,Credit/debit note,Resolved
+EXC-00060,INV-000575,INL-000609,POL-000724,S08,QUANTITY - billed above accepted,42582.28,2025-01-30,2025-02-05,Credit/debit note,Resolved
+EXC-00061,INV-000596,INL-000630,POL-000442,S22,DISCOUNT - agreed discount missing,82.29,2025-01-29,2025-03-06,Credit/debit note,Resolved
+EXC-00062,INV-000598,INL-000632,POL-000513,S30,QUANTITY - billed above accepted,8784.13,2025-01-29,2025-02-11,Credit/debit note,Resolved
+EXC-00063,INV-000601,INL-000635,POL-000414,S42,DISCOUNT - agreed discount missing,211.6,2025-01-31,2025-02-06,Credit/debit note,Resolved
+EXC-00064,INV-000604,INL-000638,POL-000669,S05,PRICE - invoice above PO,310.34,2025-01-31,2025-02-24,Credit/debit note,Resolved
+EXC-00065,INV-000608,INL-000642,POL-000564,S26,DISCOUNT - agreed discount missing,1648.47,2025-02-01,2025-02-05,Credit/debit note,Resolved
+EXC-00066,INV-000623,INL-000657,POL-000743,S32,TAX - wrong rate,53.88,2025-01-31,2025-02-15,Credit/debit note,Resolved
+EXC-00067,INV-000639,INL-000674,POL-000636,S21,DISCOUNT - agreed discount missing,242.14,2025-02-03,2025-02-16,Credit/debit note,Resolved
+EXC-00068,INV-000640,INL-000675,POL-000675,S21,QUANTITY - billed above accepted,7487.75,2025-02-02,2025-03-02,Credit/debit note,Resolved
+EXC-00069,INV-000664,INL-000701,POL-000895,S51,PRICE - invoice above PO,236.39,2025-02-04,2025-02-19,Credit/debit note,Resolved
+EXC-00070,INV-000664,INL-000701,POL-000895,S51,DISCOUNT - agreed discount missing,279.6,2025-02-03,2025-02-06,Accepted and paid (leakage),Resolved
+EXC-00071,INV-000675,INL-000712,POL-000801,S32,DISCOUNT - agreed discount missing,114.42,2025-02-05,2025-02-25,Credit/debit note,Resolved
+EXC-00072,INV-000685,INL-000722,POL-000487,S19,DISCOUNT - agreed discount missing,236.77,2025-02-04,2025-02-13,Credit/debit note,Resolved
+EXC-00073,INV-000698,INL-000735,POL-000811,S36,DISCOUNT - agreed discount missing,343.79,2025-02-04,2025-03-11,Credit/debit note,Resolved
+EXC-00074,INV-000705,INL-000742,POL-000535,S43,QUANTITY - billed above accepted,6059.71,2025-02-05,2025-04-03,Credit/debit note,Resolved
+EXC-00075,INV-000720,INL-000758,POL-000656,S37,QUANTITY - billed above accepted,2394.31,2025-02-05,2025-02-16,Credit/debit note,Resolved
+EXC-00076,INV-000725,INL-000763,POL-000266,S01,QUANTITY - billed above accepted,26511.55,2025-02-07,2025-02-12,Credit/debit note,Resolved
+EXC-00077,INV-000735,INL-000774,POL-000932,S37,QUANTITY - billed above accepted,470.75,2025-02-08,2025-02-19,Credit/debit note,Resolved
+EXC-00078,INV-000737,INL-000776,POL-000708,S39,DISCOUNT - agreed discount missing,246.02,2025-02-06,2025-02-16,Credit/debit note,Resolved
+EXC-00079,INV-000741,INL-000781,POL-000778,S20,PRICE - invoice above PO,266.84,2025-02-08,2025-02-26,Credit/debit note,Resolved
+EXC-00080,INV-000755,INL-000798,POL-000781,S22,PRICE - invoice above PO,336.26,2025-02-08,2025-02-14,Credit/debit note,Resolved
+EXC-00081,INV-000759,INL-000802,POL-000928,S32,PRICE - invoice above PO,374.67,2025-02-08,2025-02-20,Credit/debit note,Resolved
+EXC-00082,INV-000769,INL-000812,POL-000766,S05,DISCOUNT - agreed discount missing,803.16,2025-02-11,2025-03-01,Accepted and paid (leakage),Resolved
+EXC-00083,INV-000783,INL-000827,POL-000902,S07,QUANTITY - billed above accepted,3521.91,2025-02-11,2025-02-18,Credit/debit note,Resolved
+EXC-00084,INV-000795,INL-000839,POL-000935,S37,TAX - wrong rate,73.44,2025-02-11,2025-02-22,Credit/debit note,Resolved
+EXC-00085,INV-000801,INL-000845,POL-000903,S07,QUANTITY - billed above accepted,36470.85,2025-02-12,2025-02-18,Credit/debit note,Resolved
+EXC-00086,INV-000802,INL-000846,POL-000724,S08,DISCOUNT - agreed discount missing,516.74,2025-02-11,2025-02-23,Credit/debit note,Resolved
+EXC-00087,INV-000807,INL-000851,POL-000856,S21,QUANTITY - billed above accepted,4492.65,2025-02-13,2025-02-16,Credit/debit note,Resolved
+EXC-00088,INV-000818,INL-000862,POL-000957,S33,DISCOUNT - agreed discount missing,121.6,2025-02-11,2025-02-13,Credit/debit note,Resolved
+EXC-00089,INV-000824,INL-000870,POL-000951,S48,DISCOUNT - agreed discount missing,757.39,2025-02-13,2025-02-28,Accepted and paid (leakage),Resolved
+EXC-00090,INV-000825,INL-000871,POL-000842,S07,DISCOUNT - agreed discount missing,588.08,2025-02-13,2025-03-15,Credit/debit note,Resolved
+EXC-00091,INV-000827,INL-000873,POL-001015,S23,DISCOUNT - agreed discount missing,113.34,2025-02-12,2025-03-03,Credit/debit note,Resolved
+EXC-00092,INV-000876,INL-000922,POL-001012,S21,DISCOUNT - agreed discount missing,76.54,2025-02-16,2025-03-21,Credit/debit note,Resolved
+EXC-00093,INV-000906,INL-000954,POL-000950,S47,DISCOUNT - agreed discount missing,1221.42,2025-02-17,2025-02-22,Accepted and paid (leakage),Resolved
+EXC-00094,INV-000919,INL-000967,POL-001035,S37,DISCOUNT - agreed discount missing,81.35,2025-02-18,2025-02-25,Credit/debit note,Resolved
+EXC-00095,INV-000926,INL-000974,POL-001078,S29,DISCOUNT - agreed discount missing,88.2,2025-02-21,2025-03-09,Credit/debit note,Resolved
+EXC-00096,INV-000937,INL-000985,POL-001049,S07,DISCOUNT - agreed discount missing,1176.16,2025-02-22,2025-02-26,Accepted and paid (leakage),Resolved
+EXC-00097,INV-000946,INL-000994,POL-000753,S39,PRICE - invoice above PO,749.06,2025-02-21,2025-03-12,Credit/debit note,Resolved
+EXC-00098,INV-000954,INL-001002,POL-001132,S23,DISCOUNT - agreed discount missing,90.67,2025-02-21,2025-03-09,Credit/debit note,Resolved
+EXC-00099,INV-000960,INL-001009,POL-001092,S33,QUANTITY - billed above accepted,982.95,2025-02-22,2025-03-15,Credit/debit note,Resolved
+EXC-00100,INV-000962,INL-001011,POL-001032,S37,PRICE - invoice above PO,504.03,2025-02-23,2025-03-11,Credit/debit note,Resolved
+EXC-00101,INV-000991,INL-001043,POL-001126,S20,DISCOUNT - agreed discount missing,71.49,2025-02-23,2025-03-09,Accepted and paid (leakage),Resolved
+EXC-00102,INV-000995,INL-001047,POL-001151,S32,QUANTITY - billed above accepted,4139.58,2025-02-25,2025-03-06,Credit/debit note,Resolved
+EXC-00103,INV-001024,INL-001078,POL-001149,S31,DISCOUNT - agreed discount missing,158.91,2025-02-26,2025-03-13,Credit/debit note,Resolved
+EXC-00104,INV-001033,INL-001088,POL-001058,S07,DISCOUNT - agreed discount missing,1176.16,2025-02-28,2025-03-03,Accepted and paid (leakage),Resolved
+EXC-00105,INV-001038,INL-001093,POL-000916,S26,PRICE - invoice above PO,568.05,2025-02-27,2025-03-24,Credit/debit note,Resolved
+EXC-00106,INV-001044,INL-001099,POL-001079,S30,DISCOUNT - agreed discount missing,47.18,2025-02-27,2025-03-10,Accepted and paid (leakage),Resolved
+EXC-00107,INV-001046,INL-001102,POL-001148,S31,QUANTITY - billed above accepted,4399.19,2025-02-27,2025-03-02,Credit/debit note,Resolved
+EXC-00108,INV-001047,INL-001103,POL-001195,S31,DISCOUNT - agreed discount missing,149.34,2025-02-28,2025-03-11,Credit/debit note,Resolved
+EXC-00109,INV-001064,INL-001121,POL-001158,S37,DISCOUNT - agreed discount missing,23.63,2025-02-27,2025-04-09,Accepted and paid (leakage),Resolved
+EXC-00110,INV-001067,INL-001124,POL-000723,S01,PRICE - invoice above PO,22742.72,2025-02-28,2025-03-08,Credit/debit note,Resolved
+EXC-00111,INV-001074,INL-001131,POL-001138,S27,DISCOUNT - agreed discount missing,106.79,2025-03-02,2025-03-15,Credit/debit note,Resolved
+EXC-00112,INV-001087,INL-001145,POL-001185,S23,DISCOUNT - agreed discount missing,68.01,2025-03-03,2025-03-10,Credit/debit note,Resolved
+EXC-00113,INV-001088,INL-001147,POL-000787,S25,QUANTITY - billed above accepted,24555.38,2025-03-03,2025-03-11,Credit/debit note,Resolved
+EXC-00114,INV-001111,INL-001171,POL-001327,S37,PRICE - invoice above PO,178.25,2025-03-04,2025-03-15,Credit/debit note,Resolved
+EXC-00115,INV-001120,INL-001180,POL-001360,S24,QUANTITY - billed above accepted,11517.67,2025-03-04,2025-03-15,Credit/debit note,Resolved
+EXC-00116,INV-001120,INL-001180,POL-001360,S24,PRICE - invoice above PO,555.07,2025-03-03,2025-04-02,Credit/debit note,Resolved
+EXC-00117,INV-001121,INL-001181,POL-001073,S26,DISCOUNT - agreed discount missing,250.29,2025-03-03,2025-03-06,Accepted and paid (leakage),Resolved
+EXC-00118,INV-001127,INL-001187,POL-001316,S32,DISCOUNT - agreed discount missing,88.02,2025-03-03,2025-03-14,Credit/debit note,Resolved
+EXC-00119,INV-001129,INL-001189,POL-001322,S36,DISCOUNT - agreed discount missing,309.41,2025-03-05,2025-03-07,Credit/debit note,Resolved
+EXC-00120,INV-001166,INL-001229,POL-000712,S41,DISCOUNT - agreed discount missing,911.67,2025-03-06,2025-03-08,Credit/debit note,Resolved
+EXC-00121,INV-001190,INL-001254,POL-001302,S26,PRICE - invoice above PO,245.17,2025-03-08,2025-03-22,Accepted and paid (leakage),Resolved
+EXC-00122,INV-001195,INL-001259,POL-001347,S36,QUANTITY - billed above accepted,1686.47,2025-03-08,2025-03-21,Accepted and paid (leakage),Resolved
+EXC-00123,INV-001204,INL-001269,POL-001289,S07,DISCOUNT - agreed discount missing,1176.16,2025-03-09,2025-03-22,Credit/debit note,Resolved
+EXC-00124,INV-001232,INL-001297,POL-001245,S30,TAX - wrong rate,84.97,2025-03-12,2025-03-18,Credit/debit note,Resolved
+EXC-00125,INV-001266,INL-001331,POL-001449,S31,PRICE - invoice above PO,445.47,2025-03-13,2025-04-05,Credit/debit note,Resolved
+EXC-00126,INV-001271,INL-001336,POL-001262,S37,TAX - wrong rate,40.58,2025-03-13,2025-03-15,Credit/debit note,Resolved
+EXC-00127,INV-001275,INL-001342,POL-001397,S41,DISCOUNT - agreed discount missing,35.52,2025-03-14,2025-03-27,Credit/debit note,Resolved
+EXC-00128,INV-001282,INL-001349,POL-001439,S27,DISCOUNT - agreed discount missing,65.26,2025-03-13,2025-03-29,Credit/debit note,Resolved
+EXC-00129,INV-001285,INL-001352,POL-001369,S29,DISCOUNT - agreed discount missing,288.12,2025-03-14,2025-03-31,Accepted and paid (leakage),Resolved
+EXC-00130,INV-001297,INL-001364,POL-001407,S08,PRICE - invoice above PO,3587.02,2025-03-16,2025-04-14,Credit/debit note,Resolved
+EXC-00131,INV-001312,INL-001380,POL-001044,S45,PRICE - invoice above PO,922.48,2025-03-16,2025-04-26,Credit/debit note,Resolved
+EXC-00132,INV-001323,INL-001391,POL-001351,S04,DISCOUNT - agreed discount missing,1045.96,2025-03-17,2025-04-09,Credit/debit note,Resolved
+EXC-00133,INV-001328,INL-001396,POL-001304,S26,DISCOUNT - agreed discount missing,175.21,2025-03-17,2025-04-08,Accepted and paid (leakage),Resolved
+EXC-00134,INV-001331,INL-001400,POL-001441,S27,QUANTITY - billed above accepted,5932.74,2025-03-16,2025-04-03,Credit/debit note,Resolved
+EXC-00135,INV-001333,INL-001403,POL-001326,S37,DISCOUNT - agreed discount missing,71.83,2025-03-17,2025-03-24,Credit/debit note,Resolved
+EXC-00136,INV-001362,INL-001433,POL-001276,S42,DISCOUNT - agreed discount missing,105.8,2025-03-19,2025-04-09,Credit/debit note,Resolved
+EXC-00137,INV-001373,INL-001445,POL-001433,S26,PRICE - invoice above PO,1496.57,2025-03-18,2025-03-28,Credit/debit note,Resolved
+EXC-00138,INV-001376,INL-001448,POL-001192,S27,QUANTITY - billed above accepted,13681.2,2025-03-20,2025-04-10,Credit/debit note,Resolved
+EXC-00139,INV-001381,INL-001453,POL-001500,S31,PRICE - invoice above PO,796.05,2025-03-19,2025-04-03,Credit/debit note,Resolved
+EXC-00140,INV-001382,INL-001454,POL-001318,S35,DISCOUNT - agreed discount missing,161.24,2025-03-20,2025-04-01,Credit/debit note,Resolved
+EXC-00141,INV-001386,INL-001458,POL-001212,S44,PRICE - invoice above PO,458.86,2025-03-19,2025-03-22,Accepted and paid (leakage),Resolved
+EXC-00142,INV-001396,INL-001468,POL-001512,S37,DISCOUNT - agreed discount missing,32.54,2025-03-21,2025-04-21,Accepted and paid (leakage),Resolved
+EXC-00143,INV-001415,INL-001488,POL-001514,S38,DISCOUNT - agreed discount missing,317.19,2025-03-20,2025-04-01,Credit/debit note,Resolved
+EXC-00144,INV-001418,INL-001491,POL-001400,S44,QUANTITY - billed above accepted,902.19,2025-03-21,2025-04-20,Accepted and paid (leakage),Resolved
+EXC-00145,INV-001421,INL-001494,POL-001631,S52,PRICE - invoice above PO,898.55,2025-03-22,2025-04-09,Credit/debit note,Resolved
+EXC-00146,INV-001435,INL-001509,POL-000959,S19,PRICE - invoice above PO,1519.73,2025-03-23,2025-04-09,Credit/debit note,Resolved
+EXC-00147,INV-001444,INL-001518,POL-001555,S32,QUANTITY - billed above accepted,1155.93,2025-03-23,2025-03-25,Credit/debit note,Resolved
+EXC-00148,INV-001446,INL-001520,POL-001320,S35,PRICE - invoice above PO,535.36,2025-03-24,2025-04-01,Credit/debit note,Resolved
+EXC-00149,INV-001449,INL-001524,POL-001325,S37,QUANTITY - billed above accepted,2370.37,2025-03-24,2025-03-28,Credit/debit note,Resolved
+EXC-00150,INV-001451,INL-001526,POL-001560,S38,DISCOUNT - agreed discount missing,114.48,2025-03-23,2025-03-31,Credit/debit note,Resolved
+EXC-00151,INV-001456,INL-001531,POL-001532,S07,DISCOUNT - agreed discount missing,1870.3,2025-03-24,2025-04-02,Credit/debit note,Resolved
+EXC-00152,INV-001484,INL-001559,POL-001603,S29,DISCOUNT - agreed discount missing,144.06,2025-03-24,2025-03-31,Credit/debit note,Resolved
+EXC-00153,INV-001497,INL-001573,POL-001540,S21,QUANTITY - billed above accepted,577.63,2025-03-27,2025-04-11,Credit/debit note,Resolved
+EXC-00154,INV-001503,INL-001580,POL-001505,S32,DISCOUNT - agreed discount missing,96.82,2025-03-26,2025-04-10,Credit/debit note,Resolved
+EXC-00155,INV-001539,INL-001619,POL-001717,S35,DISCOUNT - agreed discount missing,91.33,2025-03-27,2025-04-07,Credit/debit note,Resolved
+EXC-00156,INV-001547,INL-001627,POL-000841,S06,PRICE - invoice above PO,2269.9,2025-03-30,2025-04-20,Accepted and paid (leakage),Resolved
+EXC-00157,INV-001553,INL-001633,POL-001390,S37,DISCOUNT - agreed discount missing,47.89,2025-03-29,2025-04-08,Accepted and paid (leakage),Resolved
+EXC-00158,INV-001558,INL-001638,POL-001577,S07,DISCOUNT - agreed discount missing,996.5,2025-03-29,2025-04-02,Credit/debit note,Resolved
+EXC-00159,INV-001566,INL-001646,POL-001459,S36,QUANTITY - billed above accepted,2690.31,2025-03-29,2025-04-09,Credit/debit note,Resolved
+EXC-00160,INV-001569,INL-001649,POL-001627,S46,DISCOUNT - agreed discount missing,774.7,2025-03-30,2025-04-06,Credit/debit note,Resolved
+EXC-00161,INV-001573,INL-001653,POL-001634,S17,QUANTITY - billed above accepted,73160.0,2025-03-30,2025-04-09,Credit/debit note,Resolved
+EXC-00162,INV-001573,INL-001653,POL-001634,S17,PRICE - invoice above PO,4366.0,2025-04-01,2025-04-20,Credit/debit note,Resolved
+EXC-00163,INV-001584,INL-001667,POL-001513,S38,DISCOUNT - agreed discount missing,64.39,2025-03-30,2025-04-17,Credit/debit note,Resolved
+EXC-00164,INV-001588,INL-001671,POL-001626,S46,DISCOUNT - agreed discount missing,387.35,2025-03-30,2025-04-05,Credit/debit note,Resolved
+EXC-00165,INV-001594,INL-001677,POL-001486,S21,PRICE - invoice above PO,793.69,2025-04-01,2025-04-03,Credit/debit note,Resolved
+EXC-00166,INV-001610,INL-001693,POL-001716,S33,PRICE - invoice above PO,305.47,2025-04-03,2025-04-08,Credit/debit note,Resolved
+EXC-00167,INV-001642,INL-001729,POL-000896,S02,QUANTITY - billed above accepted,28852.71,2025-04-05,2025-04-12,Credit/debit note,Resolved
+EXC-00168,INV-001650,INL-001737,POL-001113,S01,DISCOUNT - agreed discount missing,4051.79,2025-04-07,2025-04-27,Credit/debit note,Resolved
+EXC-00169,INV-001677,INL-001765,POL-001728,S42,PRICE - invoice above PO,816.95,2025-04-08,2025-04-15,Accepted and paid (leakage),Resolved
+EXC-00170,INV-001678,INL-001766,POL-001731,S44,QUANTITY - billed above accepted,6315.35,2025-04-06,2025-05-03,Credit/debit note,Resolved
+EXC-00171,INV-001679,INL-001767,POL-001739,S04,QUANTITY - billed above accepted,51252.23,2025-04-08,2025-04-30,Credit/debit note,Resolved
+EXC-00172,INV-001681,INL-001769,POL-001738,S08,PRICE - invoice above PO,1087.37,2025-04-07,2025-04-14,Accepted and paid (leakage),Resolved
+EXC-00173,INV-001685,INL-001773,POL-001805,S29,DISCOUNT - agreed discount missing,44.93,2025-04-07,2025-04-10,Credit/debit note,Resolved
+EXC-00174,INV-001695,INL-001783,POL-001687,S19,PRICE - invoice above PO,1106.79,2025-04-09,2025-04-24,Credit/debit note,Resolved
+EXC-00175,INV-001710,INL-001801,POL-001798,S23,TAX - wrong rate,96.26,2025-04-10,2025-04-30,Credit/debit note,Resolved
+EXC-00176,INV-001715,INL-001806,POL-001827,S41,PRICE - invoice above PO,604.35,2025-04-10,2025-04-17,Accepted and paid (leakage),Resolved
+EXC-00177,INV-001737,INL-001830,POL-001747,S08,QUANTITY - billed above accepted,25399.96,2025-04-13,2025-04-20,Credit/debit note,Resolved
+EXC-00178,INV-001774,INL-001868,POL-001052,S02,DISCOUNT - agreed discount missing,5065.86,2025-04-15,2025-04-18,Credit/debit note,Resolved
+EXC-00179,INV-001787,INL-001881,POL-001866,S36,DISCOUNT - agreed discount missing,446.93,2025-04-16,2025-05-09,Credit/debit note,Resolved
+EXC-00180,INV-001789,INL-001883,POL-001335,S39,DISCOUNT - agreed discount missing,880.4,2025-04-16,2025-04-21,Accepted and paid (leakage),Resolved
+EXC-00181,INV-001794,INL-001888,POL-001575,S06,PRICE - invoice above PO,5102.5,2025-04-15,2025-04-29,Credit/debit note,Resolved
+EXC-00182,INV-001795,INL-001889,POL-001836,S07,DISCOUNT - agreed discount missing,935.15,2025-04-16,2025-05-07,Credit/debit note,Resolved
+EXC-00183,INV-001805,INL-001899,POL-001953,S35,DISCOUNT - agreed discount missing,225.63,2025-04-17,2025-04-23,Credit/debit note,Resolved
+EXC-00184,INV-001811,INL-001905,POL-001801,S26,QUANTITY - billed above accepted,1829.98,2025-04-18,2025-05-12,Credit/debit note,Resolved
+EXC-00185,INV-001839,INL-001935,POL-001911,S36,DISCOUNT - agreed discount missing,154.71,2025-04-19,2025-04-22,Accepted and paid (leakage),Resolved
+EXC-00186,INV-001849,INL-001945,POL-001654,S23,TAX - wrong rate,477.72,2025-04-19,2025-05-03,Credit/debit note,Resolved
+EXC-00187,INV-001871,INL-001969,POL-001724,S39,DISCOUNT - agreed discount missing,124.65,2025-04-23,2025-04-27,Credit/debit note,Resolved
+EXC-00188,INV-001877,INL-001975,POL-001935,S22,DISCOUNT - agreed discount missing,238.13,2025-04-22,2025-04-29,Accepted and paid (leakage),Resolved
+EXC-00189,INV-001885,INL-001983,POL-001995,S38,QUANTITY - billed above accepted,317.99,2025-04-23,2025-04-27,Credit/debit note,Resolved
+EXC-00190,INV-001916,INL-002014,POL-002008,S07,DISCOUNT - agreed discount missing,935.15,2025-04-26,2025-05-17,Credit/debit note,Resolved
+EXC-00191,INV-001928,INL-002027,POL-001176,S02,DISCOUNT - agreed discount missing,3940.11,2025-04-26,2025-05-03,Accepted and paid (leakage),Resolved
+EXC-00192,INV-001929,INL-002028,POL-001929,S04,PRICE - invoice above PO,443.68,2025-04-28,2025-05-21,Credit/debit note,Resolved
+EXC-00193,INV-001940,INL-002040,POL-001833,S04,DISCOUNT - agreed discount missing,303.33,2025-04-28,2025-04-30,Credit/debit note,Resolved
+EXC-00194,INV-001944,INL-002044,POL-001970,S22,PRICE - invoice above PO,311.93,2025-04-27,2025-05-12,Credit/debit note,Resolved
+EXC-00195,INV-001950,INL-002050,POL-001985,S31,QUANTITY - billed above accepted,464.15,2025-04-29,2025-05-15,Credit/debit note,Resolved
+EXC-00196,INV-001968,INL-002068,POL-002061,S21,DISCOUNT - agreed discount missing,487.97,2025-04-29,2025-05-01,Credit/debit note,Resolved
+EXC-00197,INV-001980,INL-002080,POL-001994,S37,PRICE - invoice above PO,604.6,2025-05-01,2025-05-13,Credit/debit note,Resolved
+EXC-00198,INV-001995,INL-002096,POL-001405,S02,DISCOUNT - agreed discount missing,2258.25,2025-05-01,2025-05-12,Accepted and paid (leakage),Resolved
+EXC-00199,INV-001997,INL-002098,POL-002051,S07,PRICE - invoice above PO,1452.88,2025-05-01,2025-05-22,Credit/debit note,Resolved
+EXC-00200,INV-002013,INL-002115,POL-002056,S08,PRICE - invoice above PO,2060.28,2025-05-03,2025-05-20,Credit/debit note,Resolved
+EXC-00201,INV-002015,INL-002117,POL-002105,S22,PRICE - invoice above PO,157.51,2025-05-03,2025-05-22,Credit/debit note,Resolved
+EXC-00202,INV-002024,INL-002126,POL-002020,S22,DISCOUNT - agreed discount missing,119.06,2025-05-04,2025-06-04,Accepted and paid (leakage),Resolved
+EXC-00203,INV-002030,INL-002132,POL-002169,S38,DISCOUNT - agreed discount missing,364.89,2025-05-04,2025-05-21,Credit/debit note,Resolved
+EXC-00204,INV-002056,INL-002160,POL-002093,S07,DISCOUNT - agreed discount missing,691.45,2025-05-06,2025-05-14,Credit/debit note,Resolved
+EXC-00205,INV-002062,INL-002166,POL-002070,S27,DISCOUNT - agreed discount missing,107.47,2025-05-08,2025-05-10,Credit/debit note,Resolved
+EXC-00206,INV-002068,INL-002172,POL-002088,S47,DISCOUNT - agreed discount missing,814.28,2025-05-07,2025-05-23,Credit/debit note,Resolved
+EXC-00207,INV-002077,INL-002182,POL-002126,S36,PRICE - invoice above PO,263.0,2025-05-08,2025-05-19,Accepted and paid (leakage),Resolved
+EXC-00208,INV-002085,INL-002190,POL-002162,S31,QUANTITY - billed above accepted,9944.42,2025-05-08,2025-05-11,Credit/debit note,Resolved
+EXC-00209,INV-002094,INL-002200,POL-002086,S45,PRICE - invoice above PO,231.23,2025-05-09,2025-05-19,Credit/debit note,Resolved
+EXC-00210,INV-002097,INL-002204,POL-002093,S07,DISCOUNT - agreed discount missing,121.85,2025-05-09,2025-05-17,Accepted and paid (leakage),Resolved
+EXC-00211,INV-002105,INL-002212,POL-002076,S33,DISCOUNT - agreed discount missing,148.62,2025-05-09,2025-05-18,Accepted and paid (leakage),Resolved
+EXC-00212,INV-002109,INL-002216,POL-001411,S01,DISCOUNT - agreed discount missing,659.47,2025-05-10,2025-05-24,Credit/debit note,Resolved
+EXC-00213,INV-002110,INL-002217,POL-001680,S01,DISCOUNT - agreed discount missing,2065.3,2025-05-11,2025-06-01,Credit/debit note,Resolved
+EXC-00214,INV-002127,INL-002236,POL-002183,S07,DISCOUNT - agreed discount missing,935.15,2025-05-12,2025-05-16,Credit/debit note,Resolved
+EXC-00215,INV-002128,INL-002237,POL-002229,S07,DISCOUNT - agreed discount missing,588.08,2025-05-13,2025-05-17,Credit/debit note,Resolved
+EXC-00216,INV-002129,INL-002238,POL-002232,S21,DISCOUNT - agreed discount missing,123.18,2025-05-12,2025-05-24,Credit/debit note,Resolved
+EXC-00217,INV-002137,INL-002246,POL-002256,S32,DISCOUNT - agreed discount missing,61.61,2025-05-11,2025-05-28,Accepted and paid (leakage),Resolved
+EXC-00218,INV-002146,INL-002255,POL-002027,S27,PRICE - invoice above PO,481.89,2025-05-13,2025-05-16,Credit/debit note,Resolved
+EXC-00219,INV-002199,INL-002308,POL-002258,S33,DISCOUNT - agreed discount missing,91.2,2025-05-18,2025-05-25,Accepted and paid (leakage),Resolved
+EXC-00220,INV-002207,INL-002316,POL-002320,S07,QUANTITY - billed above accepted,77234.83,2025-05-18,2025-06-06,Credit/debit note,Resolved
+EXC-00221,INV-002229,INL-002339,POL-002313,S39,DISCOUNT - agreed discount missing,48.2,2025-05-20,2025-06-14,Credit/debit note,Resolved
+EXC-00222,INV-002234,INL-002344,POL-001405,S02,PRICE - invoice above PO,4804.83,2025-05-19,2025-06-12,Accepted and paid (leakage),Resolved
+EXC-00223,INV-002235,INL-002345,POL-001832,S03,PRICE - invoice above PO,3056.56,2025-05-19,2025-06-01,Credit/debit note,Resolved
+EXC-00224,INV-002242,INL-002352,POL-002361,S38,DISCOUNT - agreed discount missing,118.05,2025-05-19,2025-05-31,Credit/debit note,Resolved
+EXC-00225,INV-002257,INL-002367,POL-002373,S53,DISCOUNT - agreed discount missing,674.27,2025-05-20,2025-06-03,Accepted and paid (leakage),Resolved
+EXC-00226,INV-002258,INL-002368,POL-001927,S01,DISCOUNT - agreed discount missing,5132.58,2025-05-21,2025-06-14,Credit/debit note,Resolved
+EXC-00227,INV-002269,INL-002381,POL-002452,S32,PRICE - invoice above PO,298.42,2025-05-22,2025-06-20,Accepted and paid (leakage),Resolved
+EXC-00228,INV-002287,INL-002400,POL-002401,S37,DISCOUNT - agreed discount missing,117.79,2025-05-24,2025-06-04,Credit/debit note,Resolved
+EXC-00229,INV-002288,INL-002401,POL-002044,S42,QUANTITY - billed above accepted,5184.27,2025-05-22,2025-05-26,Credit/debit note,Resolved
+EXC-00230,INV-002304,INL-002417,POL-002340,S29,DISCOUNT - agreed discount missing,134.79,2025-05-25,2025-05-31,Accepted and paid (leakage),Resolved
+EXC-00231,INV-002327,INL-002444,POL-002420,S08,PRICE - invoice above PO,4349.48,2025-05-27,2025-06-03,Credit/debit note,Resolved
+EXC-00232,INV-002332,INL-002449,POL-002390,S25,PRICE - invoice above PO,270.8,2025-05-28,2025-06-01,Accepted and paid (leakage),Resolved
+EXC-00233,INV-002334,INL-002451,POL-002392,S29,PRICE - invoice above PO,1060.68,2025-05-26,2025-06-11,Credit/debit note,Resolved
+EXC-00234,INV-002341,INL-002458,POL-001781,S20,DISCOUNT - agreed discount missing,528.78,2025-05-28,2025-06-21,Credit/debit note,Resolved
+EXC-00235,INV-002383,INL-002501,POL-002333,S22,DISCOUNT - agreed discount missing,119.54,2025-06-01,2025-06-09,Accepted and paid (leakage),Resolved
+EXC-00236,INV-002389,INL-002508,POL-002537,S31,DISCOUNT - agreed discount missing,199.12,2025-05-31,2025-06-13,Accepted and paid (leakage),Resolved
+EXC-00237,INV-002408,INL-002527,POL-002505,S36,DISCOUNT - agreed discount missing,154.71,2025-05-31,2025-06-14,Credit/debit note,Resolved
+EXC-00238,INV-002440,INL-002563,POL-002274,S42,QUANTITY - billed above accepted,5184.27,2025-06-04,2025-06-07,Credit/debit note,Resolved
+EXC-00239,INV-002450,INL-002574,POL-002561,S30,DISCOUNT - agreed discount missing,113.5,2025-06-05,2025-06-15,Accepted and paid (leakage),Resolved
+EXC-00240,INV-002461,INL-002586,POL-002557,S47,DISCOUNT - agreed discount missing,610.71,2025-06-05,2025-06-15,Credit/debit note,Resolved
+EXC-00241,INV-002478,INL-002603,POL-002534,S29,QUANTITY - billed above accepted,4801.99,2025-06-07,2025-06-22,Credit/debit note,Resolved
+EXC-00242,INV-002478,INL-002603,POL-002534,S29,DISCOUNT - agreed discount missing,288.12,2025-06-09,2025-06-17,Credit/debit note,Resolved
+EXC-00243,INV-002479,INL-002604,POL-002580,S29,DISCOUNT - agreed discount missing,134.79,2025-06-09,2025-06-16,Accepted and paid (leakage),Resolved
+EXC-00244,INV-002492,INL-002617,POL-002623,S31,DISCOUNT - agreed discount missing,51.06,2025-06-08,2025-06-19,Accepted and paid (leakage),Resolved
+EXC-00245,INV-002493,INL-002619,POL-002547,S37,QUANTITY - billed above accepted,3365.55,2025-06-09,2025-07-09,Credit/debit note,Resolved
+EXC-00246,INV-002498,INL-002624,POL-002368,S42,PRICE - invoice above PO,926.35,2025-06-09,2025-07-02,Accepted and paid (leakage),Resolved
+EXC-00247,INV-002506,INL-002632,POL-002620,S31,DISCOUNT - agreed discount missing,365.06,2025-06-10,2025-06-23,Credit/debit note,Resolved
+EXC-00248,INV-002525,INL-002652,POL-002563,S08,DISCOUNT - agreed discount missing,916.86,2025-06-12,2025-06-17,Credit/debit note,Resolved
+EXC-00249,INV-002530,INL-002657,POL-002389,S24,QUANTITY - billed above accepted,27157.7,2025-06-12,2025-06-16,Credit/debit note,Resolved
+EXC-00250,INV-002531,INL-002658,POL-002613,S26,DISCOUNT - agreed discount missing,250.29,2025-06-14,2025-06-25,Credit/debit note,Resolved
+EXC-00251,INV-002535,INL-002662,POL-002629,S38,QUANTITY - billed above accepted,1465.12,2025-06-12,2025-06-22,Credit/debit note,Resolved
+EXC-00252,INV-002543,INL-002670,POL-002693,S27,PRICE - invoice above PO,81.63,2025-06-13,2025-07-12,Credit/debit note,Resolved
+EXC-00253,INV-002553,INL-002680,POL-002596,S44,PRICE - invoice above PO,326.31,2025-06-15,2025-07-02,Credit/debit note,Resolved
+EXC-00254,INV-002559,INL-002686,POL-002448,S31,DISCOUNT - agreed discount missing,6.96,2025-06-14,2025-07-11,Credit/debit note,Resolved
+EXC-00255,INV-002565,INL-002692,POL-002675,S47,DISCOUNT - agreed discount missing,814.28,2025-06-14,2025-06-24,Credit/debit note,Resolved
+EXC-00256,INV-002580,INL-002708,POL-002426,S19,DISCOUNT - agreed discount missing,1005.68,2025-06-18,2025-06-21,Accepted and paid (leakage),Resolved
+EXC-00257,INV-002590,INL-002718,POL-002554,S42,PRICE - invoice above PO,877.71,2025-06-18,2025-07-17,Accepted and paid (leakage),Resolved
+EXC-00258,INV-002600,INL-002728,POL-002553,S40,DISCOUNT - agreed discount missing,520.93,2025-06-17,2025-07-04,Credit/debit note,Resolved
+EXC-00259,INV-002631,INL-002761,POL-002528,S25,QUANTITY - billed above accepted,24555.38,2025-06-20,2025-06-22,Credit/debit note,Resolved
+EXC-00260,INV-002634,INL-002765,POL-002786,S30,QUANTITY - billed above accepted,7057.24,2025-06-20,2025-07-27,Credit/debit note,Resolved
+EXC-00261,INV-002634,INL-002765,POL-002786,S30,PRICE - invoice above PO,247.45,2025-06-21,2025-07-05,Accepted and paid (leakage),Resolved
+EXC-00262,INV-002646,INL-002777,POL-002708,S38,DISCOUNT - agreed discount missing,243.26,2025-06-21,2025-07-04,Credit/debit note,Resolved
+EXC-00263,INV-002658,INL-002789,POL-002691,S27,PRICE - invoice above PO,357.26,2025-06-22,2025-07-24,Credit/debit note,Resolved
+EXC-00264,INV-002671,INL-002803,POL-002762,S19,PRICE - invoice above PO,539.21,2025-06-24,2025-07-23,Credit/debit note,Resolved
+EXC-00265,INV-002676,INL-002810,POL-002822,S27,QUANTITY - billed above accepted,697.31,2025-06-23,2025-07-08,Credit/debit note,Resolved
+EXC-00266,INV-002684,INL-002818,POL-002726,S22,PRICE - invoice above PO,224.02,2025-06-25,2025-07-04,Credit/debit note,Resolved
+EXC-00267,INV-002711,INL-002846,POL-002511,S43,TAX - wrong rate,104.27,2025-06-27,2025-07-05,Credit/debit note,Resolved
+EXC-00268,INV-002714,INL-002849,POL-002816,S22,DISCOUNT - agreed discount missing,54.57,2025-06-26,2025-07-16,Accepted and paid (leakage),Resolved
+EXC-00269,INV-002716,INL-002851,POL-002444,S29,DISCOUNT - agreed discount missing,492.43,2025-06-26,2025-07-10,Accepted and paid (leakage),Resolved
+EXC-00270,INV-002738,INL-002874,POL-002817,S23,PRICE - invoice above PO,119.27,2025-06-28,2025-07-09,Credit/debit note,Resolved
+EXC-00271,INV-002750,INL-002886,POL-002790,S31,PRICE - invoice above PO,344.94,2025-06-30,2025-07-08,Accepted and paid (leakage),Resolved
+EXC-00272,INV-002795,INL-002933,POL-002901,S51,DISCOUNT - agreed discount missing,279.6,2025-07-01,2025-07-03,Credit/debit note,Resolved
+EXC-00273,INV-002802,INL-002940,POL-002909,S30,QUANTITY - billed above accepted,7331.58,2025-07-03,2025-08-01,Credit/debit note,Resolved
+EXC-00274,INV-002802,INL-002940,POL-002909,S30,PRICE - invoice above PO,387.28,2025-07-03,2025-07-12,Accepted and paid (leakage),Resolved
+EXC-00275,INV-002804,INL-002942,POL-002890,S44,QUANTITY - billed above accepted,7217.54,2025-07-02,2025-07-22,Credit/debit note,Resolved
+EXC-00276,INV-002824,INL-002962,POL-002873,S31,DISCOUNT - agreed discount missing,35.66,2025-07-05,2025-07-13,Credit/debit note,Resolved
+EXC-00277,INV-002831,INL-002970,POL-002767,S22,PRICE - invoice above PO,422.57,2025-07-07,2025-07-22,Accepted and paid (leakage),Resolved
+EXC-00278,INV-002845,INL-002984,POL-002605,S03,PRICE - invoice above PO,8970.63,2025-07-07,2025-07-23,Credit/debit note,Resolved
+EXC-00279,INV-002853,INL-002992,POL-002910,S30,QUANTITY - billed above accepted,2213.18,2025-07-08,2025-07-17,Credit/debit note,Resolved
+EXC-00280,INV-002854,INL-002993,POL-002949,S30,QUANTITY - billed above accepted,1144.93,2025-07-08,2025-07-21,Credit/debit note,Resolved
+EXC-00281,INV-002859,INL-002998,POL-002967,S52,DISCOUNT - agreed discount missing,182.41,2025-07-08,2025-07-29,Credit/debit note,Resolved
+EXC-00282,INV-002861,INL-003000,POL-002844,S05,TAX - wrong rate,268.04,2025-07-09,2025-07-23,Credit/debit note,Resolved
+EXC-00283,INV-002862,INL-003002,POL-002981,S23,QUANTITY - billed above accepted,3332.27,2025-07-09,2025-07-15,Credit/debit note,Resolved
+EXC-00284,INV-002872,INL-003012,POL-002847,S07,DISCOUNT - agreed discount missing,935.15,2025-07-09,2025-07-19,Credit/debit note,Resolved
+EXC-00285,INV-002893,INL-003033,POL-002834,S42,DISCOUNT - agreed discount missing,52.9,2025-07-12,2025-08-16,Accepted and paid (leakage),Resolved
+EXC-00286,INV-002915,INL-003055,POL-002749,S42,DISCOUNT - agreed discount missing,105.8,2025-07-14,2025-07-30,Credit/debit note,Resolved
+EXC-00287,INV-002933,INL-003073,POL-003042,S44,QUANTITY - billed above accepted,1804.39,2025-07-15,2025-08-09,Credit/debit note,Resolved
+EXC-00288,INV-002938,INL-003080,POL-002942,S27,PRICE - invoice above PO,1158.85,2025-07-16,2025-07-18,Credit/debit note,Resolved
+EXC-00289,INV-002954,INL-003096,POL-002994,S36,QUANTITY - billed above accepted,8152.44,2025-07-18,2025-08-02,Credit/debit note,Resolved
+EXC-00290,INV-002959,INL-003101,POL-003051,S53,DISCOUNT - agreed discount missing,337.14,2025-07-17,2025-08-14,Accepted and paid (leakage),Resolved
+EXC-00291,INV-002965,INL-003107,POL-003025,S31,DISCOUNT - agreed discount missing,165.94,2025-07-17,2025-08-09,Credit/debit note,Resolved
+EXC-00292,INV-002984,INL-003126,POL-003077,S30,PRICE - invoice above PO,211.55,2025-07-20,2025-08-15,Credit/debit note,Resolved
+EXC-00293,INV-002992,INL-003135,POL-002933,S07,DISCOUNT - agreed discount missing,588.08,2025-07-20,2025-07-25,Accepted and paid (leakage),Resolved
+EXC-00294,INV-002995,INL-003139,POL-003065,S21,DISCOUNT - agreed discount missing,155.82,2025-07-20,2025-07-23,Credit/debit note,Resolved
+EXC-00295,INV-003014,INL-003159,POL-003028,S32,PRICE - invoice above PO,88.45,2025-07-22,2025-08-08,Accepted and paid (leakage),Resolved
+EXC-00296,INV-003019,INL-003164,POL-003002,S07,DISCOUNT - agreed discount missing,1870.3,2025-07-24,2025-08-04,Credit/debit note,Resolved
+EXC-00297,INV-003024,INL-003170,POL-003076,S30,QUANTITY - billed above accepted,572.47,2025-07-23,2025-08-02,Credit/debit note,Resolved
+EXC-00298,INV-003034,INL-003181,POL-003052,S08,PRICE - invoice above PO,3319.34,2025-07-23,2025-07-29,Credit/debit note,Resolved
+EXC-00299,INV-003037,INL-003184,POL-003097,S21,DISCOUNT - agreed discount missing,155.82,2025-07-24,2025-08-20,Accepted and paid (leakage),Resolved
+EXC-00300,INV-003038,INL-003186,POL-003010,S22,DISCOUNT - agreed discount missing,240.99,2025-07-25,2025-07-27,Credit/debit note,Resolved
+EXC-00301,INV-003039,INL-003187,POL-003186,S23,DISCOUNT - agreed discount missing,34.0,2025-07-25,2025-08-07,Credit/debit note,Resolved
+EXC-00302,INV-003052,INL-003200,POL-003110,S29,QUANTITY - billed above accepted,1911.06,2025-07-26,2025-08-22,Credit/debit note,Resolved
+EXC-00303,INV-003062,INL-003210,POL-003008,S21,PRICE - invoice above PO,183.67,2025-07-27,2025-08-10,Credit/debit note,Resolved
+EXC-00304,INV-003071,INL-003220,POL-003180,S21,DISCOUNT - agreed discount missing,155.82,2025-07-27,2025-08-16,Credit/debit note,Resolved
+EXC-00305,INV-003073,INL-003223,POL-003161,S32,DISCOUNT - agreed discount missing,176.03,2025-07-28,2025-08-10,Credit/debit note,Resolved
+EXC-00306,INV-003082,INL-003232,POL-003107,S27,DISCOUNT - agreed discount missing,143.3,2025-07-29,2025-08-12,Credit/debit note,Resolved
+EXC-00307,INV-003104,INL-003256,POL-003147,S08,DISCOUNT - agreed discount missing,1833.72,2025-07-29,2025-09-05,Credit/debit note,Resolved
+EXC-00308,INV-003105,INL-003257,POL-003229,S20,QUANTITY - billed above accepted,4230.93,2025-07-31,2025-08-06,Credit/debit note,Resolved
+EXC-00309,INV-003116,INL-003269,POL-003101,S24,PRICE - invoice above PO,645.72,2025-07-30,2025-08-10,Credit/debit note,Resolved
+EXC-00310,INV-003156,INL-003313,POL-003310,S21,DISCOUNT - agreed discount missing,77.91,2025-08-04,2025-08-16,Credit/debit note,Resolved
+EXC-00311,INV-003178,INL-003336,POL-003286,S36,DISCOUNT - agreed discount missing,135.87,2025-08-05,2025-08-17,Accepted and paid (leakage),Resolved
+EXC-00312,INV-003185,INL-003343,POL-003019,S27,PRICE - invoice above PO,261.18,2025-08-07,2025-08-16,Accepted and paid (leakage),Resolved
+EXC-00313,INV-003193,INL-003351,POL-003312,S25,QUANTITY - billed above accepted,13754.53,2025-08-06,2025-08-17,Credit/debit note,Resolved
+EXC-00314,INV-003202,INL-003360,POL-003314,S27,QUANTITY - billed above accepted,697.31,2025-08-09,2025-08-31,Credit/debit note,Resolved
+EXC-00315,INV-003204,INL-003362,POL-003273,S31,DISCOUNT - agreed discount missing,431.43,2025-08-07,2025-09-03,Credit/debit note,Resolved
+EXC-00316,INV-003209,INL-003368,POL-003167,S42,QUANTITY - billed above accepted,5184.27,2025-08-09,2025-08-20,Credit/debit note,Resolved
+EXC-00317,INV-003213,INL-003372,POL-003262,S21,DISCOUNT - agreed discount missing,93.49,2025-08-10,2025-08-15,Credit/debit note,Resolved
+EXC-00318,INV-003257,INL-003418,POL-003400,S28,QUANTITY - billed above accepted,1296.05,2025-08-14,2025-08-16,Credit/debit note,Resolved
+EXC-00319,INV-003260,INL-003421,POL-003258,S07,DISCOUNT - agreed discount missing,260.91,2025-08-13,2025-09-04,Accepted and paid (leakage),Resolved
+EXC-00320,INV-003283,INL-003444,POL-003447,S21,DISCOUNT - agreed discount missing,124.18,2025-08-16,2025-09-19,Credit/debit note,Resolved
+EXC-00321,INV-003290,INL-003451,POL-003321,S32,QUANTITY - billed above accepted,812.85,2025-08-15,2025-09-08,Credit/debit note,Resolved
+EXC-00322,INV-003294,INL-003455,POL-003371,S41,DISCOUNT - agreed discount missing,33.77,2025-08-14,2025-08-27,Accepted and paid (leakage),Resolved
+EXC-00323,INV-003301,INL-003462,POL-003486,S24,TAX - wrong rate,66.77,2025-08-16,2025-09-02,Accepted and paid (leakage),Resolved
+EXC-00324,INV-003309,INL-003470,POL-003411,S31,TAX - wrong rate,43.18,2025-08-17,2025-08-26,Credit/debit note,Resolved
+EXC-00325,INV-003312,INL-003473,POL-003372,S41,PRICE - invoice above PO,61.1,2025-08-17,2025-08-25,Credit/debit note,Resolved
+EXC-00326,INV-003328,INL-003489,POL-003438,S07,DISCOUNT - agreed discount missing,935.15,2025-08-17,2025-08-29,Accepted and paid (leakage),Resolved
+EXC-00327,INV-003333,INL-003494,POL-003358,S29,DISCOUNT - agreed discount missing,288.12,2025-08-18,2025-08-21,Credit/debit note,Resolved
+EXC-00328,INV-003344,INL-003505,POL-003450,S23,DISCOUNT - agreed discount missing,90.67,2025-08-18,2025-09-12,Credit/debit note,Resolved
+EXC-00329,INV-003346,INL-003507,POL-002946,S28,TAX - wrong rate,397.22,2025-08-19,2025-08-21,Credit/debit note,Resolved
+EXC-00330,INV-003357,INL-003518,POL-003424,S41,PRICE - invoice above PO,759.7,2025-08-19,2025-08-31,Accepted and paid (leakage),Resolved
+EXC-00331,INV-003393,INL-003555,POL-003070,S27,QUANTITY - billed above accepted,11278.88,2025-08-23,2025-09-13,Credit/debit note,Resolved
+EXC-00332,INV-003397,INL-003559,POL-003504,S30,QUANTITY - billed above accepted,2269.93,2025-08-21,2025-09-04,Credit/debit note,Resolved
+EXC-00333,INV-003400,INL-003564,POL-003554,S37,QUANTITY - billed above accepted,2169.41,2025-08-22,2025-08-27,Credit/debit note,Resolved
+EXC-00334,INV-003402,INL-003566,POL-003294,S49,QUANTITY - billed above accepted,108436.9,2025-08-21,2025-09-05,Credit/debit note,Resolved
+EXC-00335,INV-003405,INL-003569,POL-003392,S21,DISCOUNT - agreed discount missing,124.18,2025-08-24,2025-09-08,Credit/debit note,Resolved
+EXC-00336,INV-003412,INL-003576,POL-003409,S31,PRICE - invoice above PO,63.96,2025-08-24,2025-09-08,Credit/debit note,Resolved
+EXC-00337,INV-003432,INL-003596,POL-003561,S44,QUANTITY - billed above accepted,1804.39,2025-08-25,2025-09-03,Credit/debit note,Resolved
+EXC-00338,INV-003436,INL-003600,POL-003546,S31,PRICE - invoice above PO,1307.14,2025-08-26,2025-09-17,Credit/debit note,Resolved
+EXC-00339,INV-003450,INL-003615,POL-003443,S04,PRICE - invoice above PO,898.87,2025-08-28,2025-08-30,Credit/debit note,Resolved
+EXC-00340,INV-003465,INL-003631,POL-003574,S27,PRICE - invoice above PO,135.02,2025-08-27,2025-09-05,Credit/debit note,Resolved
+EXC-00341,INV-003473,INL-003639,POL-003307,S08,DISCOUNT - agreed discount missing,784.1,2025-08-29,2025-09-11,Credit/debit note,Resolved
+EXC-00342,INV-003479,INL-003645,POL-003414,S33,PRICE - invoice above PO,133.74,2025-08-30,2025-09-08,Accepted and paid (leakage),Resolved
+EXC-00343,INV-003479,INL-003645,POL-003414,S33,DISCOUNT - agreed discount missing,33.03,2025-08-30,2025-09-12,Accepted and paid (leakage),Resolved
+EXC-00344,INV-003481,INL-003647,POL-003588,S38,PRICE - invoice above PO,329.2,2025-08-28,2025-09-09,Credit/debit note,Resolved
+EXC-00345,INV-003508,INL-003674,POL-003444,S05,DISCOUNT - agreed discount missing,1204.73,2025-09-02,2025-09-12,Accepted and paid (leakage),Resolved
+EXC-00346,INV-003515,INL-003681,POL-003587,S38,QUANTITY - billed above accepted,1388.01,2025-08-31,2025-09-14,Credit/debit note,Resolved
+EXC-00347,INV-003521,INL-003688,POL-003457,S29,PRICE - invoice above PO,77.57,2025-09-02,2025-09-14,Accepted and paid (leakage),Resolved
+EXC-00348,INV-003531,INL-003698,POL-003631,S30,TAX - wrong rate,33.96,2025-09-04,2025-09-15,Credit/debit note,Resolved
+EXC-00349,INV-003539,INL-003706,POL-003652,S47,DISCOUNT - agreed discount missing,814.28,2025-09-04,2025-09-07,Credit/debit note,Resolved
+EXC-00350,INV-003540,INL-003707,POL-003598,S48,DISCOUNT - agreed discount missing,757.39,2025-09-02,2025-09-04,Accepted and paid (leakage),Resolved
+EXC-00351,INV-003542,INL-003710,POL-003604,S07,DISCOUNT - agreed discount missing,588.08,2025-09-03,2025-09-12,Credit/debit note,Resolved
+EXC-00352,INV-003548,INL-003716,POL-003667,S27,QUANTITY - billed above accepted,690.34,2025-09-05,2025-09-13,Credit/debit note,Resolved
+EXC-00353,INV-003557,INL-003726,POL-003576,S27,QUANTITY - billed above accepted,3486.55,2025-09-06,2025-09-19,Credit/debit note,Resolved
+EXC-00354,INV-003565,INL-003734,POL-003601,S05,PRICE - invoice above PO,1350.94,2025-09-06,2025-09-10,Credit/debit note,Resolved
+EXC-00355,INV-003570,INL-003739,POL-003573,S27,QUANTITY - billed above accepted,5731.94,2025-09-07,2025-09-24,Credit/debit note,Resolved
+EXC-00356,INV-003571,INL-003740,POL-003668,S27,DISCOUNT - agreed discount missing,69.73,2025-09-08,2025-10-10,Credit/debit note,Resolved
+EXC-00357,INV-003574,INL-003743,POL-003671,S29,DISCOUNT - agreed discount missing,144.06,2025-09-06,2025-10-19,Accepted and paid (leakage),Resolved
+EXC-00358,INV-003586,INL-003756,POL-003563,S05,PRICE - invoice above PO,1758.88,2025-09-08,2025-09-30,Credit/debit note,Resolved
+EXC-00359,INV-003587,INL-003757,POL-003657,S07,DISCOUNT - agreed discount missing,2352.33,2025-09-09,2025-09-20,Accepted and paid (leakage),Resolved
+EXC-00360,INV-003595,INL-003765,POL-003681,S36,QUANTITY - billed above accepted,8967.69,2025-09-09,2025-09-15,Credit/debit note,Resolved
+EXC-00361,INV-003604,INL-003774,POL-003532,S25,DISCOUNT - agreed discount missing,373.94,2025-09-09,2025-09-22,Accepted and paid (leakage),Resolved
+EXC-00362,INV-003620,INL-003791,POL-003664,S21,DISCOUNT - agreed discount missing,491.92,2025-09-10,2025-09-15,Credit/debit note,Resolved
+EXC-00363,INV-003628,INL-003799,POL-003513,S38,DISCOUNT - agreed discount missing,31.0,2025-09-11,2025-09-30,Credit/debit note,Resolved
+EXC-00364,INV-003633,INL-003804,POL-003739,S50,DISCOUNT - agreed discount missing,584.56,2025-09-10,2025-09-25,Credit/debit note,Resolved
+EXC-00365,INV-003635,INL-003806,POL-003693,S07,QUANTITY - billed above accepted,9059.73,2025-09-11,2025-10-14,Credit/debit note,Resolved
+EXC-00366,INV-003635,INL-003806,POL-003693,S07,DISCOUNT - agreed discount missing,762.71,2025-09-11,2025-09-29,Credit/debit note,Resolved
+EXC-00367,INV-003649,INL-003821,POL-003568,S08,QUANTITY - billed above accepted,7695.88,2025-09-11,2025-10-22,Credit/debit note,Resolved
+EXC-00368,INV-003684,INL-003858,POL-003564,S07,DISCOUNT - agreed discount missing,77.06,2025-09-14,2025-09-26,Credit/debit note,Resolved
+EXC-00369,INV-003685,INL-003859,POL-003779,S07,TAX - wrong rate,752.06,2025-09-16,2025-09-26,Credit/debit note,Resolved
+EXC-00370,INV-003696,INL-003870,POL-003698,S08,PRICE - invoice above PO,1602.44,2025-09-15,2025-09-24,Credit/debit note,Resolved
+EXC-00371,INV-003697,INL-003871,POL-003752,S08,DISCOUNT - agreed discount missing,1375.29,2025-09-16,2025-09-21,Credit/debit note,Resolved
+EXC-00372,INV-003716,INL-003891,POL-003821,S44,DISCOUNT - agreed discount missing,270.66,2025-09-17,2025-09-28,Accepted and paid (leakage),Resolved
+EXC-00373,INV-003721,INL-003897,POL-003789,S19,PRICE - invoice above PO,366.41,2025-09-17,2025-09-22,Credit/debit note,Resolved
+EXC-00374,INV-003727,INL-003903,POL-003723,S33,DISCOUNT - agreed discount missing,66.05,2025-09-19,2025-09-23,Credit/debit note,Resolved
+EXC-00375,INV-003732,INL-003908,POL-003595,S43,DISCOUNT - agreed discount missing,461.4,2025-09-17,2025-09-23,Credit/debit note,Resolved
+EXC-00376,INV-003738,INL-003914,POL-003896,S32,PRICE - invoice above PO,407.36,2025-09-19,2025-10-05,Credit/debit note,Resolved
+EXC-00377,INV-003738,INL-003914,POL-003896,S32,DISCOUNT - agreed discount missing,303.08,2025-09-20,2025-09-26,Credit/debit note,Resolved
+EXC-00378,INV-003739,INL-003916,POL-003725,S33,QUANTITY - billed above accepted,1453.19,2025-09-19,2025-10-03,Credit/debit note,Resolved
+EXC-00379,INV-003759,INL-003937,POL-003845,S27,PRICE - invoice above PO,431.6,2025-09-20,2025-10-11,Credit/debit note,Resolved
+EXC-00380,INV-003774,INL-003953,POL-003859,S32,QUANTITY - billed above accepted,1625.71,2025-09-22,2025-10-10,Credit/debit note,Resolved
+EXC-00381,INV-003789,INL-003968,POL-003771,S38,QUANTITY - billed above accepted,397.48,2025-09-24,2025-10-02,Credit/debit note,Resolved
+EXC-00382,INV-003794,INL-003973,POL-003972,S23,DISCOUNT - agreed discount missing,68.01,2025-09-23,2025-10-05,Accepted and paid (leakage),Resolved
+EXC-00383,INV-003796,INL-003975,POL-003979,S28,PRICE - invoice above PO,172.11,2025-09-24,2025-10-15,Credit/debit note,Resolved
+EXC-00384,INV-003798,INL-003977,POL-003796,S29,PRICE - invoice above PO,670.51,2025-09-23,2025-10-03,Credit/debit note,Resolved
+EXC-00385,INV-003804,INL-003984,POL-003900,S36,DISCOUNT - agreed discount missing,125.83,2025-09-24,2025-10-01,Credit/debit note,Resolved
+EXC-00386,INV-003805,INL-003987,POL-003866,S38,DISCOUNT - agreed discount missing,81.09,2025-09-23,2025-09-29,Accepted and paid (leakage),Resolved
+EXC-00387,INV-003807,INL-003989,POL-003695,S06,PRICE - invoice above PO,4001.22,2025-09-26,2025-10-15,Credit/debit note,Resolved
+EXC-00388,INV-003809,INL-003991,POL-003912,S07,QUANTITY - billed above accepted,16142.08,2025-09-26,2025-10-12,Credit/debit note,Resolved
+EXC-00389,INV-003814,INL-003996,POL-003851,S31,DISCOUNT - agreed discount missing,298.68,2025-09-25,2025-10-09,Accepted and paid (leakage),Resolved
+EXC-00390,INV-003820,INL-004002,POL-003874,S07,DISCOUNT - agreed discount missing,588.08,2025-09-25,2025-10-11,Accepted and paid (leakage),Resolved
+EXC-00391,INV-003828,INL-004011,POL-003980,S30,DISCOUNT - agreed discount missing,226.99,2025-09-27,2025-10-05,Accepted and paid (leakage),Resolved
+EXC-00392,INV-003842,INL-004026,POL-003947,S35,DISCOUNT - agreed discount missing,118.19,2025-09-26,2025-10-05,Credit/debit note,Resolved
+EXC-00393,INV-003874,INL-004059,POL-003881,S21,PRICE - invoice above PO,514.75,2025-10-01,2025-10-17,Credit/debit note,Resolved
+EXC-00394,INV-003891,INL-004077,POL-003913,S07,DISCOUNT - agreed discount missing,1870.3,2025-09-30,2025-10-07,Credit/debit note,Resolved
+EXC-00395,INV-003900,INL-004086,POL-003886,S27,QUANTITY - billed above accepted,2794.32,2025-10-02,2025-10-05,Credit/debit note,Resolved
+EXC-00396,INV-003906,INL-004093,POL-004022,S36,DISCOUNT - agreed discount missing,137.52,2025-10-01,2025-11-04,Accepted and paid (leakage),Resolved
+EXC-00397,INV-003910,INL-004097,POL-003819,S43,TAX - wrong rate,104.27,2025-10-02,2025-10-14,Credit/debit note,Resolved
+EXC-00398,INV-003924,INL-004112,POL-004029,S19,DISCOUNT - agreed discount missing,179.83,2025-10-02,2025-10-13,Accepted and paid (leakage),Resolved
+EXC-00399,INV-003947,INL-004136,POL-003759,S27,PRICE - invoice above PO,317.89,2025-10-06,2025-10-28,Credit/debit note,Resolved
+EXC-00400,INV-003949,INL-004138,POL-004048,S32,QUANTITY - billed above accepted,4947.29,2025-10-04,2025-10-11,Credit/debit note,Resolved
+EXC-00401,INV-003955,INL-004144,POL-003144,S01,DISCOUNT - agreed discount missing,5194.3,2025-10-05,2025-10-08,Credit/debit note,Resolved
+EXC-00402,INV-003971,INL-004161,POL-004166,S21,PRICE - invoice above PO,571.57,2025-10-08,2025-10-26,Credit/debit note,Resolved
+EXC-00403,INV-003979,INL-004169,POL-003733,S39,QUANTITY - billed above accepted,26799.27,2025-10-06,2025-10-21,Credit/debit note,Resolved
+EXC-00404,INV-004000,INL-004193,POL-004054,S38,DISCOUNT - agreed discount missing,73.25,2025-10-07,2025-10-11,Accepted and paid (leakage),Resolved
+EXC-00405,INV-004006,INL-004200,POL-004055,S38,PRICE - invoice above PO,139.46,2025-10-10,2025-10-21,Accepted and paid (leakage),Resolved
+EXC-00406,INV-004025,INL-004220,POL-004067,S08,PRICE - invoice above PO,1888.59,2025-10-11,2025-10-15,Credit/debit note,Resolved
+EXC-00407,INV-004026,INL-004221,POL-004072,S19,DISCOUNT - agreed discount missing,119.88,2025-10-10,2025-10-30,Accepted and paid (leakage),Resolved
+EXC-00408,INV-004035,INL-004230,POL-004141,S31,QUANTITY - billed above accepted,2588.6,2025-10-11,2025-10-17,Credit/debit note,Resolved
+EXC-00409,INV-004042,INL-004238,POL-004071,S19,DISCOUNT - agreed discount missing,73.22,2025-10-13,2025-10-18,Credit/debit note,Resolved
+EXC-00410,INV-004076,INL-004274,POL-004114,S07,DISCOUNT - agreed discount missing,935.15,2025-10-13,2025-10-19,Credit/debit note,Resolved
+EXC-00411,INV-004077,INL-004275,POL-004123,S07,PRICE - invoice above PO,1743.45,2025-10-15,2025-11-15,Credit/debit note,Resolved
+EXC-00412,INV-004080,INL-004278,POL-003797,S29,DISCOUNT - agreed discount missing,492.43,2025-10-14,2025-10-25,Credit/debit note,Resolved
+EXC-00413,INV-004085,INL-004283,POL-004194,S32,QUANTITY - billed above accepted,577.97,2025-10-13,2025-10-30,Credit/debit note,Resolved
+EXC-00414,INV-004097,INL-004296,POL-004113,S07,PRICE - invoice above PO,1581.05,2025-10-14,2025-10-30,Credit/debit note,Resolved
+EXC-00415,INV-004097,INL-004296,POL-004113,S07,DISCOUNT - agreed discount missing,588.08,2025-10-16,2025-10-31,Accepted and paid (leakage),Resolved
+EXC-00416,INV-004099,INL-004298,POL-004174,S22,PRICE - invoice above PO,104.06,2025-10-15,2025-10-25,Accepted and paid (leakage),Resolved
+EXC-00417,INV-004132,INL-004339,POL-004230,S29,QUANTITY - billed above accepted,8489.53,2025-10-16,2025-11-03,Credit/debit note,Resolved
+EXC-00418,INV-004143,INL-004350,POL-004168,S07,DISCOUNT - agreed discount missing,1870.3,2025-10-18,2025-10-26,Credit/debit note,Resolved
+EXC-00419,INV-004147,INL-004354,POL-004282,S31,PRICE - invoice above PO,222.61,2025-10-19,2025-10-28,Credit/debit note,Resolved
+EXC-00420,INV-004175,INL-004382,POL-004252,S41,PRICE - invoice above PO,722.16,2025-10-21,2025-11-12,Credit/debit note,Resolved
+EXC-00421,INV-004177,INL-004384,POL-004255,S52,PRICE - invoice above PO,1127.58,2025-10-20,2025-11-01,Credit/debit note,Resolved
+EXC-00422,INV-004184,INL-004391,POL-004003,S43,QUANTITY - billed above accepted,6059.71,2025-10-22,2025-11-24,Credit/debit note,Resolved
+EXC-00423,INV-004201,INL-004408,POL-004023,S05,TAX - wrong rate,333.51,2025-10-23,2025-10-28,Credit/debit note,Resolved
+EXC-00424,INV-004202,INL-004409,POL-003834,S19,DISCOUNT - agreed discount missing,1043.15,2025-10-24,2025-10-27,Credit/debit note,Resolved
+EXC-00425,INV-004225,INL-004432,POL-004380,S34,PRICE - invoice above PO,259.48,2025-10-25,2025-11-10,Credit/debit note,Resolved
+EXC-00426,INV-004238,INL-004445,POL-004293,S38,PRICE - invoice above PO,274.64,2025-10-25,2025-10-27,Accepted and paid (leakage),Resolved
+EXC-00427,INV-004240,INL-004447,POL-004171,S19,TAX - wrong rate,35.21,2025-10-25,2025-12-24,Credit/debit note,Resolved
+EXC-00428,INV-004255,INL-004462,POL-004325,S26,PRICE - invoice above PO,594.81,2025-10-27,2025-11-11,Credit/debit note,Resolved
+EXC-00429,INV-004266,INL-004475,POL-004110,S45,PRICE - invoice above PO,401.57,2025-10-26,2025-11-08,Credit/debit note,Resolved
+EXC-00430,INV-004267,INL-004476,POL-004306,S47,DISCOUNT - agreed discount missing,814.28,2025-10-27,2025-11-06,Credit/debit note,Resolved
+EXC-00431,INV-004268,INL-004477,POL-004355,S07,QUANTITY - billed above accepted,1874.6,2025-10-29,2025-11-27,Credit/debit note,Resolved
+EXC-00432,INV-004272,INL-004481,POL-004401,S24,QUANTITY - billed above accepted,4531.7,2025-10-27,2025-11-04,Credit/debit note,Resolved
+EXC-00433,INV-004282,INL-004491,POL-004299,S42,DISCOUNT - agreed discount missing,211.6,2025-10-28,2025-11-09,Accepted and paid (leakage),Resolved
+EXC-00434,INV-004284,INL-004493,POL-003600,S01,PRICE - invoice above PO,7939.09,2025-10-29,2025-11-09,Credit/debit note,Resolved
+EXC-00435,INV-004290,INL-004500,POL-004378,S32,DISCOUNT - agreed discount missing,120.12,2025-10-28,2025-11-04,Credit/debit note,Resolved
+EXC-00436,INV-004308,INL-004520,POL-004318,S07,DISCOUNT - agreed discount missing,935.15,2025-10-30,2025-11-10,Accepted and paid (leakage),Resolved
+EXC-00437,INV-004320,INL-004533,POL-004310,S08,PRICE - invoice above PO,1983.61,2025-10-31,2025-11-21,Credit/debit note,Resolved
+EXC-00438,INV-004358,INL-004574,POL-004438,S38,DISCOUNT - agreed discount missing,83.47,2025-11-04,2025-11-13,Credit/debit note,Resolved
+EXC-00439,INV-004383,INL-004602,POL-004228,S27,DISCOUNT - agreed discount missing,91.29,2025-11-06,2025-11-08,Credit/debit note,Resolved
+EXC-00440,INV-004394,INL-004614,POL-004208,S43,PRICE - invoice above PO,1357.13,2025-11-05,2025-11-16,Credit/debit note,Resolved
+EXC-00441,INV-004394,INL-004614,POL-004208,S43,DISCOUNT - agreed discount missing,230.7,2025-11-05,2025-11-18,Credit/debit note,Resolved
+EXC-00442,INV-004395,INL-004615,POL-004409,S07,DISCOUNT - agreed discount missing,1870.3,2025-11-07,2025-11-22,Credit/debit note,Resolved
+EXC-00443,INV-004429,INL-004651,POL-004178,S23,PRICE - invoice above PO,2715.35,2025-11-07,2025-11-17,Credit/debit note,Resolved
+EXC-00444,INV-004452,INL-004675,POL-004210,S45,QUANTITY - billed above accepted,3312.73,2025-11-09,2025-11-16,Credit/debit note,Resolved
+EXC-00445,INV-004462,INL-004685,POL-004581,S32,PRICE - invoice above PO,405.62,2025-11-10,2025-11-25,Accepted and paid (leakage),Resolved
+EXC-00446,INV-004474,INL-004698,POL-004480,S33,DISCOUNT - agreed discount missing,99.08,2025-11-10,2025-11-20,Accepted and paid (leakage),Resolved
+EXC-00447,INV-004478,INL-004703,POL-004400,S47,PRICE - invoice above PO,3365.89,2025-11-10,2025-11-26,Accepted and paid (leakage),Resolved
+EXC-00448,INV-004536,INL-004763,POL-004681,S38,PRICE - invoice above PO,108.99,2025-11-18,2025-11-29,Credit/debit note,Resolved
+EXC-00449,INV-004583,INL-004811,POL-003662,S01,DISCOUNT - agreed discount missing,1464.3,2025-11-20,2025-11-24,Accepted and paid (leakage),Resolved
+EXC-00450,INV-004604,INL-004832,POL-004757,S30,DISCOUNT - agreed discount missing,226.99,2025-11-21,2025-12-06,Credit/debit note,Resolved
+EXC-00451,INV-004610,INL-004838,POL-004743,S22,QUANTITY - billed above accepted,725.25,2025-11-24,2025-11-29,Credit/debit note,Resolved
+EXC-00452,INV-004614,INL-004842,POL-004717,S35,QUANTITY - billed above accepted,1153.24,2025-11-22,2025-11-25,Credit/debit note,Resolved
+EXC-00453,INV-004619,INL-004847,POL-004316,S03,QUANTITY - billed above accepted,10766.04,2025-11-25,2026-01-04,Credit/debit note,Resolved
+EXC-00454,INV-004628,INL-004857,POL-004705,S29,QUANTITY - billed above accepted,4202.32,2025-11-23,2025-12-15,Credit/debit note,Resolved
+EXC-00455,INV-004630,INL-004861,POL-004758,S31,PRICE - invoice above PO,252.99,2025-11-25,2025-11-28,Credit/debit note,Resolved
+EXC-00456,INV-004634,INL-004868,POL-004718,S35,DISCOUNT - agreed discount missing,182.66,2025-11-24,2025-12-09,Accepted and paid (leakage),Resolved
+EXC-00457,INV-004647,INL-004881,POL-004634,S35,DISCOUNT - agreed discount missing,138.21,2025-11-26,2025-12-10,Accepted and paid (leakage),Resolved
+EXC-00458,INV-004652,INL-004886,POL-004697,S08,DISCOUNT - agreed discount missing,2750.58,2025-11-26,2025-12-20,Credit/debit note,Resolved
+EXC-00459,INV-004657,INL-004891,POL-004423,S27,QUANTITY - billed above accepted,11196.19,2025-11-27,2025-12-21,Credit/debit note,Resolved
+EXC-00460,INV-004661,INL-004896,POL-004768,S33,PRICE - invoice above PO,533.57,2025-11-26,2025-12-31,Credit/debit note,Resolved
+EXC-00461,INV-004663,INL-004898,POL-004312,S02,PRICE - invoice above PO,11628.52,2025-11-28,2025-12-02,Credit/debit note,Resolved
+EXC-00462,INV-004665,INL-004900,POL-004693,S07,DISCOUNT - agreed discount missing,588.08,2025-11-28,2025-12-03,Accepted and paid (leakage),Resolved
+EXC-00463,INV-004668,INL-004904,POL-004742,S08,DISCOUNT - agreed discount missing,2750.58,2025-11-26,2025-11-28,Credit/debit note,Resolved
+EXC-00464,INV-004681,INL-004917,POL-004731,S46,DISCOUNT - agreed discount missing,387.35,2025-11-28,2025-12-17,Accepted and paid (leakage),Resolved
+EXC-00465,INV-004685,INL-004921,POL-004741,S04,DISCOUNT - agreed discount missing,1045.96,2025-11-28,2025-12-02,Credit/debit note,Resolved
+EXC-00466,INV-004698,INL-004936,POL-004816,S41,DISCOUNT - agreed discount missing,27.94,2025-11-29,2025-12-05,Credit/debit note,Resolved
+EXC-00467,INV-004702,INL-004940,POL-004504,S45,PRICE - invoice above PO,380.02,2025-11-29,2025-12-04,Credit/debit note,Resolved
+EXC-00468,INV-004703,INL-004941,POL-004865,S53,QUANTITY - billed above accepted,26296.56,2025-11-30,2025-12-09,Credit/debit note,Resolved
+EXC-00469,INV-004709,INL-004947,POL-004754,S29,PRICE - invoice above PO,402.14,2025-11-30,2025-12-06,Credit/debit note,Resolved
+EXC-00470,INV-004721,INL-004959,POL-004850,S36,TAX - wrong rate,152.05,2025-12-01,2025-12-30,Credit/debit note,Resolved
+EXC-00471,INV-004771,INL-005010,POL-004854,S38,QUANTITY - billed above accepted,874.46,2025-12-05,2025-12-17,Credit/debit note,Resolved
+EXC-00472,INV-004776,INL-005015,POL-004928,S22,QUANTITY - billed above accepted,718.0,2025-12-06,2026-01-15,Credit/debit note,Resolved
+EXC-00473,INV-004777,INL-005016,POL-004932,S23,PRICE - invoice above PO,241.69,2025-12-07,2025-12-17,Credit/debit note,Resolved
+EXC-00474,INV-004782,INL-005021,POL-004841,S31,PRICE - invoice above PO,561.68,2025-12-07,2025-12-13,Credit/debit note,Resolved
+EXC-00475,INV-004786,INL-005025,POL-004849,S35,DISCOUNT - agreed discount missing,225.63,2025-12-05,2025-12-14,Credit/debit note,Resolved
+EXC-00476,INV-004790,INL-005029,POL-004825,S07,DISCOUNT - agreed discount missing,935.15,2025-12-06,2025-12-14,Credit/debit note,Resolved
+EXC-00477,INV-004815,INL-005056,POL-004900,S35,PRICE - invoice above PO,116.18,2025-12-10,2025-12-20,Accepted and paid (leakage),Resolved
+EXC-00478,INV-004816,INL-005057,POL-004993,S35,QUANTITY - billed above accepted,9907.21,2025-12-10,2026-01-09,Credit/debit note,Resolved
+EXC-00479,INV-004818,INL-005059,POL-004960,S38,PRICE - invoice above PO,287.58,2025-12-08,2025-12-15,Credit/debit note,Resolved
+EXC-00480,INV-004838,INL-005080,POL-005025,S22,DISCOUNT - agreed discount missing,43.45,2025-12-12,2025-12-30,Credit/debit note,Resolved
+EXC-00481,INV-004859,INL-005101,POL-005011,S51,PRICE - invoice above PO,630.93,2025-12-12,2025-12-21,Credit/debit note,Resolved
+EXC-00482,INV-004859,INL-005101,POL-005011,S51,DISCOUNT - agreed discount missing,116.28,2025-12-13,2025-12-17,Credit/debit note,Resolved
+EXC-00483,INV-004863,INL-005105,POL-004887,S25,DISCOUNT - agreed discount missing,64.9,2025-12-12,2025-12-22,Accepted and paid (leakage),Resolved
+EXC-00484,INV-004866,INL-005108,POL-004988,S30,PRICE - invoice above PO,497.51,2025-12-12,2025-12-18,Credit/debit note,Resolved
+EXC-00485,INV-004871,INL-005113,POL-005043,S35,PRICE - invoice above PO,425.86,2025-12-13,2025-12-19,Credit/debit note,Resolved
+EXC-00486,INV-004872,INL-005114,POL-004956,S36,PRICE - invoice above PO,239.09,2025-12-12,2025-12-19,Credit/debit note,Resolved
+EXC-00487,INV-004881,INL-005123,POL-004943,S30,PRICE - invoice above PO,468.2,2025-12-14,2025-12-21,Credit/debit note,Resolved
+EXC-00488,INV-004881,INL-005123,POL-004943,S30,DISCOUNT - agreed discount missing,170.24,2025-12-15,2026-01-12,Accepted and paid (leakage),Resolved
+EXC-00489,INV-004883,INL-005125,POL-004855,S38,QUANTITY - billed above accepted,1881.34,2025-12-15,2026-01-02,Credit/debit note,Resolved
+EXC-00490,INV-004885,INL-005127,POL-004867,S04,DISCOUNT - agreed discount missing,522.98,2025-12-16,2026-01-01,Credit/debit note,Resolved
+EXC-00491,INV-004890,INL-005132,POL-004879,S19,DISCOUNT - agreed discount missing,59.64,2025-12-16,2026-01-19,Accepted and paid (leakage),Resolved
+EXC-00492,INV-004894,INL-005136,POL-004998,S36,DISCOUNT - agreed discount missing,463.04,2025-12-15,2026-01-20,Credit/debit note,Resolved
+EXC-00493,INV-004896,INL-005138,POL-005004,S41,QUANTITY - billed above accepted,1674.03,2025-12-14,2025-12-21,Credit/debit note,Resolved
+EXC-00494,INV-004935,INL-005179,POL-004817,S43,QUANTITY - billed above accepted,6151.99,2025-12-18,2026-01-01,Credit/debit note,Resolved
+EXC-00495,INV-004936,INL-005180,POL-004819,S45,PRICE - invoice above PO,1037.75,2025-12-16,2025-12-19,Credit/debit note,Resolved
+EXC-00496,INV-004949,INL-005193,POL-004936,S27,PRICE - invoice above PO,383.39,2025-12-17,2025-12-26,Credit/debit note,Resolved
+EXC-00497,INV-004957,INL-005201,POL-004961,S38,PRICE - invoice above PO,333.28,2025-12-19,2025-12-21,Credit/debit note,Resolved
+EXC-00498,INV-004967,INL-005211,POL-005041,S32,QUANTITY - billed above accepted,661.2,2025-12-19,2026-01-04,Credit/debit note,Resolved
+EXC-00499,INV-004985,INL-005229,POL-005128,S23,PRICE - invoice above PO,72.34,2025-12-20,2025-12-26,Credit/debit note,Resolved
+EXC-00500,INV-005002,INL-005247,POL-004749,S27,DISCOUNT - agreed discount missing,68.4,2025-12-22,2026-01-04,Accepted and paid (leakage),Resolved
+EXC-00501,INV-005012,INL-005257,POL-004995,S35,DISCOUNT - agreed discount missing,162.41,2025-12-22,2025-12-26,Accepted and paid (leakage),Resolved
+EXC-00502,INV-005022,INL-005269,POL-005076,S08,DISCOUNT - agreed discount missing,1837.26,2025-12-25,2026-01-26,Credit/debit note,Resolved
+EXC-00503,INV-005024,INL-005271,POL-005193,S21,TAX - wrong rate,49.17,2025-12-25,2026-01-26,Credit/debit note,Resolved
+EXC-00504,INV-005050,INL-005297,POL-005103,S33,DISCOUNT - agreed discount missing,92.97,2025-12-24,2025-12-28,Credit/debit note,Resolved
+EXC-00505,INV-005054,INL-005301,POL-004906,S42,DISCOUNT - agreed discount missing,211.6,2025-12-24,2026-01-02,Accepted and paid (leakage),Resolved
+EXC-00506,INV-005055,INL-005302,POL-004963,S42,DISCOUNT - agreed discount missing,211.6,2025-12-25,2025-12-30,Credit/debit note,Resolved
+EXC-00507,INV-005058,INL-005305,POL-004823,S01,QUANTITY - billed above accepted,43487.94,2025-12-26,2025-12-31,Credit/debit note,Resolved
+EXC-00508,INV-005058,INL-005305,POL-004823,S01,DISCOUNT - agreed discount missing,2563.37,2025-12-27,2025-12-30,Credit/debit note,Resolved
+EXC-00509,INV-005059,INL-005306,POL-005074,S04,DISCOUNT - agreed discount missing,1097.18,2025-12-26,2026-01-13,Credit/debit note,Resolved
+EXC-00510,INV-005061,INL-005308,POL-005185,S07,DISCOUNT - agreed discount missing,1973.55,2025-12-26,2026-01-13,Credit/debit note,Resolved
+EXC-00511,INV-005062,INL-005309,POL-004525,S24,QUANTITY - billed above accepted,86310.35,2025-12-25,2025-12-27,Credit/debit note,Resolved
+EXC-00512,INV-005070,INL-005317,POL-005104,S33,DISCOUNT - agreed discount missing,108.46,2025-12-26,2026-02-14,Credit/debit note,Resolved
+EXC-00513,INV-005088,INL-005335,POL-005089,S27,DISCOUNT - agreed discount missing,263.78,2025-12-26,2026-01-22,Credit/debit note,Resolved
+EXC-00514,INV-005092,INL-005340,POL-005153,S31,QUANTITY - billed above accepted,10585.51,2025-12-27,2026-01-11,Credit/debit note,Resolved
+EXC-00515,INV-005093,INL-005341,POL-005159,S32,PRICE - invoice above PO,409.45,2025-12-28,2026-01-05,Credit/debit note,Resolved
+EXC-00516,INV-005107,INL-005355,POL-005252,S28,PRICE - invoice above PO,783.89,2025-12-27,2026-01-07,Accepted and paid (leakage),Resolved
+EXC-00517,INV-005115,INL-005367,POL-005107,S36,PRICE - invoice above PO,508.44,2025-12-29,2026-01-02,Accepted and paid (leakage),Resolved
+EXC-00518,INV-005127,INL-005379,POL-005277,S51,PRICE - invoice above PO,575.81,2025-12-29,2026-01-09,Credit/debit note,Resolved
+EXC-00519,INV-005160,INL-005412,POL-005007,S45,DISCOUNT - agreed discount missing,49.69,2026-01-01,2026-01-14,Credit/debit note,Resolved
+EXC-00520,INV-005161,INL-005413,POL-005123,S08,DISCOUNT - agreed discount missing,1281.92,2025-12-31,2026-01-11,Accepted and paid (leakage),Resolved
+EXC-00521,INV-005171,INL-005424,POL-005313,S37,QUANTITY - billed above accepted,536.98,2026-01-01,2026-01-14,Credit/debit note,Resolved
+EXC-00522,INV-005175,INL-005428,POL-004866,S03,DISCOUNT - agreed discount missing,2007.17,2026-01-02,2026-01-18,Credit/debit note,Resolved
+EXC-00523,INV-005238,INL-005494,POL-005380,S38,QUANTITY - billed above accepted,1178.75,2026-01-07,2026-01-18,Credit/debit note,Resolved
+EXC-00524,INV-005241,INL-005497,POL-005179,S45,DISCOUNT - agreed discount missing,83.76,2026-01-06,2026-01-09,Credit/debit note,Resolved
+EXC-00525,INV-005242,INL-005498,POL-004739,S01,DISCOUNT - agreed discount missing,5126.74,2026-01-06,2026-01-11,Credit/debit note,Resolved
+EXC-00526,INV-005257,INL-005513,POL-004792,S19,QUANTITY - billed above accepted,25428.4,2026-01-08,2026-01-15,Credit/debit note,Resolved
+EXC-00527,INV-005265,INL-005521,POL-005355,S26,PRICE - invoice above PO,322.77,2026-01-09,2026-01-14,Credit/debit note,Resolved
+EXC-00528,INV-005272,INL-005528,POL-005189,S08,PRICE - invoice above PO,4683.42,2026-01-08,2026-02-03,Credit/debit note,Resolved
+EXC-00529,INV-005308,INL-005564,POL-005408,S21,DISCOUNT - agreed discount missing,89.72,2026-01-11,2026-01-25,Accepted and paid (leakage),Resolved
+EXC-00530,INV-005325,INL-005581,POL-005445,S07,DISCOUNT - agreed discount missing,554.01,2026-01-13,2026-02-09,Credit/debit note,Resolved
+EXC-00531,INV-005330,INL-005586,POL-005413,S23,DISCOUNT - agreed discount missing,81.51,2026-01-11,2026-02-09,Credit/debit note,Resolved
+EXC-00532,INV-005336,INL-005592,POL-005378,S38,QUANTITY - billed above accepted,241.5,2026-01-11,2026-01-13,Credit/debit note,Resolved
+EXC-00533,INV-005342,INL-005599,POL-005191,S05,DISCOUNT - agreed discount missing,1229.83,2026-01-14,2026-01-18,Credit/debit note,Resolved
+EXC-00534,INV-005349,INL-005606,POL-005506,S30,QUANTITY - billed above accepted,13405.94,2026-01-12,2026-01-24,Credit/debit note,Resolved
+EXC-00535,INV-005353,INL-005610,POL-005391,S45,QUANTITY - billed above accepted,3350.52,2026-01-12,2026-01-18,Credit/debit note,Resolved
+EXC-00536,INV-005368,INL-005625,POL-005397,S07,TAX - wrong rate,308.31,2026-01-16,2026-01-25,Credit/debit note,Resolved
+EXC-00537,INV-005369,INL-005626,POL-005404,S20,DISCOUNT - agreed discount missing,63.43,2026-01-16,2026-02-07,Accepted and paid (leakage),Resolved
+EXC-00538,INV-005372,INL-005629,POL-005299,S27,PRICE - invoice above PO,166.2,2026-01-16,2026-01-23,Accepted and paid (leakage),Resolved
+EXC-00539,INV-005383,INL-005641,POL-005334,S08,QUANTITY - billed above accepted,9374.68,2026-01-15,2026-01-19,Credit/debit note,Resolved
+EXC-00540,INV-005405,INL-005664,POL-005583,S35,PRICE - invoice above PO,428.01,2026-01-17,2026-01-20,Credit/debit note,Resolved
+EXC-00541,INV-005409,INL-005668,POL-005532,S44,TAX - wrong rate,76.11,2026-01-16,2026-01-22,Credit/debit note,Resolved
+EXC-00542,INV-005413,INL-005673,POL-005575,S31,DISCOUNT - agreed discount missing,243.65,2026-01-19,2026-02-02,Accepted and paid (leakage),Resolved
+EXC-00543,INV-005414,INL-005674,POL-005582,S35,DISCOUNT - agreed discount missing,339.68,2026-01-18,2026-02-03,Credit/debit note,Resolved
+EXC-00544,INV-005423,INL-005685,POL-005449,S08,PRICE - invoice above PO,1734.6,2026-01-18,2026-01-26,Credit/debit note,Resolved
+EXC-00545,INV-005434,INL-005697,POL-005525,S35,PRICE - invoice above PO,689.14,2026-01-18,2026-01-27,Credit/debit note,Resolved
+EXC-00546,INV-005455,INL-005718,POL-005184,S06,QUANTITY - billed above accepted,29613.62,2026-01-20,2026-01-27,Credit/debit note,Resolved
+EXC-00547,INV-005486,INL-005749,POL-005604,S50,DISCOUNT - agreed discount missing,864.95,2026-01-22,2026-01-24,Credit/debit note,Resolved
+EXC-00548,INV-005490,INL-005753,POL-005353,S25,DISCOUNT - agreed discount missing,293.64,2026-01-24,2026-01-26,Accepted and paid (leakage),Resolved
+EXC-00549,INV-005495,INL-005758,POL-005626,S30,DISCOUNT - agreed discount missing,136.1,2026-01-24,2026-01-28,Accepted and paid (leakage),Resolved
+EXC-00550,INV-005505,INL-005768,POL-005551,S21,DISCOUNT - agreed discount missing,179.18,2026-01-25,2026-01-30,Accepted and paid (leakage),Resolved
+EXC-00551,INV-005513,INL-005776,POL-005574,S31,QUANTITY - billed above accepted,5350.36,2026-01-24,2026-02-11,Credit/debit note,Resolved
+EXC-00552,INV-005518,INL-005782,POL-005637,S38,PRICE - invoice above PO,744.13,2026-01-24,2026-02-06,Credit/debit note,Resolved
+EXC-00553,INV-005522,INL-005786,POL-005321,S43,DISCOUNT - agreed discount missing,96.32,2026-01-24,2026-02-06,Accepted and paid (leakage),Resolved
+EXC-00554,INV-005529,INL-005793,POL-005448,S05,DISCOUNT - agreed discount missing,614.92,2026-01-25,2026-02-01,Credit/debit note,Resolved
+EXC-00555,INV-005572,INL-005839,POL-005648,S07,DISCOUNT - agreed discount missing,986.77,2026-01-28,2026-02-09,Credit/debit note,Resolved
+EXC-00556,INV-005573,INL-005840,POL-005622,S28,DISCOUNT - agreed discount missing,218.59,2026-01-28,2026-02-08,Credit/debit note,Resolved
+EXC-00557,INV-005585,INL-005852,POL-005642,S46,DISCOUNT - agreed discount missing,896.44,2026-01-29,2026-02-22,Credit/debit note,Resolved
+EXC-00558,INV-005591,INL-005858,POL-005723,S23,QUANTITY - billed above accepted,4238.49,2026-01-30,2026-02-08,Credit/debit note,Resolved
+EXC-00559,INV-005600,INL-005867,POL-005278,S01,DISCOUNT - agreed discount missing,14869.35,2026-01-30,2026-02-12,Accepted and paid (leakage),Resolved
+EXC-00560,INV-005602,INL-005869,POL-005649,S07,DISCOUNT - agreed discount missing,554.01,2026-01-31,2026-02-11,Accepted and paid (leakage),Resolved
+EXC-00561,INV-005616,INL-005883,POL-005719,S22,DISCOUNT - agreed discount missing,59.17,2026-01-31,2026-02-06,Credit/debit note,Resolved
+EXC-00562,INV-005634,INL-005904,POL-005729,S30,PRICE - invoice above PO,166.67,2026-02-02,2026-02-08,Credit/debit note,Resolved
+EXC-00563,INV-005648,INL-005918,POL-005773,S21,DISCOUNT - agreed discount missing,223.98,2026-02-01,2026-02-10,Credit/debit note,Resolved
+EXC-00564,INV-005649,INL-005920,POL-005718,S22,DISCOUNT - agreed discount missing,166.86,2026-02-02,2026-02-08,Accepted and paid (leakage),Resolved
+EXC-00565,INV-005653,INL-005924,POL-005790,S29,QUANTITY - billed above accepted,1239.12,2026-02-03,2026-02-23,Credit/debit note,Resolved
+EXC-00566,INV-005676,INL-005947,POL-005073,S01,DISCOUNT - agreed discount missing,9912.9,2026-02-04,2026-02-19,Credit/debit note,Resolved
+EXC-00567,INV-005686,INL-005958,POL-005819,S34,PRICE - invoice above PO,295.19,2026-02-03,2026-03-01,Accepted and paid (leakage),Resolved
+EXC-00568,INV-005694,INL-005966,POL-005812,S45,DISCOUNT - agreed discount missing,100.5,2026-02-03,2026-02-11,Accepted and paid (leakage),Resolved
+EXC-00569,INV-005702,INL-005974,POL-005576,S31,DISCOUNT - agreed discount missing,46.65,2026-02-04,2026-02-12,Accepted and paid (leakage),Resolved
+EXC-00570,INV-005709,INL-005981,POL-005822,S07,PRICE - invoice above PO,7938.45,2026-02-06,2026-03-13,Credit/debit note,Resolved
+EXC-00571,INV-005711,INL-005983,POL-005766,S19,DISCOUNT - agreed discount missing,161.73,2026-02-07,2026-02-21,Credit/debit note,Resolved
+EXC-00572,INV-005712,INL-005984,POL-005880,S21,PRICE - invoice above PO,422.08,2026-02-07,2026-02-16,Accepted and paid (leakage),Resolved
+EXC-00573,INV-005741,INL-006015,POL-005881,S21,DISCOUNT - agreed discount missing,223.98,2026-02-08,2026-02-18,Credit/debit note,Resolved
+EXC-00574,INV-005747,INL-006021,POL-005768,S20,PRICE - invoice above PO,920.26,2026-02-09,2026-03-04,Credit/debit note,Resolved
+EXC-00575,INV-005781,INL-006056,POL-005924,S53,QUANTITY - billed above accepted,25078.04,2026-02-11,2026-02-20,Credit/debit note,Resolved
+EXC-00576,INV-005801,INL-006078,POL-005896,S29,PRICE - invoice above PO,741.75,2026-02-13,2026-02-21,Accepted and paid (leakage),Resolved
+EXC-00577,INV-005830,INL-006108,POL-005962,S38,DISCOUNT - agreed discount missing,113.5,2026-02-14,2026-03-02,Credit/debit note,Resolved
+EXC-00578,INV-005839,INL-006117,POL-005796,S31,QUANTITY - billed above accepted,2332.27,2026-02-14,2026-03-10,Credit/debit note,Resolved
+EXC-00579,INV-005845,INL-006123,POL-005808,S38,DISCOUNT - agreed discount missing,62.83,2026-02-13,2026-02-27,Accepted and paid (leakage),Resolved
+EXC-00580,INV-005859,INL-006137,POL-006011,S32,PRICE - invoice above PO,481.46,2026-02-14,2026-03-21,Accepted and paid (leakage),Resolved
+EXC-00581,INV-005869,INL-006147,POL-005986,S21,DISCOUNT - agreed discount missing,223.74,2026-02-16,2026-02-21,Credit/debit note,Resolved
+EXC-00582,INV-005871,INL-006149,POL-005988,S22,DISCOUNT - agreed discount missing,227.94,2026-02-15,2026-02-22,Credit/debit note,Resolved
+EXC-00583,INV-005878,INL-006156,POL-006064,S31,QUANTITY - billed above accepted,9363.12,2026-02-15,2026-02-19,Credit/debit note,Resolved
+EXC-00584,INV-005887,INL-006166,POL-005831,S23,QUANTITY - billed above accepted,1086.79,2026-02-16,2026-03-23,Credit/debit note,Resolved
+EXC-00585,INV-005890,INL-006169,POL-005949,S29,PRICE - invoice above PO,344.75,2026-02-17,2026-03-11,Accepted and paid (leakage),Resolved
+EXC-00586,INV-005897,INL-006176,POL-006017,S36,QUANTITY - billed above accepted,1584.04,2026-02-17,2026-02-24,Credit/debit note,Resolved
+EXC-00587,INV-005913,INL-006192,POL-006020,S37,QUANTITY - billed above accepted,811.18,2026-02-17,2026-02-23,Credit/debit note,Resolved
+EXC-00588,INV-005936,INL-006216,POL-005918,S40,TAX - wrong rate,40.92,2026-02-18,2026-02-22,Credit/debit note,Resolved
+EXC-00589,INV-005983,INL-006267,POL-005963,S38,PRICE - invoice above PO,499.15,2026-02-22,2026-03-01,Credit/debit note,Resolved
+EXC-00590,INV-005986,INL-006270,POL-006162,S53,DISCOUNT - agreed discount missing,511.8,2026-02-22,2026-03-11,Credit/debit note,Resolved
+EXC-00591,INV-005989,INL-006273,POL-005656,S19,DISCOUNT - agreed discount missing,353.14,2026-02-24,2026-03-19,Accepted and paid (leakage),Resolved
+EXC-00592,INV-006000,INL-006284,POL-006105,S32,DISCOUNT - agreed discount missing,95.59,2026-02-24,2026-02-27,Credit/debit note,Resolved
+EXC-00593,INV-006002,INL-006286,POL-006142,S36,DISCOUNT - agreed discount missing,270.8,2026-02-23,2026-02-28,Credit/debit note,Resolved
+EXC-00594,INV-006008,INL-006292,POL-005752,S45,TAX - wrong rate,84.33,2026-02-23,2026-03-12,Credit/debit note,Resolved
+EXC-00595,INV-006023,INL-006307,POL-006057,S29,QUANTITY - billed above accepted,2478.24,2026-02-25,2026-02-27,Credit/debit note,Resolved
+EXC-00596,INV-006084,INL-006373,POL-005999,S27,PRICE - invoice above PO,658.26,2026-02-27,2026-03-19,Credit/debit note,Resolved
+EXC-00597,INV-006088,INL-006377,POL-006189,S32,PRICE - invoice above PO,388.3,2026-02-27,2026-03-16,Credit/debit note,Resolved
+EXC-00598,INV-006090,INL-006380,POL-006242,S35,PRICE - invoice above PO,923.05,2026-03-01,2026-03-06,Accepted and paid (leakage),Resolved
+EXC-00599,INV-006090,INL-006380,POL-006242,S35,DISCOUNT - agreed discount missing,445.82,2026-02-28,2026-03-18,Accepted and paid (leakage),Resolved
+EXC-00600,INV-006094,INL-006384,POL-005862,S45,PRICE - invoice above PO,822.66,2026-02-27,2026-03-08,Credit/debit note,Resolved
+EXC-00601,INV-006096,INL-006386,POL-006109,S20,DISCOUNT - agreed discount missing,63.27,2026-02-28,2026-03-07,Credit/debit note,Resolved
+EXC-00602,INV-006099,INL-006390,POL-006233,S31,DISCOUNT - agreed discount missing,18.88,2026-03-02,2026-03-08,Credit/debit note,Resolved
+EXC-00603,INV-006105,INL-006396,POL-006155,S44,DISCOUNT - agreed discount missing,128.3,2026-03-02,2026-03-11,Credit/debit note,Resolved
+EXC-00604,INV-006108,INL-006399,POL-006029,S45,DISCOUNT - agreed discount missing,201.03,2026-03-01,2026-03-11,Credit/debit note,Resolved
+EXC-00605,INV-006119,INL-006412,POL-006146,S37,DISCOUNT - agreed discount missing,27.54,2026-03-03,2026-03-06,Accepted and paid (leakage),Resolved
+EXC-00606,INV-006134,INL-006427,POL-006245,S36,DISCOUNT - agreed discount missing,99.71,2026-03-04,2026-03-23,Accepted and paid (leakage),Resolved
+EXC-00607,INV-006145,INL-006438,POL-006179,S27,DISCOUNT - agreed discount missing,263.78,2026-03-04,2026-03-09,Credit/debit note,Resolved
+EXC-00608,INV-006154,INL-006447,POL-005772,S21,QUANTITY - billed above accepted,22427.26,2026-03-04,2026-03-27,Credit/debit note,Resolved
+EXC-00609,INV-006156,INL-006449,POL-006232,S31,DISCOUNT - agreed discount missing,107.01,2026-03-05,2026-03-27,Accepted and paid (leakage),Resolved
+EXC-00610,INV-006161,INL-006455,POL-006249,S37,PRICE - invoice above PO,130.39,2026-03-05,2026-04-06,Credit/debit note,Resolved
+EXC-00611,INV-006166,INL-006461,POL-006211,S08,PRICE - invoice above PO,3776.0,2026-03-05,2026-03-09,Credit/debit note,Resolved
+EXC-00612,INV-006166,INL-006461,POL-006211,S08,DISCOUNT - agreed discount missing,1224.84,2026-03-07,2026-03-20,Credit/debit note,Resolved
+EXC-00613,INV-006167,INL-006462,POL-006046,S21,DISCOUNT - agreed discount missing,400.19,2026-03-07,2026-03-18,Credit/debit note,Resolved
+EXC-00614,INV-006202,INL-006501,POL-006122,S27,PRICE - invoice above PO,220.06,2026-03-08,2026-03-28,Accepted and paid (leakage),Resolved
+EXC-00615,INV-006202,INL-006501,POL-006122,S27,DISCOUNT - agreed discount missing,131.89,2026-03-07,2026-03-12,Credit/debit note,Resolved
+EXC-00616,INV-006234,INL-006536,POL-006074,S33,DISCOUNT - agreed discount missing,51.03,2026-03-10,2026-03-28,Credit/debit note,Resolved
+EXC-00617,INV-006235,INL-006537,POL-006244,S35,DISCOUNT - agreed discount missing,116.01,2026-03-11,2026-03-22,Accepted and paid (leakage),Resolved
+EXC-00618,INV-006237,INL-006540,POL-006084,S39,DISCOUNT - agreed discount missing,37.67,2026-03-10,2026-04-02,Credit/debit note,Resolved
+EXC-00619,INV-006243,INL-006546,POL-006409,S31,DISCOUNT - agreed discount missing,147.13,2026-03-11,2026-04-18,Accepted and paid (leakage),Resolved
+EXC-00620,INV-006249,INL-006553,POL-006313,S44,PRICE - invoice above PO,217.32,2026-03-12,2026-03-26,Credit/debit note,Resolved
+EXC-00621,INV-006273,INL-006578,POL-006350,S27,DISCOUNT - agreed discount missing,263.78,2026-03-13,2026-03-26,Credit/debit note,Resolved
+EXC-00622,INV-006282,INL-006589,POL-006370,S38,QUANTITY - billed above accepted,396.46,2026-03-12,2026-04-13,Credit/debit note,Resolved
+EXC-00623,INV-006288,INL-006596,POL-006386,S48,PRICE - invoice above PO,1553.48,2026-03-13,2026-03-22,Accepted and paid (leakage),Resolved
+EXC-00624,INV-006300,INL-006608,POL-006245,S36,DISCOUNT - agreed discount missing,48.01,2026-03-14,2026-04-02,Credit/debit note,Resolved
+EXC-00625,INV-006305,INL-006615,POL-006429,S53,DISCOUNT - agreed discount missing,255.9,2026-03-14,2026-04-01,Credit/debit note,Resolved
+EXC-00626,INV-006307,INL-006617,POL-006327,S08,PRICE - invoice above PO,2701.47,2026-03-16,2026-03-25,Credit/debit note,Resolved
+EXC-00627,INV-006310,INL-006620,POL-006347,S26,QUANTITY - billed above accepted,5833.32,2026-03-16,2026-03-21,Credit/debit note,Resolved
+EXC-00628,INV-006311,INL-006621,POL-005998,S27,DISCOUNT - agreed discount missing,58.44,2026-03-16,2026-04-03,Accepted and paid (leakage),Resolved
+EXC-00629,INV-006315,INL-006625,POL-006380,S40,PRICE - invoice above PO,244.97,2026-03-16,2026-03-23,Credit/debit note,Resolved
+EXC-00630,INV-006317,INL-006627,POL-006428,S53,DISCOUNT - agreed discount missing,511.8,2026-03-14,2026-03-30,Credit/debit note,Resolved
+EXC-00631,INV-006324,INL-006634,POL-006451,S31,QUANTITY - billed above accepted,8025.53,2026-03-17,2026-03-20,Credit/debit note,Resolved
+EXC-00632,INV-006366,INL-006677,POL-006482,S07,DISCOUNT - agreed discount missing,554.01,2026-03-19,2026-03-28,Accepted and paid (leakage),Resolved
+EXC-00633,INV-006370,INL-006681,POL-006351,S27,PRICE - invoice above PO,1140.09,2026-03-20,2026-04-06,Credit/debit note,Resolved
+EXC-00634,INV-006387,INL-006701,POL-006567,S31,PRICE - invoice above PO,195.53,2026-03-21,2026-03-28,Credit/debit note,Resolved
+EXC-00635,INV-006416,INL-006731,POL-006575,S37,DISCOUNT - agreed discount missing,55.08,2026-03-22,2026-03-28,Accepted and paid (leakage),Resolved
+EXC-00636,INV-006421,INL-006736,POL-006430,S08,QUANTITY - billed above accepted,8218.68,2026-03-24,2026-04-12,Credit/debit note,Resolved
+EXC-00637,INV-006424,INL-006739,POL-006505,S23,PRICE - invoice above PO,57.12,2026-03-22,2026-04-14,Credit/debit note,Resolved
+EXC-00638,INV-006458,INL-006774,POL-006506,S26,DISCOUNT - agreed discount missing,145.83,2026-03-24,2026-03-29,Accepted and paid (leakage),Resolved
+EXC-00639,INV-006464,INL-006780,POL-006473,S44,DISCOUNT - agreed discount missing,54.99,2026-03-24,2026-04-03,Accepted and paid (leakage),Resolved
+EXC-00640,INV-006469,INL-006785,POL-006605,S21,DISCOUNT - agreed discount missing,178.8,2026-03-26,2026-05-04,Credit/debit note,Resolved
+EXC-00641,INV-006477,INL-006793,POL-006622,S35,DISCOUNT - agreed discount missing,360.91,2026-03-25,2026-04-07,Accepted and paid (leakage),Resolved
+EXC-00642,INV-006505,INL-006821,POL-006507,S26,DISCOUNT - agreed discount missing,408.33,2026-03-28,2026-04-01,Accepted and paid (leakage),Resolved
+EXC-00643,INV-006518,INL-006834,POL-006595,S04,DISCOUNT - agreed discount missing,1097.18,2026-03-30,2026-04-16,Credit/debit note,Resolved
+EXC-00644,INV-006524,INL-006840,POL-006601,S19,DISCOUNT - agreed discount missing,107.81,2026-03-29,2026-04-07,Accepted and paid (leakage),Resolved
+EXC-00645,INV-006526,INL-006842,POL-006712,S23,DISCOUNT - agreed discount missing,108.68,2026-03-30,2026-04-07,Credit/debit note,Resolved
+EXC-00646,INV-006570,INL-006888,POL-006381,S45,DISCOUNT - agreed discount missing,224.2,2026-03-31,2026-04-06,Credit/debit note,Resolved
+EXC-00647,INV-006572,INL-006890,POL-006440,S26,DISCOUNT - agreed discount missing,291.67,2026-04-01,2026-04-12,Accepted and paid (leakage),Resolved
+EXC-00648,INV-006578,INL-006897,POL-006624,S35,QUANTITY - billed above accepted,1380.74,2026-03-31,2026-04-13,Credit/debit note,Resolved
+EXC-00649,INV-006587,INL-006907,POL-006653,S29,DISCOUNT - agreed discount missing,118.24,2026-04-01,2026-05-12,Accepted and paid (leakage),Resolved
+EXC-00650,INV-006599,INL-006919,POL-006454,S31,DISCOUNT - agreed discount missing,46.65,2026-04-03,2026-04-20,Accepted and paid (leakage),Resolved
+EXC-00651,INV-006601,INL-006921,POL-006522,S35,PRICE - invoice above PO,687.01,2026-04-03,2026-04-05,Credit/debit note,Resolved
+EXC-00652,INV-006628,INL-006948,POL-006729,S35,DISCOUNT - agreed discount missing,594.43,2026-04-04,2026-04-29,Accepted and paid (leakage),Resolved
+EXC-00653,INV-006644,INL-006964,POL-006794,S23,QUANTITY - billed above accepted,4238.49,2026-04-06,2026-04-27,Credit/debit note,Resolved
+EXC-00654,INV-006657,INL-006977,POL-006723,S31,PRICE - invoice above PO,1043.76,2026-04-08,2026-05-01,Credit/debit note,Resolved
+EXC-00655,INV-006672,INL-006993,POL-006764,S37,QUANTITY - billed above accepted,7617.7,2026-04-10,2026-05-01,Credit/debit note,Resolved
+EXC-00656,INV-006686,INL-007007,POL-006739,S40,DISCOUNT - agreed discount missing,48.84,2026-04-09,2026-04-30,Accepted and paid (leakage),Resolved
+EXC-00657,INV-006688,INL-007009,POL-006877,S52,DISCOUNT - agreed discount missing,276.29,2026-04-09,2026-04-22,Credit/debit note,Resolved
+EXC-00658,INV-006691,INL-007012,POL-006747,S07,DISCOUNT - agreed discount missing,986.77,2026-04-11,2026-04-29,Credit/debit note,Resolved
+EXC-00659,INV-006691,INL-007013,POL-006748,S07,QUANTITY - billed above accepted,7698.01,2026-04-12,2026-04-21,Credit/debit note,Resolved
+EXC-00660,INV-006692,INL-007014,POL-006489,S20,DISCOUNT - agreed discount missing,822.34,2026-04-10,2026-04-27,Accepted and paid (leakage),Resolved
+EXC-00661,INV-006696,INL-007020,POL-006839,S25,QUANTITY - billed above accepted,3187.86,2026-04-12,2026-05-02,Credit/debit note,Resolved
+EXC-00662,INV-006721,INL-007045,POL-006720,S28,DISCOUNT - agreed discount missing,109.3,2026-04-13,2026-04-25,Accepted and paid (leakage),Resolved
+EXC-00663,INV-006724,INL-007048,POL-006689,S40,PRICE - invoice above PO,277.48,2026-04-12,2026-05-03,Accepted and paid (leakage),Resolved
+EXC-00664,INV-006733,INL-007057,POL-006827,S33,QUANTITY - billed above accepted,2267.82,2026-04-15,2026-05-05,Credit/debit note,Resolved
+EXC-00665,INV-006765,INL-007089,POL-006802,S30,QUANTITY - billed above accepted,1244.0,2026-04-17,2026-04-29,Credit/debit note,Resolved
+EXC-00666,INV-006766,INL-007090,POL-006848,S31,DISCOUNT - agreed discount missing,22.63,2026-04-17,2026-04-30,Credit/debit note,Resolved
+EXC-00667,INV-006768,INL-007094,POL-006806,S33,DISCOUNT - agreed discount missing,272.14,2026-04-17,2026-05-04,Accepted and paid (leakage),Resolved
+EXC-00668,INV-006777,INL-007104,POL-006798,S27,QUANTITY - billed above accepted,2842.93,2026-04-18,2026-05-11,Credit/debit note,Resolved
+EXC-00669,INV-006783,INL-007111,POL-006866,S39,DISCOUNT - agreed discount missing,55.01,2026-04-17,2026-04-23,Accepted and paid (leakage),Resolved
+EXC-00670,INV-006790,INL-007118,POL-006879,S07,PRICE - invoice above PO,1380.6,2026-04-18,2026-05-05,Credit/debit note,Resolved
+EXC-00671,INV-006795,INL-007123,POL-006937,S23,QUANTITY - billed above accepted,1059.62,2026-04-19,2026-04-26,Credit/debit note,Resolved
+EXC-00672,INV-006797,INL-007126,POL-006942,S31,DISCOUNT - agreed discount missing,107.01,2026-04-18,2026-04-24,Credit/debit note,Resolved
+EXC-00673,INV-006804,INL-007133,POL-006821,S08,DISCOUNT - agreed discount missing,1837.26,2026-04-20,2026-04-24,Credit/debit note,Resolved
+EXC-00674,INV-006809,INL-007138,POL-006757,S28,PRICE - invoice above PO,1174.36,2026-04-20,2026-04-28,Credit/debit note,Resolved
+EXC-00675,INV-006825,INL-007155,POL-006716,S26,DISCOUNT - agreed discount missing,315.0,2026-04-21,2026-04-29,Accepted and paid (leakage),Resolved
+EXC-00676,INV-006849,INL-007180,POL-006974,S07,PRICE - invoice above PO,2991.3,2026-04-22,2026-05-02,Accepted and paid (leakage),Resolved
+EXC-00677,INV-006857,INL-007188,POL-006994,S30,PRICE - invoice above PO,550.76,2026-04-22,2026-05-12,Accepted and paid (leakage),Resolved
+EXC-00678,INV-006858,INL-007189,POL-006950,S32,DISCOUNT - agreed discount missing,106.7,2026-04-22,2026-04-24,Accepted and paid (leakage),Resolved
+EXC-00679,INV-006862,INL-007193,POL-006813,S38,DISCOUNT - agreed discount missing,44.88,2026-04-23,2026-04-30,Accepted and paid (leakage),Resolved
+EXC-00680,INV-006871,INL-007202,POL-006552,S21,PRICE - invoice above PO,1362.94,2026-04-23,2026-04-30,Credit/debit note,Resolved
+EXC-00681,INV-006880,INL-007213,POL-006914,S08,DISCOUNT - agreed discount missing,1837.26,2026-04-24,2026-05-02,Credit/debit note,Resolved
+EXC-00682,INV-006883,INL-007219,POL-006933,S22,DISCOUNT - agreed discount missing,113.73,2026-04-24,2026-05-13,Credit/debit note,Resolved
+EXC-00683,INV-006893,INL-007229,POL-007011,S44,PRICE - invoice above PO,309.28,2026-04-23,2026-05-03,Credit/debit note,Resolved
+EXC-00684,INV-006923,INL-007260,POL-006963,S47,DISCOUNT - agreed discount missing,613.15,2026-04-25,2026-05-03,Accepted and paid (leakage),Resolved
+EXC-00685,INV-006933,INL-007270,POL-006858,S35,DISCOUNT - agreed discount missing,116.01,2026-04-27,2026-05-02,Credit/debit note,Resolved
+EXC-00686,INV-006934,INL-007271,POL-006909,S38,QUANTITY - billed above accepted,3590.09,2026-04-28,2026-05-12,Credit/debit note,Resolved
+EXC-00687,INV-006935,INL-007272,POL-006632,S39,TAX - wrong rate,460.58,2026-04-26,2026-05-12,Credit/debit note,Resolved
+EXC-00688,INV-006940,INL-007277,POL-006975,S07,DISCOUNT - agreed discount missing,554.01,2026-04-28,2026-05-09,Accepted and paid (leakage),Resolved
+EXC-00689,INV-006954,INL-007291,POL-006964,S47,DISCOUNT - agreed discount missing,306.58,2026-04-27,2026-05-21,Credit/debit note,Resolved
+EXC-00690,INV-006959,INL-007296,POL-006800,S28,TAX - wrong rate,299.22,2026-04-29,2026-05-06,Credit/debit note,Resolved
+EXC-00691,INV-006973,INL-007310,POL-007137,S30,QUANTITY - billed above accepted,2268.35,2026-04-29,2026-05-09,Credit/debit note,Resolved
+EXC-00692,INV-006973,INL-007310,POL-007137,S30,DISCOUNT - agreed discount missing,170.13,2026-05-01,2026-05-09,Credit/debit note,Resolved
+EXC-00693,INV-006979,INL-007317,POL-006980,S04,PRICE - invoice above PO,1193.87,2026-05-02,2026-05-12,Credit/debit note,Resolved
+EXC-00694,INV-006992,INL-007333,POL-007072,S07,DISCOUNT - agreed discount missing,3947.1,2026-05-01,2026-05-17,Credit/debit note,Resolved
+EXC-00695,INV-007001,INL-007342,POL-007018,S07,PRICE - invoice above PO,4659.52,2026-05-04,2026-05-12,Credit/debit note,Resolved
+EXC-00696,INV-007029,INL-007371,POL-007093,S31,DISCOUNT - agreed discount missing,535.04,2026-05-06,2026-05-17,Credit/debit note,Resolved
+EXC-00697,INV-007056,INL-007400,POL-007068,S08,DISCOUNT - agreed discount missing,787.33,2026-05-07,2026-05-31,Credit/debit note,Resolved
+EXC-00698,INV-007081,INL-007425,POL-007139,S32,TAX - wrong rate,20.91,2026-05-08,2026-05-23,Credit/debit note,Resolved
+EXC-00699,INV-007090,INL-007434,POL-007226,S32,QUANTITY - billed above accepted,1037.37,2026-05-08,2026-05-20,Credit/debit note,Resolved
+EXC-00700,INV-007130,INL-007476,POL-007198,S47,PRICE - invoice above PO,1941.28,2026-05-13,2026-05-16,Credit/debit note,Resolved
+EXC-00701,INV-007144,INL-007491,POL-007008,S40,DISCOUNT - agreed discount missing,334.33,2026-05-12,2026-06-03,Credit/debit note,Resolved
+EXC-00702,INV-007159,INL-007507,POL-007055,S40,TAX - wrong rate,136.45,2026-05-13,2026-05-22,Credit/debit note,Resolved
+EXC-00703,INV-007162,INL-007510,POL-007327,S52,DISCOUNT - agreed discount missing,138.14,2026-05-13,2026-05-24,Credit/debit note,Resolved
+EXC-00704,INV-007166,INL-007514,POL-007232,S33,QUANTITY - billed above accepted,1017.49,2026-05-16,2026-06-04,Credit/debit note,Resolved
+EXC-00705,INV-007168,INL-007517,POL-007236,S38,QUANTITY - billed above accepted,1110.09,2026-05-16,2026-05-31,Credit/debit note,Resolved
+EXC-00706,INV-007170,INL-007519,POL-007283,S50,DISCOUNT - agreed discount missing,1729.9,2026-05-15,2026-06-04,Credit/debit note,Resolved
+EXC-00707,INV-007178,INL-007529,POL-007268,S35,DISCOUNT - agreed discount missing,382.14,2026-05-17,2026-05-28,Credit/debit note,Resolved
+EXC-00708,INV-007185,INL-007536,POL-007296,S21,QUANTITY - billed above accepted,1486.78,2026-05-16,2026-05-24,Credit/debit note,Resolved
+EXC-00709,INV-007191,INL-007542,POL-007314,S32,DISCOUNT - agreed discount missing,44.75,2026-05-17,2026-06-20,Credit/debit note,Resolved
+EXC-00710,INV-007197,INL-007548,POL-007203,S04,DISCOUNT - agreed discount missing,1097.18,2026-05-19,2026-05-31,Credit/debit note,Resolved
+EXC-00711,INV-007200,INL-007551,POL-007249,S07,DISCOUNT - agreed discount missing,277.0,2026-05-17,2026-06-12,Credit/debit note,Resolved
+EXC-00712,INV-007207,INL-007559,POL-006983,S20,PRICE - invoice above PO,1828.02,2026-05-18,2026-06-01,Credit/debit note,Resolved
+EXC-00713,INV-007208,INL-007560,POL-007028,S24,QUANTITY - billed above accepted,6749.35,2026-05-18,2026-05-22,Credit/debit note,Resolved
+EXC-00714,INV-007218,INL-007571,POL-007330,S07,DISCOUNT - agreed discount missing,1973.55,2026-05-19,2026-06-04,Accepted and paid (leakage),Resolved
+EXC-00715,INV-007250,INL-007604,POL-007131,S27,PRICE - invoice above PO,688.22,2026-05-22,2026-06-03,Accepted and paid (leakage),Resolved
+EXC-00716,INV-007254,INL-007608,POL-007306,S29,DISCOUNT - agreed discount missing,236.49,2026-05-21,2026-06-05,Accepted and paid (leakage),Resolved
+EXC-00717,INV-007258,INL-007613,POL-007321,S36,TAX - wrong rate,64.86,2026-05-21,2026-05-30,Credit/debit note,Resolved
+EXC-00718,INV-007287,INL-007643,POL-007207,S05,TAX - wrong rate,505.48,2026-05-25,2026-06-21,Credit/debit note,Resolved
+EXC-00719,INV-007296,INL-007652,POL-007390,S33,PRICE - invoice above PO,1354.64,2026-05-26,2026-05-31,Accepted and paid (leakage),Resolved
+EXC-00720,INV-007299,INL-007655,POL-007397,S38,DISCOUNT - agreed discount missing,76.07,2026-05-24,2026-06-24,Credit/debit note,Resolved
+EXC-00721,INV-007315,INL-007672,POL-007187,S33,DISCOUNT - agreed discount missing,77.47,2026-05-27,2026-06-17,Credit/debit note,Resolved
+EXC-00722,INV-007321,INL-007678,POL-007281,S47,DISCOUNT - agreed discount missing,306.58,2026-05-26,2026-06-06,Credit/debit note,Resolved
+EXC-00723,INV-007334,INL-007691,POL-007230,S33,DISCOUNT - agreed discount missing,170.09,2026-05-28,2026-06-05,Credit/debit note,Resolved
+EXC-00724,INV-007350,INL-007707,POL-007398,S38,DISCOUNT - agreed discount missing,44.68,2026-05-29,2026-06-02,Credit/debit note,Resolved
+EXC-00725,INV-007352,INL-007709,POL-007415,S47,DISCOUNT - agreed discount missing,613.15,2026-05-29,2026-06-21,Credit/debit note,Resolved
+EXC-00726,INV-007371,INL-007729,POL-007400,S38,DISCOUNT - agreed discount missing,101.43,2026-05-30,2026-07-12,Credit/debit note,Resolved
+EXC-00727,INV-007379,INL-007737,POL-007217,S28,QUANTITY - billed above accepted,43855.7,2026-05-31,2026-06-25,Credit/debit note,Resolved
+EXC-00728,INV-007392,INL-007751,POL-007435,S31,DISCOUNT - agreed discount missing,315.13,2026-06-02,2026-06-28,Accepted and paid (leakage),Resolved
+EXC-00729,INV-007404,INL-007763,POL-007379,S26,PRICE - invoice above PO,1068.69,2026-06-04,2026-06-27,Credit/debit note,Resolved
+EXC-00730,INV-007407,INL-007766,POL-007443,S37,DISCOUNT - agreed discount missing,82.61,2026-06-04,2026-06-12,Credit/debit note,Resolved
+EXC-00731,INV-007415,INL-007775,POL-007509,S23,DISCOUNT - agreed discount missing,163.02,2026-06-03,2026-06-14,Accepted and paid (leakage),Resolved
+EXC-00732,INV-007423,INL-007783,POL-007417,S49,QUANTITY - billed above accepted,46681.39,2026-06-03,2026-06-12,Credit/debit note,Resolved
+EXC-00733,INV-007438,INL-007799,POL-007371,S22,PRICE - invoice above PO,151.72,2026-06-06,2026-06-09,Accepted and paid (leakage),Resolved
+EXC-00734,INV-007443,INL-007804,POL-007393,S35,PRICE - invoice above PO,95.31,2026-06-06,2026-07-20,Accepted and paid (leakage),Resolved
+EXC-00735,INV-007443,INL-007805,POL-007394,S35,DISCOUNT - agreed discount missing,162.41,2026-06-05,2026-06-18,Credit/debit note,Resolved
+EXC-00736,INV-007463,INL-007825,POL-007503,S08,DISCOUNT - agreed discount missing,918.63,2026-06-07,2026-06-21,Accepted and paid (leakage),Resolved
+EXC-00737,INV-007482,INL-007845,POL-007536,S48,DISCOUNT - agreed discount missing,989.77,2026-06-08,2026-06-10,Credit/debit note,Resolved
+EXC-00738,INV-007513,INL-007877,POL-007618,S32,DISCOUNT - agreed discount missing,44.75,2026-06-10,2026-06-16,Credit/debit note,Resolved
+EXC-00739,INV-007517,INL-007881,POL-007596,S50,TAX - wrong rate,486.38,2026-06-10,2026-06-23,Credit/debit note,Resolved
+EXC-00740,INV-007523,INL-007887,POL-007638,S22,PRICE - invoice above PO,184.65,2026-06-12,2026-06-25,Credit/debit note,Resolved
+EXC-00741,INV-007527,INL-007891,POL-007575,S33,QUANTITY - billed above accepted,3098.95,2026-06-11,2026-06-21,Credit/debit note,Resolved
+EXC-00742,INV-007538,INL-007904,POL-007570,S32,DISCOUNT - agreed discount missing,257.86,2026-06-12,2026-07-01,Accepted and paid (leakage),Resolved
+EXC-00743,INV-007541,INL-007907,POL-007632,S36,DISCOUNT - agreed discount missing,295.42,2026-06-13,2026-06-30,Credit/debit note,Resolved
+EXC-00744,INV-007564,INL-007931,POL-007660,S53,DISCOUNT - agreed discount missing,511.8,2026-06-16,2026-07-01,Accepted and paid (leakage),Resolved
+EXC-00745,INV-007568,INL-007935,POL-007552,S21,DISCOUNT - agreed discount missing,478.68,2026-06-16,2026-06-22,Accepted and paid (leakage),Resolved
+EXC-00746,INV-007569,INL-007936,POL-007554,S22,QUANTITY - billed above accepted,16117.2,2026-06-17,2026-07-14,Credit/debit note,Resolved
+EXC-00747,INV-007577,INL-007944,POL-007512,S27,PRICE - invoice above PO,1696.79,2026-06-17,2026-06-24,Credit/debit note,Resolved
+EXC-00748,INV-007612,INL-007980,POL-007655,S40,PRICE - invoice above PO,369.86,2026-06-19,2026-06-22,Credit/debit note,Resolved
+EXC-00749,INV-007632,INL-008001,POL-007629,S07,DISCOUNT - agreed discount missing,1973.55,2026-06-23,2026-07-07,Accepted and paid (leakage),Resolved
+EXC-00750,INV-007640,INL-008009,POL-007696,S38,DISCOUNT - agreed discount missing,89.75,2026-06-22,2026-07-02,Credit/debit note,Resolved
+EXC-00751,INV-007654,INL-008023,POL-007734,S36,DISCOUNT - agreed discount missing,270.8,2026-06-23,2026-07-17,Accepted and paid (leakage),Resolved
+EXC-00752,INV-007657,INL-008026,POL-007585,S40,QUANTITY - billed above accepted,5552.22,2026-06-24,2026-07-12,Credit/debit note,Resolved
+EXC-00753,INV-007659,INL-008028,POL-007591,S44,PRICE - invoice above PO,187.08,2026-06-23,2026-06-28,Credit/debit note,Resolved
+EXC-00754,INV-007665,INL-008034,POL-007551,S21,DISCOUNT - agreed discount missing,239.34,2026-06-24,2026-07-07,Credit/debit note,Resolved
+EXC-00755,INV-007671,INL-008041,POL-007730,S35,DISCOUNT - agreed discount missing,339.68,2026-06-26,2026-07-16,Credit/debit note,Resolved
+EXC-00756,INV-007673,INL-008043,POL-007590,S42,PRICE - invoice above PO,410.82,2026-06-26,2026-07-01,Accepted and paid (leakage),Resolved
+EXC-00757,INV-007706,INL-008078,POL-007678,S26,QUANTITY - billed above accepted,13202.74,2026-06-28,2026-07-13,Credit/debit note,Resolved
+EXC-00758,INV-007708,INL-008080,POL-007792,S35,DISCOUNT - agreed discount missing,360.91,2026-06-28,2026-07-08,Credit/debit note,Resolved
+EXC-00759,INV-007722,INL-008095,POL-007722,S26,DISCOUNT - agreed discount missing,175.0,2026-06-29,2026-07-02,Credit/debit note,Resolved
+EXC-00760,INV-007725,INL-008098,POL-007684,S30,TAX - wrong rate,110.7,2026-06-30,2026-07-04,Credit/debit note,Resolved
+EXC-00761,INV-007750,INL-008124,POL-007764,S07,PRICE - invoice above PO,9088.95,2026-07-02,2026-07-26,Credit/debit note,Resolved
+EXC-00762,INV-007763,INL-008137,POL-007859,S07,DISCOUNT - agreed discount missing,1973.55,2026-07-03,2026-07-07,Credit/debit note,Resolved
+EXC-00763,INV-007765,INL-008139,POL-007902,S24,PRICE - invoice above PO,1207.42,2026-07-02,2026-07-17,Credit/debit note,Resolved
+EXC-00764,INV-007773,INL-008147,POL-007748,S47,QUANTITY - billed above accepted,40263.69,2026-07-01,2026-07-15,Credit/debit note,Resolved
+EXC-00765,INV-007800,INL-008174,POL-007872,S26,DISCOUNT - agreed discount missing,291.67,2026-07-03,2026-08-04,Credit/debit note,Resolved
+EXC-00766,INV-007802,INL-008176,POL-007823,S29,DISCOUNT - agreed discount missing,109.26,2026-07-05,2026-07-09,Credit/debit note,Resolved
+EXC-00767,INV-007809,INL-008185,POL-007899,S08,DISCOUNT - agreed discount missing,1224.84,2026-07-04,2026-07-17,Credit/debit note,Resolved
+EXC-00768,INV-007836,INL-008214,POL-007874,S31,DISCOUNT - agreed discount missing,25.7,2026-07-06,2026-07-18,Credit/debit note,Resolved
+EXC-00769,INV-007838,INL-008216,POL-007860,S07,PRICE - invoice above PO,1711.0,2026-07-09,2026-07-26,Credit/debit note,Resolved
+EXC-00770,INV-007838,INL-008216,POL-007860,S07,DISCOUNT - agreed discount missing,554.01,2026-07-08,2026-07-10,Credit/debit note,Resolved
+EXC-00771,INV-007844,INL-008222,POL-007917,S30,PRICE - invoice above PO,303.46,2026-07-08,2026-07-28,Credit/debit note,Resolved
+EXC-00772,INV-007846,INL-008224,POL-007934,S36,DISCOUNT - agreed discount missing,168.38,2026-07-07,2026-07-29,Credit/debit note,Resolved
+EXC-00773,INV-007853,INL-008232,POL-008015,S23,PRICE - invoice above PO,81.11,2026-07-10,2026-07-18,Credit/debit note,Resolved
+EXC-00774,INV-007860,INL-008240,POL-007945,S44,DISCOUNT - agreed discount missing,201.61,2026-07-08,2026-07-12,Credit/debit note,Resolved
+EXC-00775,INV-007885,INL-008267,POL-008034,S32,DISCOUNT - agreed discount missing,184.5,2026-07-12,2026-08-03,Credit/debit note,Resolved
+EXC-00776,INV-007887,INL-008269,POL-007796,S36,DISCOUNT - agreed discount missing,21.05,2026-07-11,2026-07-13,Credit/debit note,Resolved
+EXC-00777,INV-007896,INL-008279,POL-007967,S19,PRICE - invoice above PO,491.88,2026-07-12,2026-07-26,Credit/debit note,Resolved
+EXC-00778,INV-007905,INL-008289,POL-007926,S33,DISCOUNT - agreed discount missing,153.08,2026-07-12,2026-07-25,Credit/debit note,Resolved
+EXC-00779,INV-007932,INL-008319,POL-008050,S21,DISCOUNT - agreed discount missing,177.95,2026-07-15,2026-07-20,Credit/debit note,Resolved
+EXC-00780,INV-007940,INL-008327,POL-007712,S19,DISCOUNT - agreed discount missing,700.17,2026-07-17,2026-07-27,Credit/debit note,Resolved
+EXC-00781,INV-007944,INL-008332,POL-008059,S21,PRICE - invoice above PO,163.41,2026-07-15,2026-07-21,Credit/debit note,Resolved
+EXC-00782,INV-007950,INL-008338,POL-008006,S07,DISCOUNT - agreed discount missing,277.0,2026-07-16,2026-07-25,Accepted and paid (leakage),Resolved
+EXC-00783,INV-007963,INL-008352,POL-008100,S30,DISCOUNT - agreed discount missing,204.15,2026-07-17,2026-07-31,Credit/debit note,Resolved
+EXC-00784,INV-007979,INL-008368,POL-008106,S32,DISCOUNT - agreed discount missing,72.25,2026-07-20,2026-09-02,Accepted and paid (leakage),Resolved
+EXC-00785,INV-008011,INL-008401,POL-008120,S44,QUANTITY - billed above accepted,14369.52,2026-07-20,2026-07-25,Credit/debit note,Resolved
+EXC-00786,INV-008017,INL-008407,POL-008145,S29,DISCOUNT - agreed discount missing,54.63,2026-07-22,2026-08-06,Credit/debit note,Resolved
+EXC-00787,INV-008024,INL-008415,POL-008132,S19,PRICE - invoice above PO,266.21,2026-07-23,2026-08-12,Accepted and paid (leakage),Resolved
+EXC-00788,INV-008031,INL-008422,POL-008035,S33,DISCOUNT - agreed discount missing,306.16,2026-07-24,2026-07-30,Credit/debit note,Resolved
+EXC-00789,INV-008043,INL-008436,POL-008188,S28,PRICE - invoice above PO,178.86,2026-07-23,2026-07-30,Credit/debit note,Resolved
+EXC-00790,INV-008044,INL-008437,POL-007781,S29,QUANTITY - billed above accepted,18423.76,2026-07-25,2026-08-08,Credit/debit note,Resolved
+EXC-00791,INV-008064,INL-008457,POL-007506,S01,PRICE - invoice above PO,34462.48,2026-07-25,2026-08-18,Credit/debit note,Resolved
+EXC-00792,INV-008066,INL-008459,POL-008058,S21,QUANTITY - billed above accepted,1438.45,2026-07-27,2026-08-28,Credit/debit note,Resolved
+EXC-00793,INV-008073,INL-008466,POL-008154,S35,QUANTITY - billed above accepted,18105.27,2026-07-25,2026-07-28,Credit/debit note,Resolved
+EXC-00794,INV-008075,INL-008468,POL-007882,S37,QUANTITY - billed above accepted,4584.28,2026-07-26,2026-08-10,Credit/debit note,Resolved
+EXC-00795,INV-008079,INL-008472,POL-008130,S07,DISCOUNT - agreed discount missing,694.29,2026-07-26,2026-07-29,Accepted and paid (leakage),Resolved
+EXC-00796,INV-008094,INL-008488,POL-008081,S08,DISCOUNT - agreed discount missing,1837.26,2026-07-29,2026-08-04,Credit/debit note,Resolved
+EXC-00797,INV-008096,INL-008490,POL-008086,S19,PRICE - invoice above PO,844.43,2026-07-27,2026-08-07,Credit/debit note,Resolved
+EXC-00798,INV-008109,INL-008503,POL-007842,S40,DISCOUNT - agreed discount missing,186.65,2026-07-29,2026-08-03,Accepted and paid (leakage),Resolved
+EXC-00799,INV-008114,INL-008508,POL-007758,S01,QUANTITY - billed above accepted,31191.17,2026-07-28,2026-08-06,Credit/debit note,Resolved
+EXC-00800,INV-008115,INL-008509,POL-008233,S21,PRICE - invoice above PO,222.14,2026-07-30,2026-08-04,Accepted and paid (leakage),Resolved
+EXC-00801,INV-008117,INL-008512,POL-008177,S22,DISCOUNT - agreed discount missing,226.62,2026-07-28,2026-08-09,Credit/debit note,Resolved
+EXC-00802,INV-008122,INL-008517,POL-008161,S38,PRICE - invoice above PO,64.32,2026-07-29,2026-08-10,Credit/debit note,Resolved
+EXC-00803,INV-008123,INL-008518,POL-008214,S38,DISCOUNT - agreed discount missing,143.6,2026-07-30,2026-08-14,Credit/debit note,Resolved
+EXC-00804,INV-008143,INL-008539,POL-008278,S21,DISCOUNT - agreed discount missing,177.95,2026-08-01,2026-08-07,Credit/debit note,Resolved
+EXC-00805,INV-008146,INL-008542,POL-008092,S27,DISCOUNT - agreed discount missing,263.78,2026-08-01,2026-08-25,Credit/debit note,Resolved
+EXC-00806,INV-008150,INL-008547,POL-008151,S35,QUANTITY - billed above accepted,11308.71,2026-08-01,2026-08-10,Credit/debit note,Resolved
+EXC-00807,INV-008153,INL-008550,POL-007994,S43,PRICE - invoice above PO,2668.25,2026-08-01,2026-08-05,Accepted and paid (leakage),Resolved
+EXC-00808,INV-008156,INL-008553,POL-007594,S03,QUANTITY - billed above accepted,9473.67,2026-08-01,2026-08-04,Credit/debit note,Resolved
+EXC-00809,INV-008156,INL-008553,POL-007594,S03,DISCOUNT - agreed discount missing,555.76,2026-08-02,2026-08-25,Credit/debit note,Resolved
+EXC-00810,INV-008167,INL-008565,POL-008308,S53,PRICE - invoice above PO,478.6,2026-08-01,2026-08-04,Credit/debit note,Resolved
+EXC-00811,INV-008175,INL-008573,POL-008096,S28,DISCOUNT - agreed discount missing,109.3,2026-08-01,2026-08-19,Credit/debit note,Resolved
+EXC-00812,INV-008176,INL-008574,POL-008190,S29,PRICE - invoice above PO,266.87,2026-08-03,2026-08-22,Accepted and paid (leakage),Resolved
+EXC-00813,INV-008184,INL-008583,POL-008074,S40,DISCOUNT - agreed discount missing,74.27,2026-08-02,2026-08-20,Credit/debit note,Resolved
+EXC-00814,INV-008191,INL-008591,POL-008236,S22,DISCOUNT - agreed discount missing,113.31,2026-08-02,2026-09-10,Credit/debit note,Resolved
+EXC-00815,INV-008200,INL-008600,POL-008175,S21,DISCOUNT - agreed discount missing,636.59,2026-08-05,2026-08-07,Credit/debit note,Resolved
+EXC-00816,INV-008208,INL-008610,POL-007962,S19,DISCOUNT - agreed discount missing,1050.26,2026-08-06,2026-08-17,Credit/debit note,Resolved
+EXC-00817,INV-008215,INL-008617,POL-008069,S33,DISCOUNT - agreed discount missing,68.03,2026-08-06,2026-08-27,Credit/debit note,Resolved
+EXC-00818,INV-008230,INL-008633,POL-008298,S35,PRICE - invoice above PO,325.99,2026-08-07,2026-08-10,Credit/debit note,Resolved
+EXC-00819,INV-008248,INL-008651,POL-008284,S29,PRICE - invoice above PO,168.41,2026-08-09,2026-08-14,Accepted and paid (leakage),Resolved
+EXC-00820,INV-008283,INL-008687,POL-008321,S27,QUANTITY - billed above accepted,14087.74,2026-08-12,2026-08-22,Credit/debit note,Resolved
+EXC-00821,INV-008294,INL-008698,POL-008432,S53,DISCOUNT - agreed discount missing,255.9,2026-08-13,2026-08-25,Credit/debit note,Resolved
+EXC-00822,INV-008299,INL-008703,POL-008363,S27,DISCOUNT - agreed discount missing,175.85,2026-08-14,2026-08-20,Accepted and paid (leakage),Resolved
+EXC-00823,INV-008300,INL-008704,POL-008323,S29,TAX - wrong rate,78.16,2026-08-12,2026-08-29,Credit/debit note,Resolved
+EXC-00824,INV-008303,INL-008708,POL-008408,S32,DISCOUNT - agreed discount missing,44.75,2026-08-12,2026-08-17,Credit/debit note,Resolved
+EXC-00825,INV-008315,INL-008720,POL-008119,S43,DISCOUNT - agreed discount missing,288.95,2026-08-13,2026-08-18,Credit/debit note,Resolved
+EXC-00826,INV-008335,INL-008741,POL-008277,S21,PRICE - invoice above PO,91.7,2026-08-15,2026-08-24,Credit/debit note,Resolved
+EXC-00827,INV-008344,INL-008750,POL-008324,S30,TAX - wrong rate,51.54,2026-08-16,2026-08-29,Credit/debit note,Resolved
+EXC-00828,INV-008346,INL-008752,POL-008293,S33,PRICE - invoice above PO,903.36,2026-08-17,2026-08-30,Accepted and paid (leakage),Resolved
+EXC-00829,INV-008352,INL-008758,POL-008342,S08,DISCOUNT - agreed discount missing,768.71,2026-08-18,2026-08-27,Credit/debit note,Resolved
+EXC-00830,INV-008356,INL-008762,POL-008447,S22,DISCOUNT - agreed discount missing,33.44,2026-08-16,2026-09-04,Accepted and paid (leakage),Resolved
+EXC-00831,INV-008360,INL-008767,POL-008454,S29,DISCOUNT - agreed discount missing,236.49,2026-08-18,2026-09-03,Credit/debit note,Resolved
+EXC-00832,INV-008361,INL-008768,POL-008404,S30,QUANTITY - billed above accepted,7298.4,2026-08-17,2026-09-05,Credit/debit note,Resolved
+EXC-00833,INV-008368,INL-008775,POL-008400,S22,DISCOUNT - agreed discount missing,226.34,2026-08-17,2026-09-01,Credit/debit note,Resolved
+EXC-00834,INV-008392,INL-008799,POL-008306,S44,DISCOUNT - agreed discount missing,70.13,2026-08-18,2026-08-24,Credit/debit note,Resolved
+EXC-00835,INV-008395,INL-008802,POL-008390,S17,PRICE - invoice above PO,1522.2,2026-08-19,2026-09-08,Credit/debit note,Resolved
+EXC-00836,INV-008426,INL-008835,POL-008457,S29,PRICE - invoice above PO,1451.94,2026-08-23,2026-09-04,Credit/debit note,Resolved
+EXC-00837,INV-008431,INL-008841,POL-007958,S03,DISCOUNT - agreed discount missing,1754.23,2026-08-22,2026-09-14,Credit/debit note,Resolved
+EXC-00838,INV-008438,INL-008848,POL-008515,S31,DISCOUNT - agreed discount missing,187.26,2026-08-22,2026-09-10,Credit/debit note,Resolved
+EXC-00839,INV-008442,INL-008852,POL-007939,S39,DISCOUNT - agreed discount missing,692.86,2026-08-23,2026-08-28,Accepted and paid (leakage),Resolved
+EXC-00840,INV-008449,INL-008859,POL-008494,S26,QUANTITY - billed above accepted,13576.75,2026-08-23,2026-08-29,Credit/debit note,Resolved
+EXC-00841,INV-008464,INL-008875,POL-008453,S28,QUANTITY - billed above accepted,30870.39,2026-08-25,2026-08-29,Credit/debit note,Resolved
+EXC-00842,INV-008464,INL-008875,POL-008453,S28,DISCOUNT - agreed discount missing,308.7,2026-08-25,2026-09-10,Accepted and paid (leakage),Resolved
+EXC-00843,INV-008470,INL-008881,POL-008428,S45,DISCOUNT - agreed discount missing,46.3,2026-08-25,2026-09-17,Credit/debit note,Resolved
+EXC-00844,INV-008473,INL-008884,POL-007904,S01,QUANTITY - billed above accepted,87462.58,2026-08-26,2026-09-13,Credit/debit note,Resolved
+EXC-00845,INV-008477,INL-008889,POL-008544,S21,DISCOUNT - agreed discount missing,177.73,2026-08-26,2026-09-19,Credit/debit note,Resolved
+EXC-00846,INV-008479,INL-008891,POL-008552,S27,DISCOUNT - agreed discount missing,83.25,2026-08-26,2026-09-01,Credit/debit note,Resolved
+EXC-00847,INV-008500,INL-008913,POL-008566,S38,DISCOUNT - agreed discount missing,55.54,2026-08-26,2026-09-01,Credit/debit note,Resolved
+EXC-00848,INV-008548,INL-008963,POL-008356,S21,DISCOUNT - agreed discount missing,159.15,2026-08-30,2026-10-06,Credit/debit note,Resolved
+EXC-00849,INV-008568,INL-008983,POL-008613,S53,QUANTITY - billed above accepted,25078.04,2026-09-01,2026-09-09,Credit/debit note,Resolved
+EXC-00850,INV-008571,INL-008986,POL-008683,S21,DISCOUNT - agreed discount missing,399.89,2026-09-02,2026-09-21,Credit/debit note,Resolved
+EXC-00851,INV-008617,INL-009034,POL-008676,S07,DISCOUNT - agreed discount missing,3947.1,2026-09-05,2026-09-10,Accepted and paid (leakage),Resolved
+EXC-00852,INV-008628,INL-009045,POL-008745,S38,DISCOUNT - agreed discount missing,78.49,2026-09-06,2026-09-14,Credit/debit note,Resolved
+EXC-00853,INV-008635,INL-009052,POL-008541,S07,DISCOUNT - agreed discount missing,519.44,2026-09-06,2026-09-18,Accepted and paid (leakage),Resolved
+EXC-00854,INV-008636,INL-009053,POL-008621,S07,DISCOUNT - agreed discount missing,986.77,2026-09-05,2026-09-22,Accepted and paid (leakage),Resolved
+EXC-00855,INV-008645,INL-009063,POL-008669,S08,DISCOUNT - agreed discount missing,1837.26,2026-09-07,2026-09-24,Credit/debit note,Resolved
+EXC-00856,INV-008650,INL-009068,POL-008648,S33,QUANTITY - billed above accepted,1017.49,2026-09-08,2026-09-29,Credit/debit note,Resolved
+EXC-00857,INV-008656,INL-009075,POL-008549,S24,PRICE - invoice above PO,473.86,2026-09-08,2026-09-27,Credit/debit note,Resolved
+EXC-00858,INV-008686,INL-009107,POL-008737,S35,DISCOUNT - agreed discount missing,64.75,2026-09-10,2026-09-17,Credit/debit note,Resolved
+EXC-00859,INV-008707,INL-009129,POL-008755,S51,DISCOUNT - agreed discount missing,232.56,2026-09-10,2026-09-12,Credit/debit note,Resolved
+EXC-00860,INV-008710,INL-009132,POL-008396,S20,DISCOUNT - agreed discount missing,406.75,2026-09-13,2026-09-19,Accepted and paid (leakage),Resolved
+EXC-00861,INV-008714,INL-009137,POL-008691,S27,DISCOUNT - agreed discount missing,175.85,2026-09-11,2026-09-18,Credit/debit note,Resolved
+EXC-00862,INV-008726,INL-009149,POL-008714,S07,DISCOUNT - agreed discount missing,676.14,2026-09-13,2026-10-02,Credit/debit note,Resolved
+EXC-00863,INV-008742,INL-009167,POL-008824,S29,DISCOUNT - agreed discount missing,182.1,2026-09-15,2026-09-21,Credit/debit note,Resolved
+EXC-00864,INV-008745,INL-009170,POL-008843,S36,DISCOUNT - agreed discount missing,673.51,2026-09-15,2026-10-04,Credit/debit note,Resolved
+EXC-00865,INV-008751,INL-009176,POL-008831,S32,PRICE - invoice above PO,313.18,2026-09-15,2026-09-22,Credit/debit note,Resolved
+EXC-00866,INV-008760,INL-009185,POL-008811,S19,PRICE - invoice above PO,144.34,2026-09-15,2026-10-03,Credit/debit note,Resolved
+EXC-00867,INV-008769,INL-009194,POL-008860,S07,DISCOUNT - agreed discount missing,986.77,2026-09-17,2026-10-04,Credit/debit note,Resolved
+EXC-00868,INV-008787,INL-009212,POL-008805,S07,DISCOUNT - agreed discount missing,2768.89,2026-09-18,2026-09-21,Credit/debit note,Resolved
+EXC-00869,INV-008794,INL-009219,POL-008790,S36,QUANTITY - billed above accepted,390.04,2026-09-19,2026-10-07,Credit/debit note,Resolved
+EXC-00870,INV-008831,INL-009257,POL-008857,S48,QUANTITY - billed above accepted,48498.54,2026-09-21,2026-10-13,Credit/debit note,Resolved
+EXC-00871,INV-008843,INL-009269,POL-008933,S32,DISCOUNT - agreed discount missing,73.36,2026-09-22,2026-10-06,Credit/debit note,Resolved
+EXC-00872,INV-008848,INL-009274,POL-008943,S38,QUANTITY - billed above accepted,7612.04,2026-09-20,2026-10-02,Credit/debit note,Resolved
+EXC-00873,INV-008848,INL-009275,POL-008944,S38,DISCOUNT - agreed discount missing,118.33,2026-09-21,2026-10-09,Credit/debit note,Resolved
+EXC-00874,INV-008851,INL-009278,POL-008899,S07,TAX - wrong rate,308.31,2026-09-21,2026-10-04,Credit/debit note,Resolved
+EXC-00875,INV-008852,INL-009279,POL-008764,S14,QUANTITY - billed above accepted,2518.59,2026-09-21,2026-09-29,Credit/debit note,Resolved
+EXC-00876,INV-008852,INL-009279,POL-008764,S14,PRICE - invoice above PO,2156.45,2026-09-23,2026-10-03,Credit/debit note,Resolved
+EXC-00877,INV-008868,INL-009296,POL-008994,S35,PRICE - invoice above PO,351.63,2026-09-22,2026-10-07,Credit/debit note,Resolved
+EXC-00878,INV-008878,INL-009306,POL-008928,S30,PRICE - invoice above PO,173.71,2026-09-25,2026-09-29,Credit/debit note,Resolved
+EXC-00879,INV-008884,INL-009313,POL-008870,S08,DISCOUNT - agreed discount missing,918.63,2026-09-25,2026-09-29,Credit/debit note,Resolved
+EXC-00880,INV-008889,INL-009319,POL-008941,S37,PRICE - invoice above PO,345.66,2026-09-24,2026-10-21,Accepted and paid (leakage),Resolved
+EXC-00881,INV-008896,INL-009326,POL-008805,S07,DISCOUNT - agreed discount missing,1178.21,2026-09-25,2026-10-20,Accepted and paid (leakage),Resolved
+EXC-00882,INV-008951,INL-009383,POL-009027,S30,DISCOUNT - agreed discount missing,68.05,2026-09-29,2026-10-05,Credit/debit note,Resolved
+EXC-00883,INV-008958,INL-009390,POL-008527,S44,PRICE - invoice above PO,1666.7,2026-09-28,2026-10-05,Credit/debit note,Resolved
+EXC-00884,INV-008961,INL-009393,POL-009009,S07,DISCOUNT - agreed discount missing,986.77,2026-09-29,2026-10-12,Credit/debit note,Resolved
+EXC-00885,INV-008969,INL-009401,POL-009090,S31,PRICE - invoice above PO,763.09,2026-09-29,2026-10-01,Accepted and paid (leakage),Resolved
+EXC-00886,INV-008974,INL-009406,POL-009042,S38,PRICE - invoice above PO,328.45,2026-09-29,2026-10-29,Credit/debit note,Resolved
+EXC-00887,INV-009003,INL-009437,POL-009123,S27,DISCOUNT - agreed discount missing,81.98,2026-10-03,2026-10-13,Accepted and paid (leakage),Resolved
+EXC-00888,INV-009010,INL-009444,POL-009101,S41,PRICE - invoice above PO,286.24,2026-10-02,2026-10-15,Credit/debit note,Resolved
+EXC-00889,INV-009012,INL-009446,POL-009012,S08,DISCOUNT - agreed discount missing,918.63,2026-10-04,2026-11-15,Credit/debit note,Resolved
+EXC-00890,INV-009013,INL-009447,POL-008534,S09,QUANTITY - billed above accepted,585161.96,2026-10-04,2026-10-18,Credit/debit note,Resolved
+EXC-00891,INV-009014,INL-009448,POL-008906,S21,QUANTITY - billed above accepted,1434.78,2026-10-05,2026-10-13,Credit/debit note,Resolved
+EXC-00892,INV-009027,INL-009461,POL-008967,S08,PRICE - invoice above PO,1272.04,2026-10-06,2026-10-15,Accepted and paid (leakage),Resolved
+EXC-00893,INV-009028,INL-009462,POL-009073,S22,QUANTITY - billed above accepted,4007.28,2026-10-05,2026-10-25,Credit/debit note,Resolved
+EXC-00894,INV-009030,INL-009464,POL-009082,S26,QUANTITY - billed above accepted,2376.49,2026-10-04,2026-10-22,Credit/debit note,Resolved
+EXC-00895,INV-009038,INL-009473,POL-009044,S38,PRICE - invoice above PO,242.14,2026-10-06,2026-11-06,Credit/debit note,Resolved
+EXC-00896,INV-009049,INL-009484,POL-009089,S30,TAX - wrong rate,65.33,2026-10-07,2026-10-13,Credit/debit note,Resolved
+EXC-00897,INV-009053,INL-009488,POL-009109,S07,PRICE - invoice above PO,4649.2,2026-10-06,2026-10-14,Credit/debit note,Resolved
+EXC-00898,INV-009058,INL-009493,POL-009087,S29,DISCOUNT - agreed discount missing,56.05,2026-10-06,2026-10-29,Credit/debit note,Resolved
+EXC-00899,INV-009064,INL-009499,POL-009155,S46,DISCOUNT - agreed discount missing,448.22,2026-10-08,2026-10-13,Credit/debit note,Resolved
+EXC-00900,INV-009073,INL-009508,POL-008918,S27,PRICE - invoice above PO,1507.97,2026-10-07,2026-10-15,Credit/debit note,Resolved
+EXC-00901,INV-009075,INL-009510,POL-009131,S31,PRICE - invoice above PO,251.64,2026-10-09,2026-10-16,Accepted and paid (leakage),Resolved
+EXC-00902,INV-009136,INL-009571,POL-008713,S01,DISCOUNT - agreed discount missing,7363.88,2026-10-13,2026-10-17,Accepted and paid (leakage),Resolved
+EXC-00903,INV-009139,INL-009574,POL-008974,S22,DISCOUNT - agreed discount missing,79.2,2026-10-14,2026-10-16,Accepted and paid (leakage),Resolved
+EXC-00904,INV-009168,INL-009604,POL-009195,S07,DISCOUNT - agreed discount missing,185.98,2026-10-14,2026-11-10,Credit/debit note,Resolved
+EXC-00905,INV-009168,INL-009605,POL-009195,S07,QUANTITY - billed above accepted,12136.51,2026-10-15,2026-10-17,Credit/debit note,Resolved
+EXC-00906,INV-009168,INL-009605,POL-009195,S07,DISCOUNT - agreed discount missing,182.05,2026-10-14,2026-10-17,Credit/debit note,Resolved
+EXC-00907,INV-009201,INL-009639,POL-009246,S07,DISCOUNT - agreed discount missing,554.01,2026-10-18,2026-10-24,Accepted and paid (leakage),Resolved
+EXC-00908,INV-009204,INL-009643,POL-008923,S29,DISCOUNT - agreed discount missing,284.9,2026-10-17,2026-11-16,Accepted and paid (leakage),Resolved
+EXC-00909,INV-009207,INL-009646,POL-009326,S32,PRICE - invoice above PO,167.73,2026-10-18,2026-11-22,Accepted and paid (leakage),Resolved
+EXC-00910,INV-009207,INL-009646,POL-009326,S32,TAX - wrong rate,51.22,2026-10-16,2026-10-21,Credit/debit note,Resolved
+EXC-00911,INV-009222,INL-009662,POL-009291,S35,TAX - wrong rate,77.96,2026-10-17,2026-10-21,Credit/debit note,Resolved
+EXC-00912,INV-009248,INL-009689,POL-009125,S28,DISCOUNT - agreed discount missing,109.3,2026-10-19,2026-10-28,Credit/debit note,Resolved
+EXC-00913,INV-009260,INL-009704,POL-009212,S27,DISCOUNT - agreed discount missing,263.78,2026-10-22,2026-10-28,Credit/debit note,Resolved
+EXC-00914,INV-009261,INL-009705,POL-009084,S28,PRICE - invoice above PO,1769.96,2026-10-22,2026-11-19,Credit/debit note,Resolved
+EXC-00915,INV-009272,INL-009717,POL-009250,S21,PRICE - invoice above PO,267.1,2026-10-23,2026-11-04,Credit/debit note,Resolved
+EXC-00916,INV-009285,INL-009730,POL-009285,S07,DISCOUNT - agreed discount missing,1973.55,2026-10-24,2026-10-28,Accepted and paid (leakage),Resolved
+EXC-00917,INV-009314,INL-009760,POL-009365,S22,PRICE - invoice above PO,318.97,2026-10-26,2026-11-03,Credit/debit note,Resolved
+EXC-00918,INV-009318,INL-009764,POL-009352,S07,DISCOUNT - agreed discount missing,1606.47,2026-10-25,2026-11-11,Credit/debit note,Resolved
+EXC-00919,INV-009324,INL-009770,POL-009376,S31,PRICE - invoice above PO,458.43,2026-10-26,2026-11-16,Accepted and paid (leakage),Resolved
+EXC-00920,INV-009336,INL-009783,POL-009425,S53,DISCOUNT - agreed discount missing,255.9,2026-10-27,2026-11-17,Credit/debit note,Resolved
+EXC-00921,INV-009338,INL-009785,POL-009356,S08,DISCOUNT - agreed discount missing,612.42,2026-10-27,2026-11-21,Credit/debit note,Resolved
+EXC-00922,INV-009347,INL-009794,POL-009334,S35,PRICE - invoice above PO,460.29,2026-10-27,2026-11-03,Credit/debit note,Resolved
+EXC-00923,INV-009361,INL-009809,POL-009197,S02,DISCOUNT - agreed discount missing,2678.95,2026-10-30,2026-11-11,Credit/debit note,Resolved
+EXC-00924,INV-009363,INL-009811,POL-009394,S08,DISCOUNT - agreed discount missing,559.26,2026-10-30,2026-11-18,Credit/debit note,Resolved
+EXC-00925,INV-009393,INL-009842,POL-009472,S22,DISCOUNT - agreed discount missing,20.65,2026-11-02,2026-11-17,Credit/debit note,Resolved
+EXC-00926,INV-009398,INL-009848,POL-009501,S37,DISCOUNT - agreed discount missing,52.88,2026-10-31,2026-11-11,Credit/debit note,Resolved
+EXC-00927,INV-009402,INL-009853,POL-009435,S22,PRICE - invoice above PO,263.91,2026-11-03,2026-11-12,Accepted and paid (leakage),Resolved
+EXC-00928,INV-009436,INL-009889,POL-009411,S31,DISCOUNT - agreed discount missing,74.0,2026-11-05,2026-11-07,Credit/debit note,Resolved
+EXC-00929,INV-009438,INL-009891,POL-009490,S32,DISCOUNT - agreed discount missing,107.4,2026-11-05,2026-11-12,Credit/debit note,Resolved
+EXC-00930,INV-009445,INL-009898,POL-009536,S22,PRICE - invoice above PO,362.84,2026-11-06,2026-11-25,Accepted and paid (leakage),Resolved
+EXC-00931,INV-009496,INL-009950,POL-009449,S38,DISCOUNT - agreed discount missing,36.22,2026-11-07,,,Open
+EXC-00932,INV-009510,INL-009964,POL-008766,S01,TAX - wrong rate,2690.38,2026-11-11,2026-11-26,Credit/debit note,Resolved
+EXC-00933,INV-009519,INL-009974,POL-009589,S36,TAX - wrong rate,114.68,2026-11-09,,,Open
+EXC-00934,INV-009536,INL-009993,POL-009613,S07,PRICE - invoice above PO,6195.0,2026-11-12,,,Open
+EXC-00935,INV-009536,INL-009993,POL-009613,S07,DISCOUNT - agreed discount missing,1973.55,2026-11-13,,,Open
+EXC-00936,INV-009542,INL-009999,POL-009213,S28,TAX - wrong rate,180.94,2026-11-11,2026-11-23,Credit/debit note,Resolved
+EXC-00937,INV-009545,INL-010002,POL-009344,S43,DISCOUNT - agreed discount missing,388.53,2026-11-11,2026-11-21,Credit/debit note,Resolved
+EXC-00938,INV-009545,INL-010002,POL-009344,S43,TAX - wrong rate,217.67,2026-11-11,2026-11-18,Credit/debit note,Resolved
+EXC-00939,INV-009549,INL-010006,POL-009360,S19,DISCOUNT - agreed discount missing,1385.92,2026-11-13,2026-11-19,Credit/debit note,Resolved
+EXC-00940,INV-009573,INL-010032,POL-009558,S27,QUANTITY - billed above accepted,2842.93,2026-11-16,2026-11-28,Credit/debit note,Resolved
+EXC-00941,INV-009575,INL-010034,POL-009580,S32,DISCOUNT - agreed discount missing,71.6,2026-11-14,2026-11-24,Credit/debit note,Resolved
+EXC-00942,INV-009612,INL-010072,POL-009342,S40,PRICE - invoice above PO,1901.44,2026-11-16,,,Open
+EXC-00943,INV-009612,INL-010072,POL-009342,S40,DISCOUNT - agreed discount missing,391.45,2026-11-18,,,Open
+EXC-00944,INV-009618,INL-010078,POL-009722,S24,QUANTITY - billed above accepted,5897.91,2026-11-19,,,Open
+EXC-00945,INV-009636,INL-010098,POL-009672,S27,DISCOUNT - agreed discount missing,351.7,2026-11-18,2026-11-26,Accepted and paid (leakage),Resolved
+EXC-00946,INV-009657,INL-010119,POL-009585,S33,PRICE - invoice above PO,358.49,2026-11-21,2026-11-25,Credit/debit note,Resolved
+EXC-00947,INV-009659,INL-010121,POL-009748,S38,QUANTITY - billed above accepted,7770.63,2026-11-21,2026-11-27,Credit/debit note,Resolved
+EXC-00948,INV-009667,INL-010129,POL-009635,S28,DISCOUNT - agreed discount missing,218.59,2026-11-22,2026-11-30,Accepted and paid (leakage),Resolved
+EXC-00949,INV-009677,INL-010139,POL-009768,S23,PRICE - invoice above PO,143.72,2026-11-23,2026-11-30,Credit/debit note,Resolved
+EXC-00950,INV-009683,INL-010146,POL-009697,S38,QUANTITY - billed above accepted,1196.7,2026-11-23,2026-11-27,Credit/debit note,Resolved
+EXC-00951,INV-009686,INL-010150,POL-009702,S46,PRICE - invoice above PO,2168.01,2026-11-21,2026-11-23,Credit/debit note,Resolved
+EXC-00952,INV-009692,INL-010156,POL-009631,S25,PRICE - invoice above PO,408.33,2026-11-23,,,Open
+EXC-00953,INV-009699,INL-010164,POL-009607,S46,DISCOUNT - agreed discount missing,1044.61,2026-11-24,,,Open
+EXC-00954,INV-009702,INL-010167,POL-009711,S08,DISCOUNT - agreed discount missing,1224.84,2026-11-25,,,Open
+EXC-00955,INV-009721,INL-010186,POL-009727,S30,PRICE - invoice above PO,136.31,2026-11-26,,,Open
+EXC-00956,INV-009727,INL-010192,POL-009754,S44,DISCOUNT - agreed discount missing,293.26,2026-11-24,,,Open
+EXC-00957,INV-009736,INL-010203,POL-009777,S31,PRICE - invoice above PO,280.24,2026-11-25,,,Open
+EXC-00958,INV-009758,INL-010226,POL-009753,S41,PRICE - invoice above PO,268.15,2026-11-26,,,Open
+EXC-00959,INV-009766,INL-010234,POL-009740,S33,QUANTITY - billed above accepted,1032.98,2026-11-27,,,Open
+EXC-00960,INV-009768,INL-010236,POL-009710,S45,PRICE - invoice above PO,250.68,2026-11-27,,,Open
+EXC-00961,INV-009792,INL-010262,POL-009832,S32,PRICE - invoice above PO,399.45,2026-11-30,,,Open
+EXC-00962,INV-009809,INL-010280,POL-009925,S38,DISCOUNT - agreed discount missing,132.82,2026-11-30,,,Open

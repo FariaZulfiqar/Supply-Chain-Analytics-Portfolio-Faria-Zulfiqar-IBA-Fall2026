@@ -1,14 +1,11 @@
 > **Illustrative model built from public information and synthetic data. Not company internal data.**
 
-# Real company data needed to validate the decision
-| Data | Why | Decision it could change |
-|---|---|---|
-| Surbex-Z packs by distributor and month (24+ months, incl. unfilled orders) | Real volume and seasonality | Whether any DC is worth removing |
-| Which warehouses stock Surbex-Z; space, staff, lease and third-party contracts | True avoidable fixed cost | Stage 1 saving (main driver) |
-| Freight contracts, invoices, minimum charges, vehicle types | Real lane rates | Footprint and consolidation case |
-| Actual routes, transit times, delivery promises | Service windows | Feasibility of serving Peshawar from Islamabad |
-| Order, dispatch and proof-of-delivery timestamps | Real OTIF | Pilot baseline and exit criteria |
-| DC throughput and storage capacity across all products | Real spare capacity | Whether Islamabad can absorb the volume |
-| Line capacity at Korangi and Landhi capability / DRAP licence | Outage response | Plant-outage plan |
-| Temperature requirements and cold-chain audit results | Vehicle and DC constraints | Mode and lane feasibility |
-| Exit and set-up costs | Payback | Timing |
+# What real company data would be needed to validate the simulated decision
+1. ERP purchase history for Surbex-Z inputs (PR, PO, GRN, invoice, payment) for 24 months: promised and actual dates, partial receipts, prices and currency. This replaces the supplier delay, reject and price behaviour.
+2. Actual safety-stock and cover records by material (the single most important unknown, A16).
+3. Supplier contracts and price lists with discount clauses, to measure true contract compliance and missed discounts.
+4. Outage and disruption history: shipment holds, DRAP/customs delays, supplier quality stops, with lengths.
+5. Real contribution margin per pack and the cost of a production stoppage, replacing PKR 158.
+6. Qualification cost and lead time to approve a second source (regulatory variation filing, stability data).
+7. Payment-run calendar and supplier terms from Finance.
+8. NCR and supplier-response records from QA.

@@ -1,13 +1,9 @@
-"""Rebuild everything:  python code/run_all.py   (about 30 minutes, mostly the reversal tests).
-    python code/run_all.py --quick   re-uses the saved reversal scan (a few minutes)."""
-import subprocess, sys, shutil
+"""Rebuild everything from the approved Milestone 2 inputs in data/upstream_m2. Seed 42.
+Steps 06 (screenshots) and 07 (Excel check) need Playwright/Chromium and LibreOffice; use --core to skip them."""
+import sys, subprocess, time
 from pathlib import Path
-C=Path(__file__).resolve().parent
-STEPS=["s01_generate.py","s02_optimise.py","s03_validate.py","kpi.py","s08_bom.py","s04_excel.py","s06_dashboards.py","s07_screenshots.py","s09_docs.py"]
-for s in STEPS:
-    print("==",s,flush=True); extra=["--reuse-reversal"] if s=="s02_optimise.py" and "--quick" in sys.argv else []
-    subprocess.run([sys.executable,str(C/s),*extra],check=True)
-# PivotTables need LibreOffice and its Python bindings; skipped when unavailable
-py="/usr/bin/python3"
-if shutil.which("soffice") and Path(py).exists(): subprocess.run([py,str(C/"s05_pivot.py")],check=False)
-print("Done. Note: formula values in the workbook are calculated when Excel or LibreOffice opens it.")
+here=Path(__file__).resolve().parent
+core=["s01_bom.py","s02_generate.py","s03_validate.py","s04_analytics.py"]
+full=["s05_dashboards.py","s06_screenshots.py","s07_excel.py","s08_docs.py","s09_memo.py"]
+for s in core+([] if "--core" in sys.argv else full):
+    t=time.time(); print(">>",s,flush=True); subprocess.run([sys.executable,str(here/s)],check=True,cwd=here); print(f"   done in {time.time()-t:.0f}s")

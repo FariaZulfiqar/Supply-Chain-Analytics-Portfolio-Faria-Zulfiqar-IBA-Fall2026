@@ -1,0 +1,3 @@
+Slicer states rendered: 120
+Script errors: 0
+Embedded invoiced spend 228,679,266 vs CSV 228,679,267

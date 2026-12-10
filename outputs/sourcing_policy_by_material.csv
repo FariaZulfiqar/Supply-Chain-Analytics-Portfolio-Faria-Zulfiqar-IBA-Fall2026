@@ -1,0 +1,11 @@
+item_id,item_name,annual_requirement,primary,alternate,current_alt_share,recommended_alt_share,current_safety_days,recommended_safety_days,current_cost_PKR,recommended_cost_PKR,saving_PKR,current_short_days,recommended_short_days,extra_stock_PKR
+M01,"B-vitamin blend (B1,B2,B6,B12,niacinamide,Ca-pantothenate,folic acid)",3438,S01,S10,0.029,0.1,15,30,20821801,19803883,1017918,4.88,0.22,791961
+M02,"Ascorbic acid, coated (Vitamin C)",9997,S02,S11,0.102,0.5,15,30,13904335,13265175,639160,2.48,0.02,524433
+M03,Vitamin E acetate powder 50% (30 IU/tablet),1200,S03,S12,0.0,0.5,15,30,6190781,4868504,1322278,5.12,0.0,186176
+M04,Zinc sulfate monohydrate,1979,S04,S13,0.19,0.2,7,30,2070055,1934645,135410,0.58,0.0,116891
+M05,Microcrystalline cellulose (filler/binder),2968,S05,S14,0.11,0.2,7,30,2344213,2160078,184136,0.79,0.0,131003
+M06,Magnesium stearate (lubricant),158,S05,S14,0.0,0.0,7,60,684077,183419,500658,1.81,0.0,25660
+M07,Film-coating premix,632,S06,S15,0.0,0.0,15,60,4045013,2446440,1598573,6.11,0.17,284463
+M08,"HDPE bottle, 30-tablet",656310,S07,S16,0.205,0.2,7,15,9228806,9076174,152632,0.91,0.21,194164
+M09,Cap with induction seal liner,656310,S07,S16,0.205,0.2,7,30,4473875,4277223,196652,0.91,0.0,261204
+M10,Printed carton + leaflet,652995,S08,S17,0.198,0.2,7,20,7218726,7042481,176245,0.95,0.13,243838

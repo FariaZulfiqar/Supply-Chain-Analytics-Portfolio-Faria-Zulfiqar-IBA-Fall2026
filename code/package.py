@@ -1,11 +1,10 @@
-"""Build the LMS submission ZIP:  python code/package.py"""
-import zipfile
-from params import ROOT
-NAME="MGT353_Network_M3_FariaZulfiqar_28774_Abbott_SurbexZ"
-def main():
-    out=ROOT.parent/f"{NAME}.zip"
-    with zipfile.ZipFile(out,"w",zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(ROOT.rglob("*")):
-            if f.is_file() and "__pycache__" not in f.parts and not f.name.startswith((".","~$")): z.write(f,f"{NAME}/{f.relative_to(ROOT)}")
-    print(out)
-if __name__=="__main__": main()
+"""Create the LMS ZIP from the project folder."""
+import zipfile, sys
+from pathlib import Path
+root=Path(__file__).resolve().parent.parent
+name="MGT353_Procurement_M4_FariaZulfiqar_28774_Abbott_SurbexZ"
+out=root.parent/f"{name}.zip"
+with zipfile.ZipFile(out,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for p in sorted(root.rglob("*")):
+        if p.is_file() and "__pycache__" not in p.parts and p.suffix!=".pyc": z.write(p, f"{name}/{p.relative_to(root)}")
+print(out, round(out.stat().st_size/1e6,1),"MB")

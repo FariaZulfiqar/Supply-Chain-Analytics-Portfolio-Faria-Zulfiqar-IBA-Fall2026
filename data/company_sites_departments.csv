@@ -1,0 +1,5 @@
+site_id,company,psx_ticker,site_name,city,site_provenance,department_id,department_name,cost_centre
+PLT-KOR,Abbott Laboratories (Pakistan) Limited,ABOT,Korangi plant,Karachi,REAL site; line and departments ASSUMED,DEP-SCP,Supply chain planning,CC-110
+PLT-KOR,Abbott Laboratories (Pakistan) Limited,ABOT,Korangi plant,Karachi,REAL site; line and departments ASSUMED,DEP-ENG,Engineering and maintenance,CC-120
+PLT-KOR,Abbott Laboratories (Pakistan) Limited,ABOT,Korangi plant,Karachi,REAL site; line and departments ASSUMED,DEP-PRD,Tablet production and packing,CC-130
+PLT-KOR,Abbott Laboratories (Pakistan) Limited,ABOT,Korangi plant,Karachi,REAL site; line and departments ASSUMED,DEP-QA,Quality assurance and lab,CC-140

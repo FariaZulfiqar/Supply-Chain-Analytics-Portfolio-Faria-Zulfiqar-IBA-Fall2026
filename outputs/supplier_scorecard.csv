@@ -1,0 +1,52 @@
+supplier_id,supplier_name,category,local_import,po_lines,invoiced_net_PKR,spend_share_pct,otif_pct,on_time_pct,lines_without_rejection_pct,qty_acceptance_pct,lead_time_variance_days,price_index_vs_standard,ncr_count,ncr_response_days,invoice_accuracy_pct,score,supply_risk_index,segment,action
+S01,Vitamin Blend Supplier A (synthetic),Imported API/premix,Import,116,34432603,15.06,44.0,44.0,96.55,99.53,3.6,0.931,4,8.2,84.9,62.4,1.0,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S02,Ascorbic Acid Supplier B (synthetic),Imported API/premix,Import,107,21649537,9.47,54.0,54.0,99.07,99.88,1.6,0.946,1,7.0,93.5,77.5,0.9,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S07,Plastic Converter G (synthetic),Packaging,Local,336,19088584,8.35,66.3,67.2,96.43,99.0,0.7,0.943,12,2.4,78.9,70.7,0.54,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S08,Carton Printer H (synthetic),Packaging,Local,178,10489351,4.59,67.6,67.6,96.07,98.93,0.3,0.924,7,3.1,78.4,69.7,0.55,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S03,Vitamin E Supplier C (synthetic),Imported API/premix,Import,91,9205965,4.03,66.7,67.9,96.7,99.61,-1.6,0.985,3,7.3,93.3,69.2,0.67,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S19,Pharma Machinery OEM 1 (synthetic),MRO spares,Import,354,6873455,3.01,61.0,61.3,99.72,99.92,0.4,1.017,1,4.0,93.4,75.0,0.59,Strategic,"Joint plan, dual source, safety stock, quarterly review"
+S16,Plastic Alternate P (synthetic),Packaging,Local,90,6740350,2.95,95.5,95.5,100.0,100.0,-1.5,1.1,0,,98.9,78.2,0.29,Routine,"Catalogue/blanket PO, cut transaction cost"
+S31,Safety & Gowning Supplier 1 (synthetic),Plant consumables,Local,650,5929911,2.59,84.1,84.2,98.15,99.28,-1.0,0.978,12,6.6,92.8,80.0,0.04,Routine,"Catalogue/blanket PO, cut transaction cost"
+S28,Pneumatics Distributor (synthetic),MRO spares,Local,222,5199175,2.27,85.7,85.7,98.2,99.05,-3.5,1.052,4,4.0,92.3,72.8,0.34,Routine,"Catalogue/blanket PO, cut transaction cost"
+S46,Calibration Services Co (synthetic),Outsourced services,Local,158,4941006,2.16,86.4,86.4,99.37,99.35,-1.3,0.951,1,9.0,94.8,86.8,0.24,Routine,"Catalogue/blanket PO, cut transaction cost"
+S22,Instrumentation OEM 4 (synthetic),MRO spares,Import,554,4833684,2.11,71.0,71.5,98.92,99.4,-0.3,1.001,6,4.2,94.0,77.9,0.51,Bottleneck,Secure supply: stock buffer and qualify alternate
+S40,Chromatography Supplier 2 (synthetic),Lab consumables,Import,298,4603051,2.01,56.3,56.3,99.33,99.71,0.2,1.006,2,5.5,95.3,73.4,0.65,Bottleneck,Secure supply: stock buffer and qualify alternate
+S26,Electrical & Automation House (synthetic),MRO spares,Local,351,4215039,1.84,85.3,85.3,98.01,98.53,-2.1,0.992,7,7.1,93.9,78.1,0.17,Routine,"Catalogue/blanket PO, cut transaction cost"
+S06,Coating Premix Supplier F (synthetic),Imported API/premix,Import,46,4106493,1.8,48.8,48.8,97.83,99.38,1.5,0.942,1,1.0,91.8,74.9,0.63,Bottleneck,Secure supply: stock buffer and qualify alternate
+S29,Water Systems Vendor (synthetic),MRO spares,Local,334,3876564,1.7,75.0,75.6,97.31,99.36,-0.9,1.003,9,4.6,89.2,71.8,0.12,Routine,"Catalogue/blanket PO, cut transaction cost"
+S05,Excipient Distributor E (synthetic),Local excipient/mineral,Local,100,3869391,1.69,83.3,83.3,99.0,99.79,-2.5,0.934,1,5.0,88.1,85.6,0.19,Routine,"Catalogue/blanket PO, cut transaction cost"
+S47,Contract Testing Laboratory (synthetic),Outsourced services,Local,111,3838694,1.68,68.5,68.5,99.1,99.09,-0.3,0.924,1,9.0,87.0,77.7,0.3,Routine,"Catalogue/blanket PO, cut transaction cost"
+S27,HVAC Parts Supplier (synthetic),MRO spares,Local,372,3761468,1.64,72.1,72.1,95.97,98.2,-0.5,0.991,15,6.0,87.6,66.6,0.25,Routine,"Catalogue/blanket PO, cut transaction cost"
+S45,Reference Standards Agent (synthetic),Lab consumables,Local,258,3560739,1.56,49.6,49.6,98.45,99.77,0.9,1.005,4,3.5,93.4,69.8,0.22,Routine,"Catalogue/blanket PO, cut transaction cost"
+S09,Press Tooling OEM I (synthetic),MRO spares,Import,7,3531797,1.54,71.4,71.4,85.71,85.71,-2.4,1.051,1,12.0,85.7,34.7,0.82,Bottleneck,Secure supply: stock buffer and qualify alternate
+S21,Filling Line OEM 3 (synthetic),MRO spares,Import,386,3492871,1.53,51.5,51.5,96.89,98.67,1.3,0.974,12,5.9,88.4,65.8,0.52,Bottleneck,Secure supply: stock buffer and qualify alternate
+S39,Analytical Reagent Importer 1 (synthetic),Lab consumables,Import,211,3384125,1.48,54.8,55.3,99.53,99.19,0.5,0.996,1,3.0,95.5,77.1,0.63,Bottleneck,Secure supply: stock buffer and qualify alternate
+S35,Filter Media Distributor (synthetic),Plant consumables,Local,389,3310816,1.45,74.7,75.5,98.71,97.55,-0.4,0.966,5,8.2,90.8,78.4,0.11,Routine,"Catalogue/blanket PO, cut transaction cost"
+S36,Label & Ribbon Supplier (synthetic),Plant consumables,Local,308,3272268,1.43,80.3,80.3,97.4,99.22,-0.7,0.968,8,7.2,90.5,76.5,0.04,Routine,"Catalogue/blanket PO, cut transaction cost"
+S32,Hygiene Chemicals Supplier (synthetic),Plant consumables,Local,539,3102310,1.36,82.0,82.0,98.33,99.59,-0.7,0.974,9,6.2,92.4,80.7,0.04,Routine,"Catalogue/blanket PO, cut transaction cost"
+S04,Mineral Distributor D (synthetic),Local excipient/mineral,Local,82,3014407,1.32,82.5,82.5,97.56,98.41,-1.5,0.941,2,3.5,86.2,81.5,0.24,Routine,"Catalogue/blanket PO, cut transaction cost"
+S30,General Hardware Store (synthetic),MRO spares,Local,416,2865335,1.25,89.9,90.1,96.39,98.48,-1.9,0.995,15,5.5,92.2,74.9,0.15,Routine,"Catalogue/blanket PO, cut transaction cost"
+S17,Carton Alternate Q (synthetic),Packaging,Local,38,2857215,1.25,89.5,89.5,97.37,97.85,-1.8,1.117,1,1.0,92.5,65.9,0.38,Routine,"Catalogue/blanket PO, cut transaction cost"
+S50,Pest Control Services (synthetic),Outsourced services,Local,56,2686735,1.17,85.7,85.7,100.0,100.0,-1.5,0.979,0,,92.9,89.0,0.29,Routine,"Catalogue/blanket PO, cut transaction cost"
+S20,Pharma Machinery OEM 2 (synthetic),MRO spares,Import,186,2669994,1.17,57.9,57.9,99.46,99.76,0.9,1.039,1,4.0,94.1,70.7,0.68,Bottleneck,Secure supply: stock buffer and qualify alternate
+S48,Maintenance Contractor 1 (synthetic),Outsourced services,Local,67,2667650,1.17,74.2,74.2,98.51,98.48,-0.4,0.931,1,7.0,92.3,81.4,0.42,Routine,"Catalogue/blanket PO, cut transaction cost"
+S11,Ascorbic Acid Alternate K (synthetic),Imported API/premix,Import,13,2594758,1.13,53.8,53.8,100.0,100.0,-0.4,0.998,0,,100.0,79.7,0.8,Bottleneck,Secure supply: stock buffer and qualify alternate
+S25,Industrial Bearings Trader (synthetic),MRO spares,Local,198,2436178,1.07,87.6,87.6,96.97,98.38,-2.4,0.984,6,7.2,94.4,76.9,0.24,Routine,"Catalogue/blanket PO, cut transaction cost"
+S43,Karachi Lab Supplies 2 (synthetic),Lab consumables,Local,128,2425452,1.06,75.2,75.2,96.09,98.01,-2.2,0.963,5,6.2,91.5,73.1,0.45,Routine,"Catalogue/blanket PO, cut transaction cost"
+S41,Microbiology Media Importer (synthetic),Lab consumables,Import,215,2382433,1.04,54.7,55.7,99.07,98.89,0.6,0.939,2,10.0,94.5,75.6,0.7,Bottleneck,Secure supply: stock buffer and qualify alternate
+S24,Karachi Engineering Works 2 (synthetic),MRO spares,Local,119,2210153,0.97,64.9,64.9,92.44,97.05,0.1,1.076,9,6.6,90.7,43.3,0.33,Routine,"Catalogue/blanket PO, cut transaction cost"
+S38,Gowning Alternate Supplier (synthetic),Plant consumables,Local,440,2009112,0.88,65.6,66.3,94.77,97.01,0.0,0.981,23,6.5,89.2,62.7,0.28,Routine,"Catalogue/blanket PO, cut transaction cost"
+S53,Validation Consultants (synthetic),Outsourced services,Local,89,1976988,0.86,72.7,72.7,95.51,95.45,-0.0,0.937,4,5.2,85.2,70.6,0.03,Routine,"Catalogue/blanket PO, cut transaction cost"
+S33,Corrugated Box Maker (synthetic),Plant consumables,Local,290,1911407,0.84,73.7,73.7,95.86,99.48,-0.4,0.961,12,5.7,91.1,72.4,0.22,Routine,"Catalogue/blanket PO, cut transaction cost"
+S10,Vitamin Blend Alternate J (synthetic),Imported API/premix,Import,4,1807114,0.79,100.0,100.0,100.0,100.0,-5.5,1.205,0,,100.0,80.0,0.82,Bottleneck,Secure supply: stock buffer and qualify alternate
+S23,Karachi Engineering Works 1 (synthetic),MRO spares,Local,277,1791724,0.78,86.9,87.2,97.47,98.2,-0.7,1.052,7,5.9,91.1,69.0,0.32,Routine,"Catalogue/blanket PO, cut transaction cost"
+S37,General Stores Trader (synthetic),Plant consumables,Local,305,1515079,0.66,83.4,83.4,96.07,98.98,-0.9,0.983,12,6.2,90.5,72.3,0.11,Routine,"Catalogue/blanket PO, cut transaction cost"
+S52,Inbound Transport & Clearing Agent (synthetic),Outsourced services,Local,76,1450273,0.63,83.8,83.8,100.0,100.0,-0.3,0.97,0,,91.8,89.2,0.12,Routine,"Catalogue/blanket PO, cut transaction cost"
+S44,Glassware Trader (synthetic),Lab consumables,Local,171,1417311,0.62,84.8,84.8,95.91,97.46,-1.5,0.966,7,4.6,88.8,75.3,0.15,Routine,"Catalogue/blanket PO, cut transaction cost"
+S42,Karachi Lab Supplies 1 (synthetic),Lab consumables,Local,122,1260579,0.55,75.2,75.2,97.54,99.27,-3.1,1.0,3,8.7,87.9,69.0,0.11,Routine,"Catalogue/blanket PO, cut transaction cost"
+S49,Maintenance Contractor 2 (synthetic),Outsourced services,Local,21,931714,0.41,57.1,57.1,90.48,90.48,0.3,1.104,2,8.0,90.5,30.6,0.35,Routine,"Catalogue/blanket PO, cut transaction cost"
+S51,Waste Disposal Services (synthetic),Outsourced services,Local,36,650475,0.28,80.6,80.6,100.0,100.0,-0.3,0.983,0,,86.1,84.2,0.09,Routine,"Catalogue/blanket PO, cut transaction cost"
+S13,Mineral Alternate M (synthetic),Local excipient/mineral,Local,14,577514,0.25,92.9,92.9,100.0,100.0,-3.1,1.105,0,,100.0,77.9,0.06,Routine,"Catalogue/blanket PO, cut transaction cost"
+S34,Film & Tape Converter (synthetic),Plant consumables,Local,59,540376,0.24,70.7,70.7,100.0,100.0,-0.4,1.057,0,,96.6,75.5,0.12,Routine,"Catalogue/blanket PO, cut transaction cost"
+S14,Excipient Alternate N (synthetic),Local excipient/mineral,Local,10,376914,0.16,88.9,88.9,90.0,99.46,-4.1,1.102,1,3.0,88.9,42.2,0.09,Routine,"Catalogue/blanket PO, cut transaction cost"
+S15,Coating Alternate O (synthetic),Imported API/premix,Import,2,343128,0.15,100.0,100.0,100.0,100.0,-3.0,1.173,0,,100.0,80.0,0.53,Bottleneck,Secure supply: stock buffer and qualify alternate

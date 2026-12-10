@@ -1,0 +1,36 @@
+:root{--bg:#f3f5f8;--card:#fff;--ink:#17202e;--muted:#5b6575;--line:#e3e7ee;--navy:#10233f;--blue:#2a78d6;--good:#0b7a0b;--warn:#8a5a00;--bad:#b42323}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:13.5px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:16px 24px 14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end}
+header h1{margin:0;font-size:21px;letter-spacing:-.2px}header p{margin:3px 0 0;color:#b9c7dc;font-size:12.5px}
+.label{background:#fff4d6;color:#5c4400;text-align:center;padding:5px 12px;font-size:12px;font-weight:600;border-bottom:1px solid #ecd58f}
+.tabs{display:flex;gap:6px}.tabs button{background:transparent;border:1px solid #4b628a;color:#dbe5f5;border-radius:6px;padding:7px 14px;cursor:pointer;font:inherit}.tabs button.on{background:#fff;color:var(--navy);font-weight:650;border-color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:9px 24px;display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;box-shadow:0 2px 8px rgba(16,35,63,.05)}
+.filters label{display:flex;flex-direction:column;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;gap:2px}
+select,button.reset{font:inherit;font-size:13px;padding:5px 8px;border:1px solid #cbd3df;border-radius:6px;background:#fff;color:var(--ink);max-width:230px}
+button.reset{cursor:pointer;background:#eef2f8}.count{margin-left:auto;color:var(--muted);font-size:12px}
+main{padding:16px 24px 28px;max-width:1560px;margin:0 auto}
+.msg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.box{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:8px;padding:11px 15px}.box.rec{border-left-color:#1baf7a}
+.box h4{margin:0 0 4px;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}.box p{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px;margin-bottom:12px}
+#pm_tiles,#ceo_tiles{grid-template-columns:repeat(6,1fr)}#coo_tiles{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){#pm_tiles,#ceo_tiles,#coo_tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){#pm_tiles,#ceo_tiles,#coo_tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 13px}
+.tile .lab{font-size:11.5px;color:var(--muted)}.tile .val{font-size:23px;font-weight:680;letter-spacing:-.4px;margin:1px 0}.tile .sub{font-size:11.5px;color:var(--muted)}
+.sub.good{color:var(--good)}.sub.warn{color:var(--warn)}.sub.bad{color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0;grid-column:span 4}
+.card.w6{grid-column:span 6}.card.w8{grid-column:span 8}.card.w12{grid-column:span 12}
+.card h3{margin:0;font-size:13.5px}.card .unit{color:var(--muted);font-size:11.5px;margin:1px 0 8px}
+.chart{position:relative;height:250px}.chart.tall{height:320px}
+.scroll{max-height:300px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}
+th{position:sticky;top:0;background:#f6f8fb;text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+td{padding:5px 8px;border-bottom:1px solid #eef1f5}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}tr.click:hover{background:#eef5ff}
+.flag{font-size:11.5px;font-weight:600;white-space:nowrap}.flag.bad{color:var(--bad)}.flag.warn{color:var(--warn)}.flag.good{color:var(--good)}
+.empty{color:var(--muted);padding:20px;text-align:center}
+footer{color:var(--muted);font-size:11.5px;margin-top:14px}
+.view{display:none}.view.on{display:block}
+@media(max-width:1100px){.card,.card.w6,.card.w8{grid-column:span 12}.msg{grid-template-columns:1fr}}
+@media(max-width:600px){main,.filters,header{padding-left:16px;padding-right:16px}.filters{position:static}}

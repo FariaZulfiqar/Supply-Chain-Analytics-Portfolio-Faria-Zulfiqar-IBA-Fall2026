@@ -1,46 +1,36 @@
-# MGT-353 Portfolio Milestone 3: Distribution Network Optimisation
-
 > **Illustrative model built from public information and synthetic data. Not company internal data.**
 
-**Student:** Faria Zulfiqar (28774) · **Company:** Abbott Laboratories (Pakistan), PSX: ABOT · **Product:** Surbex-Z 30-tablet pack, BOM v1.0
-**GitHub:** https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026
+# README: MGT-353 Milestone 4 - Procurement and Sourcing Analytics
+**Student:** Faria Zulfiqar (28774) · **Company:** Abbott Laboratories (Pakistan) Limited (PSX: ABOT) · **Product:** Surbex-Z, 30-tablet bottle (SKU SBZ30) · **Plant:** Korangi, Karachi (REAL site; line assumed) · **BOM:** v1.1 · **Period:** 1 Dec 2024 - 30 Nov 2026 · **Seed:** 42
+**GitHub:** https://github.com/FariaZulfiqar/Supply-Chain-Analytics-Portfolio-Faria-Zulfiqar-IBA-Fall2026 · Team members: add names here.
 
-## Result (model, planning year Dec 2025 - Nov 2026)
-| Plan | Network cost | Saving vs as-is |
-|---|---|---|
-| As-is (4 DCs) | PKR 14.85m | - |
-| **Recommended pilot: Stage 1** (Karachi, Lahore, Islamabad) | PKR 13.82m | PKR 1.03m |
-| Mathematical optimum (Karachi, Islamabad, Multan) | PKR 13.09m | PKR 1.75m |
+## What this is
+A reconstructed source-to-pay process for one product: 10,000 PO lines, 53 suppliers, 28 linked tables, three audience dashboards (plus a combined one), an Excel workbook, Python analytics and a recommendation. **Illustrative model built from public information and synthetic data. Not company internal data.**
 
-The saving depends almost entirely on assumed DC fixed costs. Stage 1 is a judgement call, not the mathematical optimum.
-
-## Open these first
-1. `dashboards/`: three separate interactive dashboards (Distribution Manager, COO, CEO); each HTML file works offline on its own
-2. `screenshots/` (dashboard images) and `dashboards/Dashboard_export.pdf`
-3. `docs/Management_Recommendation.pdf` (editable .docx beside it)
-4. `excel/MGT353_M3_Network_SurbexZ.xlsx`
+## Start here
+1. `docs/Management_Recommendation.docx` (or PDF): 1-2 page decision memo.
+2. `dashboards/`: open the HTML files in any browser (offline). `1_Procurement_Manager`, `2_COO`, `3_CEO`, and `4_Combined_All_Three`. Images of each, plus filtered views, are in `screenshots/`.
+3. `excel/MGT353_M4_Procurement_SurbexZ.xlsx`: formulas, slicer-ready table, reconciliation to Python.
 
 ## Folder map
 | Folder | Contents |
 |---|---|
-| data | Required CSVs (18,828 synthetic shipments) and the Assignment 1 inputs |
-| code | Generator, optimisation, validation, workbook, dashboards, notebook, packaging |
-| outputs | Results, scenarios, sensitivity, validation, fact table |
-| excel | Model workbook, PivotTable workbook, Power Query M scripts |
-| docs | Evidence pack, assumptions, data dictionary, ERD, KPI catalogue, formulation, validation, three checks, limitations, AI-use log, real data needed, wireframes, guides |
+| 00_BOM | BOM v1.1 tables, tree, process flow, machine/MRO map, validation, explosion for 1,000 packs, BOM dialogue |
+| data | 28 CSVs (+fx rates); `upstream_m2/` holds inputs from Milestone 2 |
+| code | generator, validation, analytics, dashboards, screenshots, Excel, docs, `run_all.py`, `package.py` |
+| outputs | validation report, KPI summary, scorecard, scenarios, reversal tests, policy, LP |
+| docs | evidence pack, assumptions, data dictionary, ERD, KPI catalogue, limitations, validation, AI log, guides |
 
-## Run
-```
-pip install -r requirements.txt
-playwright install chromium
-python code/run_all.py          # full, about 30 minutes
-python code/run_all.py --quick  # re-uses the saved reversal scan
-```
-Notebook for Google Colab: `code/MGT353_M3_Network.ipynb` (not tested in Colab itself).
-PDF and ERD steps in s09 also need LibreOffice and mermaid-cli.
-Check performed: a clean quick-mode rebuild reproduced every CSV in data/ and outputs/ byte for byte.
+## Reproduce
+`pip install -r requirements.txt` then `python code/run_all.py` (about 3 minutes; screenshots need `playwright install chromium`, Excel recalculation check needs LibreOffice). Same seed and parameters give identical CSVs: compare `outputs/data_manifest.csv` (MD5 per file).
 
-## Notes
-- Excel work completed by the student: Power Query import (12 queries), a new PivotTable with slicers, and Solver runs. Evidence images are in `excel/`.
-- Also completed by the student: running `code/run_all.py` and re-doing the three checks by hand. See `docs/AI_use_log.md`.
-- The assumptions in `docs/assumptions_register.csv` are the AI's proposals and should be reviewed.
+## Headline results (synthetic data)
+- OTIF 73.1% vs 85% target; contract compliance 86.7% vs 95%; invoice mismatch 9.5% of lines.
+- Leakage PKR 2.0m; realised savings PKR 6.7m of PKR 6.8m negotiated on the same lines.
+- Recommended plan: modelled saving PKR 5.9m a year, availability 92.1% -> 99.8%, subject to the caveat that today's real safety stock is unknown (see docs/results_and_scenarios.md).
+
+## Validation
+120 automated tests, 0 failures (docs/validation_report.md). Excel: Workbook recalculated in LibreOffice: 80 checks PASS, 0 FAIL, 0 error cells. Dashboards: slicer states rendered 120, script errors 0.
+
+## What the student must still do
+Review/approve BOM v1.1, run the code, build the Power Query/Data Model/PivotTable steps in Excel, check evidence URLs, upload to GitHub, submit to the LMS. See docs/AI_use_log.md.
